@@ -31,6 +31,7 @@ $posts = [
         'title' => 'Como Começar a Investir: Guia para Iniciantes em 2026',
         'category' => ['Educação'],
         'date' => '2026-08-03',
+        'updated' => '2026-12-28',
         'read_time' => '4 min',
         'excerpt' => 'Como começar a investir do zero: monte sua reserva de emergência, conheça os principais investimentos e dê os primeiros passos.',
         'image' => '/assets/img/post-investir.jpg',
@@ -111,6 +112,11 @@ $posts = [
 
 <h2>Simule Seus Investimentos</h2>
 <p>Quer descobrir quanto seu dinheiro pode render ao longo do tempo? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://borainvestir.b3.com.br/objetivos-financeiros/investir-melhor/como-comecar-a-investir-veja-dicas-para-iniciantes/" target="_blank" rel="noopener">B3 Bora Investir - Como começar a investir</a></li>
+</ul>
 ',
         'tags' => 'Investimentos, Reserva de emergência',
     ],
@@ -1407,6 +1413,7 @@ $posts = [
         'title' => 'Como Fazer o Dinheiro Durar Até o Final do Mês',
         'category' => ['Educação'],
         'date' => '2026-07-20',
+        'updated' => '2026-12-28',
         'read_time' => '5 min',
         'excerpt' => 'Veja como fazer o dinheiro durar até o final do mês com passos práticos: mapear gastos, cortar vazamentos invisíveis e criar uma reserva mínima.',
         'image' => '/assets/img/post-dinheiro-durar-ate-fim-do-mes.jpg',
@@ -1454,6 +1461,12 @@ $posts = [
 </div>
 
 <p>Quer simular diferentes cenários de orçamento? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://borainvestir.b3.com.br/objetivos-financeiros/organizar-as-contas/por-que-o-dinheiro-acaba-antes-do-proximo-salario-saiba-os-principais-motivos/" target="_blank" rel="noopener">B3 Bora Investir - Por que o dinheiro acaba antes do próximo salário</a></li>
+    <li><a href="https://borainvestir.b3.com.br/objetivos-financeiros/organizar-as-contas/seu-salario-diminuiu-saiba-como-priorizar-e-reorganizar-o-orcamento/" target="_blank" rel="noopener">B3 Bora Investir - Como priorizar e reorganizar o orçamento</a></li>
+</ul>
 ',
         'tags' => 'Controle de gastos',
     ],
@@ -1463,6 +1476,7 @@ $posts = [
         'title' => 'Como Negociar Dívidas com Bancos sem Aceitar a 1ª Proposta',
         'category' => ['Renegociação'],
         'date' => '2026-07-12',
+        'updated' => '2026-12-28',
         'read_time' => '5 min',
         'excerpt' => 'Aprenda a negociar dívidas com bancos sem aceitar a primeira proposta: como funcionam as assessorias de cobrança e estratégias para contrapropor.',
         'image' => '/assets/img/post-negociar-dividas-bancos.jpg',
@@ -1504,13 +1518,19 @@ $posts = [
 <p>Além da negociação direta com o banco, vale ficar de olho em programas e mutirões oficiais de renegociação, como o Desenrola Brasil e as campanhas do Serasa Limpa Nome, que costumam trazer descontos maiores em períodos específicos do ano. Se sua dívida já está com o nome negativado, nosso guia sobre <a href="/artigo/nome-sujo-como-consultar-2026">como consultar e sair da inadimplência</a> traz o passo a passo completo.</p>
 
 <h2>Depois de Fechar o Acordo</h2>
-<p>Depois de negociar, priorize o pagamento das dívidas mais caras primeiro — nosso guia sobre o <a href="/artigo/metodo-bola-de-neve">Método Bola de Neve para quitar dívidas</a> explica uma forma prática de organizar essa ordem quando você tem mais de uma pendência em aberto. E fique atento ao prazo de baixa do nome nos birôs de crédito após o pagamento, geralmente de até cinco dias úteis.</p>
+<p>Depois de negociar, organize a ordem de pagamento quando tiver mais de uma pendência: priorizar as dívidas mais caras reduz o total de juros, enquanto o <a href="/artigo/metodo-bola-de-neve">Método Bola de Neve para quitar dívidas</a> começa pela menor, para gerar motivação. E fique atento ao prazo de baixa do nome nos birôs de crédito após o pagamento, geralmente de até cinco dias úteis.</p>
 
 <div class="callout">
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Condições de negociação variam por instituição e por dívida — avalie sempre sua capacidade real de pagamento antes de fechar qualquer acordo.</p>
 </div>
 
 <p>Quer simular quanto cabe no seu orçamento antes de negociar? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://www.serasa.com.br/limpa-nome-online/blog/como-negociar-dividas/" target="_blank" rel="noopener">Serasa - Como negociar dívidas pela internet</a></li>
+    <li><a href="https://blog.nubank.com.br/metodo-avalanche-e-bola-de-neve/" target="_blank" rel="noopener">Blog Nubank - Método avalanche e bola de neve</a></li>
+</ul>
 ',
         'tags' => 'Dívidas, Nome negativado, Empréstimos',
     ],
@@ -1520,6 +1540,7 @@ $posts = [
         'title' => 'Método Bola de Neve para Quitar Dívidas',
         'category' => ['Educação'],
         'date' => '2026-07-28',
+        'updated' => '2026-12-28',
         'read_time' => '5 min',
         'excerpt' => 'Entenda como funciona o Método Bola de Neve para quitar dívidas, por que ele funciona psicologicamente e quando vale mais a pena que o Método Avalanche.',
         'image' => '/assets/img/post-metodo-bola-de-neve.jpg',
@@ -1540,7 +1561,7 @@ $posts = [
 </ol>
 
 <h2>Por Que Esse Método Funciona Psicologicamente</h2>
-<p>Diferente de uma abordagem puramente matemática, o Método Bola de Neve prioriza a sensação de progresso. Quitar uma dívida inteira — mesmo que pequena — gera uma vitória concreta e visível, o que ajuda a manter a motivação em um processo que, para muitas famílias, pode levar meses ou anos. Estudos de finanças comportamentais mostram que esse tipo de reforço positivo aumenta a chance de a pessoa continuar seguindo o plano até o fim, em vez de desistir no meio do caminho.</p>
+<p>Diferente de uma abordagem puramente matemática, o Método Bola de Neve prioriza a sensação de progresso. Quitar uma dívida inteira — mesmo que pequena — gera uma vitória concreta e visível, o que ajuda a manter a motivação em um processo que, para muitas famílias, pode levar meses ou anos. Esse tipo de reforço positivo pode ajudar a pessoa a seguir o plano até o fim, em vez de desistir no meio do caminho.</p>
 
 <h2>Método Bola de Neve x Método Avalanche</h2>
 <p>Existe uma alternativa conhecida como Método Avalanche, que segue a lógica matematicamente mais eficiente: priorizar a dívida com a <strong>maior taxa de juros</strong>, independentemente do valor total. Isso reduz o total de juros pagos ao longo do processo, mas pode levar mais tempo até a primeira dívida ser totalmente quitada — o que, para algumas pessoas, reduz a motivação de continuar.</p>
@@ -1557,6 +1578,11 @@ $posts = [
 </div>
 
 <p>Quer organizar suas dívidas antes de aplicar o método? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://blog.nubank.com.br/metodo-avalanche-e-bola-de-neve/" target="_blank" rel="noopener">Blog Nubank - Método avalanche e bola de neve</a></li>
+</ul>
 ',
         'tags' => 'Dívidas',
     ],
@@ -1578,13 +1604,13 @@ $posts = [
 <p>No financiamento, uma instituição financeira empresta o valor do bem e você paga de volta em parcelas, com juros incidindo sobre o saldo devedor. A grande vantagem é o acesso imediato ao bem — você recebe o carro ou o imóvel assim que o contrato é aprovado, sem precisar esperar.</p>
 
 <h2>Como Funciona o Consórcio</h2>
-<p>No consórcio, um grupo de pessoas se reúne para comprar cotas mensais, formando um fundo comum. Todo mês, um ou mais participantes são contemplados — por sorteio ou lance — e recebem uma carta de crédito para comprar o bem. Não há juros no consórcio, mas também não há garantia de quando você será contemplado, a menos que dê um lance para antecipar.</p>
+<p>No consórcio, um grupo de pessoas se reúne para comprar cotas mensais, formando um fundo comum. Nas assembleias periódicas do grupo, havendo recursos suficientes, participantes são contemplados — por sorteio ou lance — e recebem uma carta de crédito para comprar o bem. Não há juros no consórcio, mas também não há garantia de quando você será contemplado, a menos que dê um lance para antecipar.</p>
 
 <h2>Taxa de Administração x Juros: A Diferença Que Confunde</h2>
 <p>Esse é o ponto que mais gera dúvida entre os dois modelos:</p>
 <ul>
     <li><strong>Financiamento:</strong> cobra juros sobre o saldo devedor, calculados mês a mês. Quanto maior a taxa e o prazo, maior o valor total pago;</li>
-    <li><strong>Consórcio:</strong> não cobra juros, mas cobra uma taxa de administração (geralmente entre 10% e 25% do valor do bem, diluída ao longo do prazo do grupo), além de um fundo de reserva em alguns casos.</li>
+    <li><strong>Consórcio:</strong> não cobra juros, mas cobra uma taxa de administração (geralmente entre 10% e 25% do valor do bem, diluída ao longo do prazo do grupo), além de um fundo de reserva em alguns casos. O contrato também pode prever um índice de atualização do crédito e das parcelas, então a parcela pode subir durante o grupo.</li>
 </ul>
 <p>Como as duas modalidades usam lógicas de cobrança diferentes, comparar "taxa de juros do financiamento" com "taxa de administração do consórcio" diretamente pode levar a uma conclusão errada.</p>
 
@@ -1617,6 +1643,11 @@ $posts = [
 </div>
 
 <p>Quer simular o custo total de cada opção no seu caso? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos</a> gratuito.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/Lei/L11795.htm" target="_blank" rel="noopener">Planalto - Lei 11.795/2008 (Sistema de Consórcio)</a></li>
+</ul>
 ',
         'tags' => 'Financiamento, Carros, Imóveis, Juros',
     ],
@@ -1626,6 +1657,7 @@ $posts = [
         'title' => 'Taxa Selic: O Que É e Como Ela Afeta Sua Vida Financeira',
         'category' => ['Finanças', 'Educação'],
         'date' => '2026-08-03',
+        'updated' => '2026-12-28',
         'read_time' => '6 min',
         'excerpt' => 'Entenda o que é a taxa Selic, como o Copom define seu valor e como ela impacta poupança, financiamentos, cartão de crédito e investimentos.',
         'image' => '/assets/img/post-taxa-selic.jpg',
@@ -1671,6 +1703,12 @@ $posts = [
 </div>
 
 <p>Quer simular quanto seus investimentos podem render com a Selic atual? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos</a> gratuito.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://www.bcb.gov.br/controleinflacao/taxaselic" target="_blank" rel="noopener">Banco Central - Taxa Selic</a></li>
+    <li><a href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12703.htm" target="_blank" rel="noopener">Planalto - Lei 12.703/2012 (rendimento da poupança)</a></li>
+</ul>
 ',
         'tags' => 'Selic, Juros, Investimentos',
     ],
@@ -1735,6 +1773,7 @@ $posts = [
         'title' => 'Orçamento de Sobrevivência: Como Cortar Gastos na Crise',
         'category' => ['Orçamento'],
         'date' => '2026-07-12',
+        'updated' => '2026-12-28',
         'read_time' => '5 min',
         'excerpt' => 'Veja como montar um orçamento de sobrevivência para blindar o essencial em meses de aperto financeiro, sem deixar de pagar o que realmente importa.',
         'image' => '/assets/img/post-orcamento-de-sobrevivencia.jpg',
@@ -1776,6 +1815,12 @@ $posts = [
 </div>
 
 <p>Quer organizar seu orçamento essencial com mais clareza? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://borainvestir.b3.com.br/objetivos-financeiros/organizar-as-contas/seu-salario-diminuiu-saiba-como-priorizar-e-reorganizar-o-orcamento/" target="_blank" rel="noopener">B3 Bora Investir - Como priorizar e reorganizar o orçamento</a></li>
+    <li><a href="https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2021/lei/L14181.htm" target="_blank" rel="noopener">Planalto - Lei 14.181/2021 (superendividamento)</a></li>
+</ul>
 ',
         'tags' => 'Controle de gastos, Dívidas',
     ],
@@ -1834,6 +1879,7 @@ $posts = [
         'title' => 'Vale-Refeição Acaba Antes do Fim do Mês? Entenda',
         'category' => ['Notícias'],
         'date' => '2026-07-29',
+        'updated' => '2026-12-28',
         'read_time' => '4 min',
         'excerpt' => 'Levantamento mostra que o vale-refeição dura em média 9 dias úteis. Veja por que isso acontece e como fazer o benefício render até o fim do mês.',
         'image' => '/assets/img/post-vale-refeicao.jpg',
@@ -1853,7 +1899,7 @@ $posts = [
     <li><strong>Planeje as refeições da semana</strong> considerando o valor diário disponível, dividindo o saldo total pelos dias úteis do mês;</li>
     <li><strong>Compare preços entre estabelecimentos próximos</strong> ao trabalho — a diferença de valor entre opções similares costuma ser maior do que parece;</li>
     <li><strong>Evite usar o VR para compras não essenciais</strong> fora do horário de trabalho, reservando o saldo apenas para as refeições do expediente;</li>
-    <li><strong>Aproveite a interoperabilidade</strong> trazida pela nova legislação do setor para buscar opções mais baratas, já que o cartão passou a funcionar em mais estabelecimentos — veja mais no nosso guia sobre a <a href="/artigo/nova-lei-vale-alimentacao-refeicao-2026">nova lei do vale-alimentação e refeição</a>.</li>
+    <li><strong>Aproveite a interoperabilidade</strong> prevista no Decreto nº 12.712/2025 para valer desde novembro de 2026: confira se o seu cartão já é aceito em outros estabelecimentos e busque opções mais baratas — veja mais no nosso guia sobre a <a href="/artigo/nova-lei-vale-alimentacao-refeicao-2026">nova lei do vale-alimentação e refeição</a>.</li>
 </ul>
 
 <h2>Vale a Pena Reclamar ao Empregador?</h2>
@@ -1864,6 +1910,13 @@ $posts = [
 </div>
 
 <p>Quer organizar seu orçamento mensal considerando gastos com alimentação? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://www.cnnbrasil.com.br/noticias/vale-refeicao-cobre-9-dias-do-mes-e-pressiona-poder-de-compra-diz-pluxee/" target="_blank" rel="noopener">CNN Brasil - Vale-refeição cobre 9 dias do mês, diz Pluxee</a></li>
+    <li><a href="https://www.pluxee.com.br/press/vale-refeicao-seguiu-cobrindo-apenas-10-dias-uteis-por-mes-em-2025-aponta-pluxee/" target="_blank" rel="noopener">Pluxee - Vale-refeição em 2025</a></li>
+    <li><a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12712.htm" target="_blank" rel="noopener">Planalto - Decreto 12.712/2025</a></li>
+</ul>
 ',
         'tags' => 'Direitos trabalhistas, Controle de gastos, Benefícios',
     ],
@@ -1920,6 +1973,7 @@ $posts = [
         'title' => 'Estresse Financeiro: Como Quebrar o Ciclo',
         'category' => ['Score de Crédito', 'Finanças'],
         'date' => '2026-07-27',
+        'updated' => '2026-12-28',
         'read_time' => '5 min',
         'excerpt' => 'Pesquisas mostram que dinheiro é a maior fonte de preocupação dos brasileiros. Entenda o ciclo do estresse financeiro e como começar a quebrá-lo.',
         'image' => '/assets/img/post-estresse-financeiro.jpg',
@@ -1956,6 +2010,12 @@ $posts = [
 </div>
 
 <p>Quer dar o primeiro passo organizando suas dívidas? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://borainvestir.b3.com.br/objetivos-financeiros/organizar-as-contas/brasileiros-se-preocupam-mais-com-dinheiro-do-que-com-saude-e-familia-aponta-pesquisa/" target="_blank" rel="noopener">B3 Bora Investir - Brasileiros se preocupam mais com dinheiro do que com saúde e família</a></li>
+    <li><a href="https://www.serasa.com.br/imprensa/brasileiros-declaram-que-problemas-financeiros-afetam-sua-saude-mental/" target="_blank" rel="noopener">Serasa - Problemas financeiros e saúde mental</a></li>
+</ul>
 ',
         'tags' => 'Controle de gastos, Dívidas, Finanças em família',
     ],
@@ -1965,6 +2025,7 @@ $posts = [
         'title' => 'Cartões de Crédito para Alta Renda 2026: Como Escolher',
         'category' => ['Cartão de Crédito'],
         'date' => '2026-07-26',
+        'updated' => '2026-12-28',
         'read_time' => '6 min',
         'excerpt' => 'Veja os critérios para comparar cartões de alta renda em 2026: categorias, milhas, salas VIP, seguros e quando a anuidade compensa.',
         'image' => '/assets/img/post-melhores-cartoes-credito-2026.jpg',
@@ -1976,7 +2037,7 @@ $posts = [
 <ul>
     <li><strong>Gold/Platinum:</strong> a porta de entrada dos cartões intermediários, com benefícios básicos de seguro viagem e alguns programas de pontos;</li>
     <li><strong>Black/Infinite:</strong> categorias voltadas para renda mais alta, com acesso a salas VIP em aeroportos, seguros mais robustos e programas de milhas mais generosos;</li>
-    <li><strong>Ultra/Signature:</strong> o topo da linha em muitos bancos, com concierge pessoal, limites mais altos e benefícios exclusivos, geralmente exigindo renda comprovada elevada ou grande volume de investimentos na instituição.</li>
+    <li><strong>Ultra e outros nomes próprios:</strong> versões que alguns bancos posicionam no topo da linha, com concierge pessoal, limites mais altos e benefícios exclusivos, geralmente exigindo renda comprovada elevada ou grande volume de investimentos na instituição.</li>
 </ul>
 
 <h2>O Que Realmente Diferencia um Cartão Premium</h2>
@@ -2007,6 +2068,11 @@ $posts = [
 </div>
 
 <p>Quer simular o custo-benefício de diferentes cartões e formas de pagamento? Use nosso <a href="/simuladores-financeiros.php">simulador de juros e parcelas</a> gratuito.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://www.mobills.com.br/blog/cartao-de-credito/visa-infinite-ou-mastercard-black/" target="_blank" rel="noopener">Mobills - Visa Infinite ou Mastercard Black</a></li>
+</ul>
 ',
         'tags' => 'Juros, Controle de gastos',
     ],
@@ -2016,6 +2082,7 @@ $posts = [
         'title' => 'Vale a Pena Investir na Bolsa de Valores Brasileira Agora?',
         'category' => ['Finanças'],
         'date' => '2026-07-26',
+        'updated' => '2026-12-28',
         'read_time' => '5 min',
         'excerpt' => 'Entenda o que significa uma "oportunidade de assimetria" na bolsa de valores e os cuidados básicos antes de decidir investir em ações.',
         'image' => '/assets/img/post-bolsa-de-valores-assimetria.jpg',
@@ -2049,6 +2116,11 @@ $posts = [
 </div>
 
 <p>Quer simular diferentes cenários de investimento antes de decidir? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos</a> gratuito.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://borainvestir.b3.com.br/noticias/eleicoes-2026-analistas-apontam-cenario-na-bolsa-oportunidades-e-alertas/" target="_blank" rel="noopener">B3 Bora Investir - Eleições 2026: cenário na bolsa, oportunidades e alertas</a></li>
+</ul>
 ',
         'tags' => 'Bolsa de valores, Investimentos',
     ],
@@ -2058,6 +2130,7 @@ $posts = [
         'title' => 'Tecnologia na Gestão Financeira das Empresas',
         'category' => ['Educação'],
         'date' => '2026-07-25',
+        'updated' => '2026-12-28',
         'read_time' => '4 min',
         'excerpt' => 'Veja como tecnologia, inteligência artificial e critérios ESG estão mudando a gestão financeira corporativa e o que isso significa para pequenos negócios.',
         'image' => '/assets/img/post-transformacao-financas-gestao-corporativa.jpg',
@@ -2066,7 +2139,7 @@ $posts = [
 <p>A gestão financeira corporativa está passando por uma transformação acelerada, impulsionada por três forças principais: a volatilidade das taxas de juros, o avanço da inteligência artificial aplicada a finanças e a crescente importância dos critérios ESG na avaliação de empresas. Entender essas mudanças ajuda até pequenos negócios a se prepararem para um cenário de crédito e gestão cada vez mais orientado por dados.</p>
 
 <h2>Volatilidade de Juros Exige Mais Planejamento</h2>
-<p>Em um cenário de juros que oscilam com mais frequência, empresas de todos os portes precisam revisar seu planejamento financeiro com mais regularidade. Decisões que antes eram tomadas uma vez por ano — como renegociação de linhas de crédito ou definição de política de preços — passaram a exigir revisão trimestral ou até mensal em setores mais sensíveis a juros.</p>
+<p>Em um cenário de juros que oscilam com mais frequência, empresas de todos os portes precisam revisar seu planejamento financeiro com mais regularidade. Decisões que antes eram tomadas uma vez por ano — como renegociação de linhas de crédito ou definição de política de preços — podem pedir revisão trimestral ou até mensal em setores mais sensíveis a juros.</p>
 
 <h2>Inteligência Artificial na Análise Financeira</h2>
 <p>Ferramentas de IA já são usadas para automatizar conciliação bancária, prever fluxo de caixa com mais precisão e identificar padrões de inadimplência antes que se tornem um problema grave. Para pequenas e médias empresas, essas ferramentas — muitas vezes embutidas em softwares de gestão acessíveis — reduzem a dependência de grandes equipes financeiras para ter uma visão clara das finanças.</p>
@@ -2090,6 +2163,11 @@ $posts = [
 </div>
 
 <p>Quer organizar o fluxo de caixa do seu negócio? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://agenciasebrae.com.br/inovacao-e-tecnologia/inteligencia-artificial-ajuda-pequenos-negocios-a-melhorar-praticas-esg/" target="_blank" rel="noopener">Agência Sebrae - IA ajuda pequenos negócios em práticas ESG</a></li>
+</ul>
 ',
         'tags' => 'Pequenas empresas, Economia brasileira',
     ],
@@ -2150,6 +2228,7 @@ $posts = [
         'title' => 'Crédito para Motorista de Aplicativo: Como Funciona',
         'category' => ['Score de Crédito'],
         'date' => '2026-07-24',
+        'updated' => '2026-12-28',
         'read_time' => '5 min',
         'excerpt' => 'Veja como motoristas de aplicativo podem comprovar renda e acessar crédito mais justo, mesmo sem carteira assinada e com renda variável.',
         'image' => '/assets/img/post-motorista-de-aplicativo.jpg',
@@ -2187,6 +2266,11 @@ $posts = [
 </div>
 
 <p>Quer simular quanto cabe no seu orçamento considerando renda variável? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-05/entenda-como-funciona-o-move-aplicativos-para-motoristas-e-taxistas" target="_blank" rel="noopener">Agência Brasil - Como funciona o Move Aplicativos</a></li>
+</ul>
 ',
         'tags' => 'Motoristas de app, Empréstimos, MEI',
     ],
@@ -2196,6 +2280,7 @@ $posts = [
         'title' => 'Dívidas sem Garantia no Cartão: Por Que Preocupam o BC',
         'category' => ['Notícias'],
         'date' => '2026-07-24',
+        'updated' => '2026-12-28',
         'read_time' => '4 min',
         'excerpt' => 'Entenda por que dívidas sem garantia, como o rotativo do cartão de crédito, preocupam o Banco Central e como esse tipo de crédito afeta seu orçamento.',
         'image' => '/assets/img/post-perigo-cartao-credito-banco-central.jpg',
@@ -2226,6 +2311,11 @@ $posts = [
 </div>
 
 <p>Quer organizar suas dívidas e reduzir a exposição a juros altos? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://www.infomoney.com.br/economia/parte-da-divida-dos-brasileiros-e-pouco-sensivel-a-politica-monetaria-diz-galipolo/" target="_blank" rel="noopener">InfoMoney - Galípolo sobre dívidas pouco sensíveis à política monetária</a></li>
+</ul>
 ',
         'tags' => 'Juros, Dívidas, Economia brasileira',
     ],
@@ -2235,6 +2325,7 @@ $posts = [
         'title' => 'Cursos Gratuitos da B3 sobre Investimentos',
         'category' => ['Educação'],
         'date' => '2026-07-22',
+        'updated' => '2026-12-28',
         'read_time' => '4 min',
         'excerpt' => 'Conheça os cursos gratuitos da B3 sobre investimentos e educação financeira, para quem quer aprender a investir sem gastar nada.',
         'image' => '/assets/img/post-cursos-gratuitos-b3.jpg',
@@ -2272,6 +2363,11 @@ $posts = [
 </div>
 
 <p>Quer simular seus primeiros investimentos depois de aprender os fundamentos? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos</a> gratuito.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://www.b3.com.br/en/educacao" target="_blank" rel="noopener">B3 - Educação</a></li>
+</ul>
 ',
         'tags' => 'Investimentos, Bolsa de valores',
     ],
@@ -2281,6 +2377,7 @@ $posts = [
         'title' => 'Cartão de Crédito para Controlar as Despesas do Dia a Dia',
         'category' => ['Cartão de Crédito'],
         'date' => '2026-07-22',
+        'updated' => '2026-12-28',
         'read_time' => '6 min',
         'excerpt' => 'Veja como usar o cartão de crédito como ferramenta de gestão de despesas do dia a dia, sem cair na armadilha de gastar mais do que planeja.',
         'image' => '/assets/img/post-cartao-credito-gestao-despesas.jpg',
@@ -2315,6 +2412,11 @@ $posts = [
 </div>
 
 <p>Quer organizar seus gastos mensais, incluindo os do cartão de crédito? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://www.bcb.gov.br/pre/pef/port/folder_serie_II_cartao_credito_utilize%20forma_consciente.pdf" target="_blank" rel="noopener">Banco Central - Cartão de crédito: utilize de forma consciente (PDF)</a></li>
+</ul>
 ',
         'tags' => 'Controle de gastos',
     ],
@@ -2532,7 +2634,7 @@ $posts = [
 </ul>
 
 <h2>Como Funciona a Licença-Maternidade no Orçamento</h2>
-<p>Durante a licença-maternidade, trabalhadoras com carteira assinada recebem o salário-maternidade, pago pelo INSS (através da empresa, no caso de empregadas) com valor equivalente à remuneração integral na maioria dos casos. Já para autônomas e microempreendedoras, o cálculo segue regras próprias, ligadas às contribuições (confira o valor no INSS), o que pode representar uma redução real de renda nesse período — algo que precisa ser considerado no planejamento com antecedência.</p>
+<p>Durante a licença-maternidade, trabalhadoras com carteira assinada recebem o salário-maternidade, pago pelo INSS (através da empresa, no caso de empregadas) com valor equivalente à remuneração integral na maioria dos casos. Já para contribuintes individuais, como autônomas e MEIs, a lei prevê em geral 1/12 da soma dos 12 últimos salários de contribuição, apurados em até 15 meses (confira o seu caso no INSS), o que pode representar uma redução real de renda nesse período — algo que precisa ser considerado no planejamento com antecedência.</p>
 
 <h2>Os Gastos Recorrentes Depois do Nascimento</h2>
 <p>Depois que o bebê chega, os gastos se tornam mensais e recorrentes: fraldas, itens de higiene, alimentação (fórmula ou acessórios de amamentação), consultas pediátricas de rotina e, eventualmente, creche. Diferente dos gastos pontuais do enxoval, esses custos entram no orçamento fixo da família por anos.</p>
@@ -2552,6 +2654,12 @@ $posts = [
 </div>
 
 <p>Quer organizar o orçamento familiar para a chegada do bebê? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://www.gov.br/pt-br/servicos/solicitar-salario-maternidade-urbano" target="_blank" rel="noopener">gov.br - Solicitar salário-maternidade urbano</a></li>
+    <li><a href="https://planalto.gov.br/ccivil_03/LEIS/L8213compilado.htm" target="_blank" rel="noopener">Planalto - Lei 8.213/1991 (arts. 72 e 73)</a></li>
+</ul>
 ',
         'tags' => 'Finanças em família, Controle de gastos',
     ],
@@ -2605,6 +2713,7 @@ $posts = [
         'title' => 'Saúde Mental e Financeira: a Conexão Entre Elas',
         'category' => ['Finanças'],
         'date' => '2026-07-17',
+        'updated' => '2026-12-28',
         'read_time' => '5 min',
         'excerpt' => 'Entenda a conexão entre saúde mental e saúde financeira, como uma afeta a outra, e práticas simples para cuidar das duas ao mesmo tempo.',
         'image' => '/assets/img/post-saude-mental-financeira.jpg',
@@ -2642,6 +2751,12 @@ $posts = [
 </div>
 
 <p>Quer dar o primeiro passo organizando suas finanças com mais clareza? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://www.serasa.com.br/imprensa/brasileiros-declaram-que-problemas-financeiros-afetam-sua-saude-mental/" target="_blank" rel="noopener">Serasa - Problemas financeiros e saúde mental</a></li>
+    <li><a href="https://borainvestir.b3.com.br/objetivos-financeiros/organizar-as-contas/brasileiros-se-preocupam-mais-com-dinheiro-do-que-com-saude-e-familia-aponta-pesquisa/" target="_blank" rel="noopener">B3 Bora Investir - Brasileiros se preocupam mais com dinheiro do que com saúde e família</a></li>
+</ul>
 ',
         'tags' => 'Finanças em família, Controle de gastos',
     ],
@@ -2651,6 +2766,7 @@ $posts = [
         'title' => 'Como Usar Inteligência Artificial para Aprender a Investir',
         'category' => ['Finanças'],
         'date' => '2026-07-17',
+        'updated' => '2026-12-28',
         'read_time' => '4 min',
         'excerpt' => 'Veja como a inteligência artificial pode ajudar no aprendizado sobre investimentos, e os limites de confiar em IA para decisões financeiras.',
         'image' => '/assets/img/post-ia-investimentos.jpg',
@@ -2690,6 +2806,11 @@ $posts = [
 </div>
 
 <p>Quer simular cenários de investimento com números reais? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos</a> gratuito.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://borainvestir.b3.com.br/objetivos-financeiros/investir-melhor/chatbot-do-tesouro-direto-e-claude-ia-ajudam-a-avaliar-investimentos-mas-com-cuidado/" target="_blank" rel="noopener">B3 Bora Investir - Chatbot do Tesouro Direto e IA: cuidados</a></li>
+</ul>
 ',
         'tags' => 'Investimentos',
     ],
@@ -2806,12 +2927,13 @@ $posts = [
         'title' => 'Dívidas com a Caixa no Serasa: Como Negociar com Desconto',
         'category' => ['Renegociação'],
         'date' => '2026-07-13',
+        'updated' => '2026-12-28',
         'read_time' => '4 min',
         'excerpt' => 'Veja como negociar dívidas com a Caixa Econômica Federal pelo Serasa Limpa Nome, o passo a passo da consulta e como simular o acordo.',
         'image' => '/assets/img/post-dividas-caixa-serasa.jpg',
         'full' => true,
         'content' => '
-<p>Negociar dívidas com a Caixa Econômica Federal pelo Serasa costuma ser uma das formas mais acessíveis de conseguir descontos relevantes para quem está com pendências em atraso junto ao banco. A Caixa mantém parceria contínua com a plataforma Serasa Limpa Nome, oferecendo condições especiais de negociação para diferentes tipos de dívida, de cartão de crédito a empréstimos.</p>
+<p>Negociar dívidas com a Caixa Econômica Federal pelo Serasa costuma ser uma das formas mais acessíveis de conseguir descontos relevantes para quem está com pendências em atraso junto ao banco. A Caixa mantém parceria contínua com a plataforma Serasa Limpa Nome, oferecendo condições especiais de negociação para diferentes tipos de dívida, como crédito pessoal, consignado e cheque especial. Segundo a Serasa, contratos de cartão de crédito e de habitação não estão disponíveis por enquanto na plataforma.</p>
 
 <h2>Por Que a Caixa Oferece Descontos Através do Serasa</h2>
 <p>Assim como outros grandes bancos, a Caixa entende que recuperar parte do valor de uma dívida antiga — mesmo com desconto significativo — costuma ser mais vantajoso do que manter a pendência em aberto indefinidamente. Dívidas mais antigas, em especial, tendem a receber os maiores percentuais de desconto, já que a expectativa de recuperação integral desses valores é historicamente mais baixa.</p>
@@ -2820,18 +2942,18 @@ $posts = [
 <h3>1. Consulte Seu CPF no Serasa</h3>
 <p>Acesse o site ou aplicativo do Serasa e faça login com seu CPF. A consulta às suas pendências é gratuita e mostra todas as dívidas registradas por empresas credoras parceiras, incluindo a Caixa.</p>
 <h3>2. Verifique as Ofertas Disponíveis Para Sua Dívida</h3>
-<p>Se a Caixa tiver alguma pendência registrada em seu nome, o Serasa costuma mostrar diretamente a oferta de negociação disponível, já com o percentual de desconto e as opções de parcelamento.</p>
+<p>Se a Caixa tiver alguma pendência registrada em seu nome, o Serasa costuma mostrar diretamente a oferta de negociação disponível, já com o percentual de desconto. Segundo a Serasa, as ofertas da Caixa na plataforma são apenas para pagamento à vista.</p>
 <h3>3. Simule as Condições de Pagamento</h3>
-<p>Antes de fechar o acordo, simule diferentes cenários — pagamento à vista costuma trazer o maior desconto, mas vale comparar com o parcelamento se o valor à vista não couber no orçamento.</p>
+<p>Antes de fechar o acordo, simule diferentes cenários — na Serasa, o acordo com a Caixa é à vista; se o valor não couber no orçamento, consulte os canais da própria Caixa sobre outras opções.</p>
 <h3>4. Confirme e Formalize o Acordo</h3>
 <p>Depois de escolher a condição, o acordo é formalizado diretamente pela plataforma, geralmente com pagamento via boleto ou Pix.</p>
 <h3>5. Acompanhe a Baixa do Nome</h3>
-<p>Após a confirmação do pagamento (ou da primeira parcela, dependendo do acordo), a baixa da negativação costuma ocorrer em até cinco dias úteis.</p>
+<p>Após o pagamento, a Caixa tem até cinco dias úteis para pedir a baixa da negativação na Serasa.</p>
 
 <h2>Cuidados Antes de Fechar o Acordo</h2>
 <ul>
     <li>Confirme que a dívida realmente está no seu nome e com o valor correto antes de negociar;</li>
-    <li>Avalie se o valor da parcela (se optar por parcelar) cabe confortavelmente no orçamento mensal, considerando outras dívidas em aberto;</li>
+    <li>Se negociar um parcelamento diretamente com a Caixa, avalie se a parcela cabe confortavelmente no orçamento mensal, considerando outras dívidas em aberto;</li>
     <li>Guarde o comprovante do acordo e do pagamento, mesmo depois da baixa no Serasa.</li>
 </ul>
 
@@ -2843,6 +2965,11 @@ $posts = [
 </div>
 
 <p>Quer simular quanto cabe no seu orçamento antes de negociar? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://www.serasa.com.br/limpa-nome-online/parceiros/caixa/" target="_blank" rel="noopener">Serasa Limpa Nome - Negociar dívida Caixa</a></li>
+</ul>
 ',
         'tags' => 'Nome negativado, Dívidas, Empréstimos',
     ],
@@ -2962,6 +3089,7 @@ $posts = [
         'title' => 'Existe Cartão de Crédito Sem Limite? Mito ou Verdade',
         'category' => ['Cartão de Crédito'],
         'date' => '2026-08-19',
+        'updated' => '2026-12-28',
         'read_time' => '4 min',
         'excerpt' => 'Descubra se existe cartão de crédito sem limite de verdade, como funcionam os cartões que parecem "ilimitados" e as alternativas disponíveis no mercado.',
         'image' => '/assets/img/post-existe-cartao-credito-sem-limite.jpg',
@@ -2993,6 +3121,11 @@ $posts = [
 </div>
 
 <p>Quer simular o impacto de diferentes limites e formas de parcelamento no seu orçamento? Use nosso <a href="/simuladores-financeiros.php">simulador de juros e parcelas</a> gratuito.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://blog.nubank.com.br/existe-cartao-de-credito-sem-limite/" target="_blank" rel="noopener">Blog Nubank - Existe cartão de crédito sem limite?</a></li>
+</ul>
 ',
         'tags' => 'Juros',
     ],
@@ -3354,6 +3487,11 @@ $posts = [
 </div>
 
 <p>Quer simular quanto seu investimento pode render até o vencimento? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos</a> gratuito.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://tesourodireto.com.br/produtos/titulos/ipca-mais" target="_blank" rel="noopener">Tesouro Direto - Tesouro IPCA+</a></li>
+</ul>
 ',
         'tags' => 'Renda fixa, Investimentos, Inflação',
     ],
