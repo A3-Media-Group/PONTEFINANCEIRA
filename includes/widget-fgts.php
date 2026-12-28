@@ -151,7 +151,7 @@
     }
 
     #fgts-aviso-field{
-      max-height: 96px;
+      max-height: 140px;
       opacity: 1;
       overflow:hidden;
       transition: max-height .25s ease, opacity .2s ease, margin .25s ease;
@@ -338,7 +338,7 @@
             <option value="trabalhado">Trabalhado</option>
             <option value="indenizado">Indenizado</option>
           </select>
-          <div class="fgts-hint">No aviso indenizado, o empregador também recolhe 8% de FGTS sobre esse período.</div>
+          <div class="fgts-hint">No aviso indenizado, há 8% de FGTS sobre o aviso (no comum acordo, sobre a metade). Estimativa com aviso de 30 dias.</div>
         </div>
 
         <button type="button" id="fgts-btn-calcular" class="fgts-btn">Calcular rescisão do FGTS</button>
@@ -350,7 +350,7 @@
         <div class="fgts-line">
           <div class="fgts-line-label">
             FGTS do mês da rescisão / aviso prévio
-            <small>8% sobre o salário (e sobre o aviso, se indenizado)</small>
+            <small>8% sobre o salário (e sobre o aviso indenizado; metade no comum acordo)</small>
           </div>
           <div class="fgts-line-value" id="fgts-out-mes">R$ 0,00</div>
         </div>
@@ -517,12 +517,15 @@
     var fgtsMesRescisao = salarioBruto * ALIQUOTA_FGTS_MENSAL;
 
     // 2) Se houver aviso prévio indenizado, o empregador também recolhe
-    //    8% de FGTS sobre o valor do aviso (equivalente a 1 salário).
+    //    8% de FGTS sobre o valor do aviso (1 salário; metade no comum acordo).
     //    No aviso trabalhado, o depósito já ocorre normalmente dentro do
     //    mês trabalhado e não gera um recolhimento "extra" para este cálculo.
     var fgtsAvisoIndenizado = 0;
     if (aviso === "indenizado" && (motivo === "sem_justa_causa" || motivo === "comum_acordo")){
-      fgtsAvisoIndenizado = salarioBruto * ALIQUOTA_FGTS_MENSAL;
+      // Comum acordo (art. 484-A): o aviso indenizado é pago pela metade,
+      // então o FGTS sobre ele também incide sobre a metade.
+      var fatorAviso = motivo === "comum_acordo" ? 0.5 : 1;
+      fgtsAvisoIndenizado = salarioBruto * fatorAviso * ALIQUOTA_FGTS_MENSAL;
     }
 
     var fgtsDoMes = fgtsMesRescisao + fgtsAvisoIndenizado;

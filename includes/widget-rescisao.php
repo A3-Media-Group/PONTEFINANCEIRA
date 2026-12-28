@@ -49,8 +49,7 @@
           <label for="crAviso">Aviso Prévio</label>
           <select id="crAviso">
             <option value="trabalhado">Trabalhado</option>
-            <option value="indenizado">Indenizado</option>
-            <option value="dispensado">Dispensado / Não cumprido</option>
+            <option value="indenizado">Indenizado pela empresa (ou trabalho dispensado)</option>
           </select>
         </div>
 
@@ -110,6 +109,8 @@
         <strong id="crTotalLiquido">R$ 0,00</strong>
       </div>
 
+      <p id="crAvisoNegativo" class="cr-error" role="alert" hidden></p>
+
       <div class="cr-fgts-box">
         <h4>FGTS e Multa Rescisória</h4>
         <div class="cr-fgts-grid">
@@ -132,7 +133,8 @@
       <p class="cr-disclaimer">
         * Simulação com finalidade informativa, baseada em regras simplificadas da CLT e em tabelas
         de INSS/IRRF vigentes cadastradas neste código. Valores podem variar conforme convenção coletiva,
-        histórico salarial e particularidades do contrato. Consulte o RH da empresa ou um contador/advogado
+        histórico salarial e particularidades do contrato. No comum acordo com aviso indenizado, a projeção
+        integral do aviso em 13º e férias é uma interpretação e pode ser tratada de outra forma pela empresa. Consulte o RH da empresa ou um contador/advogado
         trabalhista para o valor oficial.
       </p>
     </div>
@@ -517,13 +519,28 @@
     return Math.min(meses, 12);
   }
 
+  // Soma meses a uma data, respeitando o fim do mês (31/01 + 1 mês = 28/02)
+  function somarMeses(data, n) {
+    const ultimoDia = new Date(data.getFullYear(), data.getMonth() + n + 1, 0).getDate();
+    return new Date(data.getFullYear(), data.getMonth() + n, Math.min(data.getDate(), ultimoDia), 12);
+  }
+
+  // Avos de férias: meses contados a partir do início do período aquisitivo
+  // (aniversário da admissão); fração superior a 14 dias vale 1/12 (art. 146 CLT).
+  function contarAvosFerias(inicio, fim) {
+    const fimExclusivo = new Date(fim.getFullYear(), fim.getMonth(), fim.getDate() + 1, 12);
+    let meses = 0;
+    while (somarMeses(inicio, meses + 1) <= fimExclusivo) meses++;
+    const resto = Math.round((fimExclusivo - somarMeses(inicio, meses)) / 86400000);
+    return meses + (resto >= 15 ? 1 : 0);
+  }
+
   // Retorna a data do último "aniversário" de admissão (início do período
   // aquisitivo atual de férias) igual ou anterior à data de demissão.
   function ultimoAniversarioAdmissao(admissao, demissao) {
-    let aniversario = new Date(demissao.getFullYear(), admissao.getMonth(), admissao.getDate(), 12);
-    if (aniversario > demissao) aniversario.setFullYear(aniversario.getFullYear() - 1);
-    if (aniversario < admissao) aniversario = new Date(admissao);
-    return aniversario;
+    let anos = demissao.getFullYear() - admissao.getFullYear();
+    if (somarMeses(admissao, anos * 12) > demissao) anos--;
+    return somarMeses(admissao, Math.max(anos, 0) * 12);
   }
 
   // Anos completos de contrato (usado para calcular dias de aviso prévio)
@@ -626,7 +643,28 @@
     }
   });
 
+  // Opções de aviso conforme o motivo: só quem pede demissão pode deixar de
+  // cumprir (desconta) ou ser dispensado de cumprir (não desconta).
+  const campoMotivo = document.getElementById('crMotivo');
+  const campoAviso = document.getElementById('crAviso');
+  const OPCOES_AVISO = {
+    empregador: [['trabalhado', 'Trabalhado'], ['indenizado', 'Indenizado pela empresa (ou trabalho dispensado)']],
+    pedido_demissao: [['trabalhado', 'Trabalhado'], ['nao_cumprido', 'Não cumprido (empresa desconta)'],
+                      ['dispensado', 'Dispensado pela empresa (sem desconto)']],
+    justa_causa: [['nao_se_aplica', 'Não se aplica']]
+  };
+  function atualizarAvisos() {
+    const atual = campoAviso.value;
+    const opcoes = OPCOES_AVISO[campoMotivo.value] || OPCOES_AVISO.empregador;
+    campoAviso.innerHTML = '';
+    opcoes.forEach(function (o) { campoAviso.add(new Option(o[1], o[0])); });
+    if (opcoes.some(function (o) { return o[0] === atual; })) campoAviso.value = atual;
+  }
+  campoMotivo.addEventListener('change', atualizarAvisos);
+  atualizarAvisos();
+
   form.addEventListener('reset', function () {
+    setTimeout(atualizarAvisos, 0);
     painelResultado.hidden = true;
     painelErro.hidden = true;
   });
@@ -650,58 +688,59 @@
     if (demissao <= admissao) throw new Error('A data de demissão deve ser posterior à data de admissão.');
 
     // ---- Dias trabalhados no mês da rescisão (Saldo de Salário) ----
-    let diasSaldo;
-    if (admissao.getFullYear() === demissao.getFullYear() && admissao.getMonth() === demissao.getMonth()) {
-      diasSaldo = demissao.getDate() - admissao.getDate() + 1;
-    } else {
-      diasSaldo = demissao.getDate();
-    }
+    const mesmoMes = admissao.getFullYear() === demissao.getFullYear() && admissao.getMonth() === demissao.getMonth();
+    const ultimoDiaMes = new Date(demissao.getFullYear(), demissao.getMonth() + 1, 0).getDate();
+    const primeiroDia = mesmoMes ? admissao.getDate() : 1;
+    // Mês completo = salário integral (30 dias), seja o mês de 28, 29, 30 ou 31 dias
+    const diasSaldo = (primeiroDia === 1 && demissao.getDate() === ultimoDiaMes)
+      ? 30
+      : Math.min(demissao.getDate() - primeiroDia + 1, 30);
     const saldoSalario = arredondar((salario / 30) * diasSaldo);
 
-    // ---- Projeção do aviso prévio indenizado (regra simplificada: +1 mês
-    // no cômputo de 13º e férias quando o aviso não é trabalhado) ----
-    const avisoNaoTrabalhado = (aviso === 'indenizado' || aviso === 'dispensado');
-    const projetaAviso = avisoNaoTrabalhado && motivo !== 'justa_causa' && motivo !== 'pedido_demissao';
-    const mesesProjecao = projetaAviso ? 1 : 0;
-
-    // ---- Dias de aviso prévio (30 dias + 3 por ano completo, máx. 90) ----
+    // ---- Dias de aviso prévio (30 dias + 3 por ano completo, máx. 90 - Lei 12.506) ----
     const anos = anosCompletos(admissao, demissao);
     const diasAvisoPrevio = Math.min(30 + (3 * anos), 90);
+
+    // ---- Projeção do aviso indenizado no tempo de serviço (art. 487, § 1º) ----
+    const avisoIndenizado = aviso === 'indenizado' && (motivo === 'sem_justa_causa' || motivo === 'acordo');
+    const fimProjetado = new Date(demissao);
+    if (avisoIndenizado) fimProjetado.setDate(fimProjetado.getDate() + diasAvisoPrevio);
 
     // ---- Valor do aviso prévio indenizado (verba adicional) ----
     let valorAvisoIndenizado = 0;
     let descontoAvisoNaoCumprido = 0;
 
-    if (motivo === 'sem_justa_causa' && avisoNaoTrabalhado) {
+    if (motivo === 'sem_justa_causa' && avisoIndenizado) {
       valorAvisoIndenizado = arredondar((salario / 30) * diasAvisoPrevio);
-    } else if (motivo === 'acordo' && avisoNaoTrabalhado) {
+    } else if (motivo === 'acordo' && avisoIndenizado) {
       // Comum acordo (Art. 484-A CLT): aviso prévio indenizado pago pela metade
       valorAvisoIndenizado = arredondar(((salario / 30) * diasAvisoPrevio) * 0.5);
-    } else if (motivo === 'pedido_demissao' && aviso === 'indenizado') {
+    } else if (motivo === 'pedido_demissao' && aviso === 'nao_cumprido') {
       // Empregado não cumpriu o aviso e a empresa não dispensou a exigência:
-      // desconto de 30 dias sobre o saldo devido ao empregado.
+      // desconto de 30 dias (art. 487, § 2º).
       descontoAvisoNaoCumprido = arredondar((salario / 30) * 30);
     }
 
-    // ---- 13º Salário Proporcional ----
-    let valor13 = 0;
-    let meses13 = 0;
+    // ---- 13º Salário Proporcional (um por ano; o aviso projetado pode virar o ano) ----
+    const decimos = [];
     if (motivo !== 'justa_causa') {
-      const inicioAno = new Date(demissao.getFullYear(), 0, 1, 12);
-      const inicioPeriodo13 = admissao > inicioAno ? admissao : inicioAno;
-      meses13 = Math.min(contarAvos(inicioPeriodo13, demissao) + mesesProjecao, 12);
-      valor13 = arredondar((salario / 12) * meses13);
+      for (let ano = demissao.getFullYear(); ano <= fimProjetado.getFullYear(); ano++) {
+        const inicioAno = new Date(ano, 0, 1, 12);
+        const inicio = admissao > inicioAno ? admissao : inicioAno;
+        const fimAno = new Date(ano, 11, 31, 12);
+        const avos = contarAvos(inicio, fimProjetado < fimAno ? fimProjetado : fimAno);
+        if (avos > 0) decimos.push({ ano: ano, avos: avos, valor: arredondar((salario / 12) * avos) });
+      }
     }
 
     // ---- Férias Proporcionais + 1/3 ----
-    let valorFeriasProp = 0;
-    let umTercoFeriasProp = 0;
-    let mesesFerias = 0;
+    const periodosFerias = [];
     if (motivo !== 'justa_causa') {
-      const inicioPeriodoFerias = ultimoAniversarioAdmissao(admissao, demissao);
-      mesesFerias = Math.min(contarAvos(inicioPeriodoFerias, demissao) + mesesProjecao, 12);
-      valorFeriasProp = arredondar((salario / 12) * mesesFerias);
-      umTercoFeriasProp = arredondar(valorFeriasProp / 3);
+      let avos = contarAvosFerias(ultimoAniversarioAdmissao(admissao, demissao), fimProjetado);
+      while (avos > 0) {
+        periodosFerias.push(Math.min(avos, 12));
+        avos -= 12;
+      }
     }
 
     // ---- Férias Vencidas + 1/3 (direito já adquirido; devido mesmo em justa causa) ----
@@ -716,16 +755,25 @@
     // salário e sobre 13º; férias indenizadas e aviso indenizado não sofrem
     // desconto de INSS/IRRF por serem verbas indenizatórias) ----
     const inssSaldo = calcularINSS(saldoSalario);
-    const inss13 = calcularINSS(valor13);
     const irrfSaldo = calcularIRRF(saldoSalario, inssSaldo, dependentes);
-    const irrf13 = calcularIRRF(valor13, inss13, dependentes);
+    decimos.forEach(function (d) {
+      d.inss = calcularINSS(d.valor);
+      d.irrf = calcularIRRF(d.valor, d.inss, dependentes);
+      d.rotulo = decimos.length > 1 ? ' de ' + d.ano : '';
+    });
 
     // ---- Montagem dos Proventos ----
     const proventos = [];
     proventos.push(['Saldo de Salário (' + diasSaldo + ' dias)', saldoSalario]);
-    if (valor13 > 0) proventos.push(['13º Salário Proporcional (' + meses13 + '/12 avos)', valor13]);
-    if (valorFeriasProp > 0) proventos.push(['Férias Proporcionais (' + mesesFerias + '/12 avos)', valorFeriasProp]);
-    if (umTercoFeriasProp > 0) proventos.push(['1/3 Constitucional sobre Férias Proporcionais', umTercoFeriasProp]);
+    decimos.forEach(function (d) {
+      proventos.push(['13º Salário Proporcional' + d.rotulo + ' (' + d.avos + '/12 avos)', d.valor]);
+    });
+    periodosFerias.forEach(function (avos, i) {
+      const nome = i === 0 ? 'Férias Proporcionais' : 'Férias Proporcionais (novo período)';
+      const valor = arredondar((salario / 12) * avos);
+      proventos.push([nome + ' (' + avos + '/12 avos)', valor]);
+      proventos.push(['1/3 Constitucional sobre ' + nome, arredondar(valor / 3)]);
+    });
     if (valorFeriasVencidas > 0) proventos.push(['Férias Vencidas (integral)', valorFeriasVencidas]);
     if (umTercoFeriasVencidas > 0) proventos.push(['1/3 Constitucional sobre Férias Vencidas', umTercoFeriasVencidas]);
     if (valorAvisoIndenizado > 0) proventos.push(['Aviso Prévio Indenizado (' + diasAvisoPrevio + ' dias)', valorAvisoIndenizado]);
@@ -735,9 +783,13 @@
     // ---- Montagem dos Descontos ----
     const descontos = [];
     if (inssSaldo > 0) descontos.push(['INSS sobre Saldo de Salário', inssSaldo]);
-    if (inss13 > 0) descontos.push(['INSS sobre 13º Salário', inss13]);
+    decimos.forEach(function (d) {
+      if (d.inss > 0) descontos.push(['INSS sobre 13º Salário' + d.rotulo, d.inss]);
+    });
     if (irrfSaldo > 0) descontos.push(['IRRF sobre Saldo de Salário', irrfSaldo]);
-    if (irrf13 > 0) descontos.push(['IRRF sobre 13º Salário', irrf13]);
+    decimos.forEach(function (d) {
+      if (d.irrf > 0) descontos.push(['IRRF sobre 13º Salário' + d.rotulo, d.irrf]);
+    });
     if (descontoAvisoNaoCumprido > 0) descontos.push(['Aviso Prévio Não Cumprido (desconto)', descontoAvisoNaoCumprido]);
 
     const totalDescontos = arredondar(descontos.reduce((soma, item) => soma + item[1], 0));
@@ -811,6 +863,13 @@
     document.getElementById('crFgtsMulta').textContent = formatarMoeda(dados.multaFgts);
     document.getElementById('crFgtsTotal').textContent = formatarMoeda(dados.totalDisponivelFgts);
     document.getElementById('crFgtsSaque').textContent = dados.textoSaque;
+
+    const avisoNegativo = document.getElementById('crAvisoNegativo');
+    avisoNegativo.hidden = dados.totalLiquido >= 0;
+    avisoNegativo.textContent = dados.totalLiquido >= 0 ? '' :
+      'Atenção: os descontos superam as verbas em ' + formatarMoeda(-dados.totalLiquido) +
+      '. Você não teria valor a receber. A compensação na rescisão é limitada a um mês de remuneração ' +
+      '(art. 477, § 5º, da CLT): confira o cálculo com o RH, o sindicato ou um advogado.';
 
     painelResultado.hidden = false;
     painelResultado.scrollIntoView({ behavior: 'smooth', block: 'start' });
