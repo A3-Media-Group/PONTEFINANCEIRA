@@ -109,8 +109,8 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo possui caráter exclusivamente educacional e informativo. Os ativos mencionados são apenas exemplos de investimentos disponíveis no mercado e não constituem recomendação de compra, venda ou manutenção de qualquer ativo financeiro. Antes de investir, avalie seu perfil de risco e, se necessário, procure orientação profissional habilitada.</p>
 </div>
 
-<h2>Utilize Nossa Calculadora Financeira</h2>
-<p>Quer descobrir quanto seu dinheiro pode render ao longo do tempo? Acesse agora nossa <a href="/calculadoras.php">calculadora financeira</a> e simule cenários de investimentos, juros compostos, objetivos de patrimônio e aportes mensais.</p>
+<h2>Simule Seus Investimentos</h2>
+<p>Quer descobrir quanto seu dinheiro pode render ao longo do tempo? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
         'tags' => 'investimentos, como investir, investimentos para iniciantes, tesouro direto, renda fixa, ações, juros compostos, educação financeira, independência financeira, planejamento financeiro, reserva de emergência, finanças pessoais',
     ],
@@ -207,69 +207,38 @@ $posts = [
 
     [
         'slug' => 'pix-parcelado-como-funciona',
-        'title' => 'Pix Parcelado: Como Funciona a Nova Forma de Crédito do Banco Central',
+        'title' => 'Pix Parcelado: O Banco Central Desistiu de Regular. O Que Isso Muda Para Você',
         'category' => ['Notícias', 'Cartão de Crédito'],
         'date' => '2026-08-16',
         'read_time' => '4 min',
-        'excerpt' => 'Entenda como funciona o Pix Parcelado, novidade do Banco Central que permite dividir pagamentos em prestações sem precisar de cartão de crédito.',
+        'excerpt' => 'Em dezembro de 2025, o BC desistiu de criar regras para o Pix Parcelado. O crédito no Pix segue sendo oferecido pelos bancos: compare o custo antes de usar.',
         'image' => '/assets/img/post-pix-parcelado.jpg',
         'full' => true,
         'content' => '
-<p>O Pix parcelado começou a ganhar contornos mais claros em 2026, e a pergunta mais comum é simples: como funciona o Pix parcelado na prática? A modalidade, regulamentada pelo Banco Central, promete ampliar o acesso a crédito para milhões de brasileiros que não têm cartão — mas exige atenção a juros e taxas antes de usar.</p>
+<p>Parcelar um pagamento feito por Pix é uma forma de crédito oferecida por bancos e instituições financeiras. Não é uma modalidade padronizada do Banco Central: em dezembro de 2025, depois de adiamentos, o BC desistiu de criar regras específicas para o chamado Pix Parcelado e proibiu as instituições de usar esse nome. Ofertas aparecem com nomes como Pix no crédito ou Parcele no Pix.</p>
 
-<h2>O Que É o Pix Parcelado</h2>
-<p>O Pix parcelado permite que o pagador divida o valor de uma transferência em várias prestações, mesmo sem usar cartão de crédito. Na prática, funciona como um parcelamento: quem recebe o pagamento tem o valor integral creditado na hora, exatamente como em um Pix comum, enquanto quem paga assume as parcelas, geralmente acrescidas de juros.</p>
-<p>Segundo o Banco Central, a expectativa é de que a ferramenta amplie o acesso a crédito para uma parcela relevante da população que hoje está fora do sistema tradicional de cartões — um público estimado em dezenas de milhões de pessoas.</p>
+<h2>Como Funciona na Prática</h2>
+<p>Para quem recebe, o valor cai à vista, como em qualquer Pix. Quem paga assume com o banco um empréstimo ou um lançamento no cartão, a ser quitado em parcelas, normalmente com juros e IOF. Como não há padrão único, taxas, prazos e forma de cobrança mudam de uma instituição para outra.</p>
 
-<h2>Como Funciona para Quem Paga e Quem Recebe</h2>
+<h2>O Que Conferir Antes de Confirmar</h2>
 <ul>
-    <li><strong>Quem recebe:</strong> o dinheiro cai na conta imediatamente, como em qualquer Pix — a instituição financeira do pagador assume o risco do parcelamento;</li>
-    <li><strong>Quem paga:</strong> escolhe o número de parcelas no momento da transação e passa a pagar prestações mensais, com juros definidos pela instituição financeira;</li>
-    <li><strong>Comércio:</strong> pode oferecer o Pix parcelado como alternativa ao cartão de crédito, inclusive para clientes que não possuem cartão.</li>
+    <li>A taxa de juros e o <a href="/artigo/o-que-e-cet-custo-efetivo-total-emprestimos">Custo Efetivo Total (CET)</a>;</li>
+    <li>O número e o valor das parcelas e o total que você vai pagar;</li>
+    <li>Se o débito entra na fatura do cartão ou vira um empréstimo separado;</li>
+    <li>O que acontece em caso de atraso.</li>
 </ul>
 
-<h2>Regras do Banco Central para 2026</h2>
-<p>Para evitar armadilhas nas prestações, o Banco Central determinou que as instituições sejam obrigadas a informar de forma clara, antes da confirmação do pagamento:</p>
-<ul>
-    <li>A taxa de juros cobrada na operação;</li>
-    <li>O Custo Efetivo Total (CET) do parcelamento;</li>
-    <li>O número e o valor de cada parcela;</li>
-    <li>Eventuais encargos adicionais em caso de atraso no pagamento.</li>
-</ul>
-<p>Essa exigência de transparência busca padronizar a modalidade como uma alternativa de crédito regulada, evitando que o Pix parcelado se torne uma nova fonte de endividamento sem informação clara ao consumidor.</p>
-
-<h2>Pix Parcelado x Cartão de Crédito: Vale a Pena?</h2>
-<p>Antes de escolher o Pix parcelado para uma compra, vale comparar o CET oferecido com o custo do cartão de crédito ou de outras linhas, como o crédito pessoal. Como o parcelamento é uma forma de crédito, os juros podem variar bastante entre instituições — e, assim como no cartão, atrasar uma parcela pode gerar multa, juros e negativação do CPF.</p>
-<p>Para quem já usa bem o cartão de crédito e paga a fatura em dia, o Pix parcelado pode não trazer vantagem relevante. Já para quem não tem cartão ou prefere não usá-lo, a modalidade amplia as opções de parcelamento — mas exige o mesmo cuidado: parcelar apenas o que cabe no orçamento do mês.</p>
-<p>Se você ainda está decidindo qual meio de pagamento faz mais sentido no dia a dia, nosso guia sobre <a href="/artigo/escolher-melhor-cartao-credito">como escolher o melhor cartão de crédito</a> ajuda a comparar taxas e benefícios antes de bater o martelo.</p>
-
-<h2>O Pix Já Domina os Pagamentos no Brasil</h2>
-<p>O avanço do Pix parcelado acontece em um momento em que o meio de pagamento já lidera as transações no país, respondendo por mais da metade de todas as operações de pagamento realizadas por aqui. Esse volume é parte do motivo pelo qual o Banco Central trata a nova modalidade com cautela regulatória: qualquer falha na comunicação de juros afetaria um número muito grande de pessoas de uma só vez.</p>
-<p>Vale lembrar que o Pix parcelado é diferente do impacto que o Pix tradicional já teve nas taxas de cartão de crédito — tema que também já exploramos no artigo sobre o <a href="/artigo/pix-taxas-cartao">impacto da criação do Pix nas taxas de cartão</a>.</p>
-
-<h2>Cuidados Antes de Usar o Pix Parcelado</h2>
-<ul>
-    <li>Compare sempre o CET informado antes de confirmar o parcelamento, não apenas o valor da parcela;</li>
-    <li>Verifique se o valor total parcelado cabe no seu orçamento mensal, incluindo outras dívidas em aberto;</li>
-    <li>Evite parcelar compras de baixo valor que poderiam ser pagas à vista sem comprometer o mês;</li>
-    <li>Fique atento a golpes: desconfie de cobranças de parcelamento fora do aplicativo oficial do seu banco.</li>
-</ul>
-
-<h2>Conclusão</h2>
-<p>O Pix parcelado chega como mais uma alternativa de crédito no Brasil, com potencial de incluir quem hoje não tem acesso a cartão. As regras do Banco Central para transparência de juros e CET são um avanço, mas a responsabilidade final de usar a modalidade com equilíbrio continua sendo do consumidor — comparar custos e respeitar o orçamento seguem sendo o caminho mais seguro.</p>
+<h2>Vale a Pena?</h2>
+<p>Se houver juros, pagar à vista sai mais barato. Para quem precisa parcelar, compare o CET com o do cartão sem juros oferecido pela loja e com um empréstimo pessoal. Atraso gera multa e juros e pode levar à negativação do CPF. Desconfie de cobranças feitas fora do aplicativo do seu banco.</p>
 
 <div class="callout">
-    <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Condições, prazos e disponibilidade do Pix parcelado podem variar entre instituições financeiras — confirme sempre diretamente no aplicativo do seu banco.</p>
+    <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Condições variam entre instituições.</p>
 </div>
 
 <h2>Fontes</h2>
 <ul>
-    <li>InfoMoney — <a href="https://www.infomoney.com.br/minhas-financas/pix-parcelado-chega-para-competir-com-cartao-de-credito-veja-diferencas/" target="_blank" rel="noopener">Pix Parcelado chega para competir com cartão de crédito: veja diferenças</a></li>
-    <li>InfoMoney — <a href="https://www.infomoney.com.br/minhas-financas/pix-parcelado-deve-ser-lancado-em-setembro-diz-banco-central/" target="_blank" rel="noopener">Pix parcelado deve ser lançado em setembro, diz Banco Central</a></li>
-    <li>Banco Central do Brasil (BCB) — Diretrizes regulatórias do Pix Parcelado, 2026</li>
+    <li><a href="https://www.opovo.com.br/noticias/economia/2025/12/04/apos-adiamentos-banco-central-desiste-de-regular-pix-parcelado.html" target="_blank" rel="noopener">O Povo: após adiamentos, Banco Central desiste de regular Pix Parcelado</a></li>
 </ul>
-
-<p>Quer organizar melhor o orçamento antes de parcelar qualquer compra? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> para planejar gastos e evitar surpresas na fatura.</p>
 ',
         'tags' => 'pix parcelado como funciona, pix parcelado banco central, crédito pelo pix, cet pix parcelado, cartão de crédito',
     ],
@@ -338,7 +307,7 @@ $posts = [
     <li>InfoMoney — <a href="https://www.infomoney.com.br/mercados/executivos-de-bancoes-brasileiros-nao-veem-fim-para-inadimplencia-recorde-em-2026/" target="_blank" rel="noopener">Executivos de bancões brasileiros não veem fim para inadimplência recorde em 2026</a></li>
 </ul>
 
-<p>Quer organizar suas dívidas e planejar a quitação? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de rescisão, FGTS e orçamento para dar o próximo passo.</p>
+<p>Quer organizar suas dívidas e planejar a quitação? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'como saber se meu nome está sujo, consultar nome sujo grátis, inadimplência no brasil 2026, negociar dívidas atrasadas, score de crédito',
         'faq' => [
@@ -392,7 +361,7 @@ $posts = [
     <li>Comprometer uma fatia grande da multa rescisória reduz o colchão financeiro justamente no momento em que você mais precisa dele — ao ficar desempregado;</li>
     <li>Dívida remanescente pode seguir você para o próximo emprego formal.</li>
 </ul>
-<p>Antes de contratar, vale simular o impacto no seu orçamento mensal. Nossa <a href="/calculadoras.php">calculadora de FGTS</a> ajuda a entender quanto você tem disponível e como cada cenário de uso afeta seu saldo.</p>
+<p>Antes de contratar, vale simular o impacto no seu orçamento mensal. Nossa <a href="/calculadoras/fgts.php">calculadora de FGTS</a> ajuda a entender quanto você tem disponível e como cada cenário de uso afeta seu saldo.</p>
 
 <h2>Como Contratar o Consignado CLT com Garantia do FGTS</h2>
 <p>A contratação é feita diretamente com bancos e financeiras autorizadas, através da plataforma de Crédito do Trabalhador ou dos aplicativos das próprias instituições. O trabalhador escolhe se quer oferecer a garantia do FGTS, define o valor da parcela e recebe o crédito, com desconto automático na folha de pagamento.</p>
@@ -419,21 +388,22 @@ $posts = [
     <li>InfoMoney — <a href="https://www.infomoney.com.br/brasil/apos-um-ano-credito-consignado-clt-tem-queda-de-73-no-valor-tomado-por-trabalhador/" target="_blank" rel="noopener">Após um ano, crédito consignado CLT tem queda de 73% no valor tomado por trabalhador</a></li>
 </ul>
 
-<p>Quer simular quanto do seu FGTS está disponível antes de decidir? Acesse nossa <a href="/calculadoras.php">calculadora de FGTS gratuita</a> e planeje com números reais.</p>
+<p>Quer simular quanto do seu FGTS está disponível antes de decidir? Acesse nossa <a href="/calculadoras/fgts.php">calculadora de FGTS gratuita</a> e planeje com números reais.</p>
 ',
         'tags' => 'consignado clt com garantia do fgts, juros consignado clt, crédito do trabalhador fgts, vale a pena consignado clt, empréstimo consignado 2026',
     ],
 
     [
         'slug' => 'restituicao-imposto-renda-2026-quarto-lote',
-        'title' => 'Restituição do Imposto de Renda 2026: Quando Cai o 4º Lote e Como Consultar',
+        'title' => 'Restituição do Imposto de Renda 2026: o 4º Lote e Como Consultar',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-08-17',
         'read_time' => '4 min',
-        'excerpt' => 'Veja quando cai o 4º e último lote da restituição do Imposto de Renda 2026, quem tem prioridade e como consultar pelo CPF.',
+        'excerpt' => 'Calendário do 4º lote da restituição do IR 2026, previsto para 31 de agosto, e como consultar pelo CPF.',
         'image' => '/assets/img/post-restituicao-imposto-renda-2026-quarto-lote.jpg',
         'full' => true,
         'content' => '
+<div class="callout"><p><strong>Atualização em 28/12/2026:</strong> o 4º lote estava marcado para 31 de agosto de 2026, data que já passou. Se não recebeu, consulte a situação da declaração no site ou aplicativo da Receita Federal.</p></div>
 <p>A restituição do Imposto de Renda 2026 chega ao seu lote final no dia 31 de agosto, e quem ainda não recebeu quer saber exatamente quando cai o dinheiro e se está na lista. Diferente de anos anteriores, a Receita Federal reduziu o calendário para apenas quatro lotes — um a menos do que em 2025 — o que muda a expectativa de quem entregou a declaração fora do prazo original.</p>
 
 <h2>Calendário Completo dos 4 Lotes de 2026</h2>
@@ -553,7 +523,7 @@ $posts = [
     <li>InfoMoney — <a href="https://www.infomoney.com.br/minhas-financas/med-2-0-passa-a-ser-obrigatorio-em-todas-as-plataformas-que-oferecem-pix/" target="_blank" rel="noopener">MED 2.0 passa a ser obrigatório em todas as plataformas que oferecem Pix</a></li>
 </ul>
 
-<p>Quer organizar melhor suas finanças e reduzir a exposição a imprevistos? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> para planejar seu orçamento com mais segurança.</p>
+<p>Quer organizar melhor suas finanças e reduzir a exposição a imprevistos? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'golpe do pix como recuperar dinheiro, med mecanismo especial de devolução, alerta de golpe pix banco central, pix mais seguro 2026',
     ],
@@ -601,7 +571,7 @@ $posts = [
     <li>Presidência da República — <a href="https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm" target="_blank" rel="noopener">Decreto nº 13.219/2026</a></li>
 </ul>
 
-<p>Quer organizar seu orçamento considerando os próximos reajustes? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> para planejar suas contas com mais previsibilidade.</p>
+<p>Quer organizar seu orçamento considerando os próximos reajustes? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'salário mínimo 2027, novo salário mínimo valor, aumento salário mínimo 2027, quanto vai ser o salário mínimo em 2027',
     ],
@@ -612,10 +582,11 @@ $posts = [
         'category' => ['Notícias'],
         'date' => '2026-08-17',
         'read_time' => '3 min',
-        'excerpt' => 'Confira o calendário completo do Bolsa Família em agosto de 2026 por final do NIS, valores do benefício e regras para não ficar bloqueado.',
+        'excerpt' => 'Calendário do Bolsa Família de agosto de 2026 por final do NIS, com valores e regras. Datas já encerradas.',
         'image' => '/assets/img/post-calendario-bolsa-familia-agosto-2026.jpg',
         'full' => true,
         'content' => '
+<div class="callout"><p><strong>Atualização em 28/12/2026:</strong> este é o calendário de agosto de 2026, já encerrado. Consulte as datas do mês atual no aplicativo Bolsa Família ou Caixa Tem.</p></div>
 <p>O calendário do Bolsa Família em agosto de 2026 começa a ser pago no dia 18 e segue até o dia 31, sempre pelo número final do NIS (Número de Identificação Social) de cada beneficiário. Com milhões de famílias dependendo dessa renda mensal, saber exatamente o dia do próprio pagamento ajuda a organizar as contas do mês sem sustos.</p>
 
 <h2>Calendário Completo por Final do NIS</h2>
@@ -667,7 +638,7 @@ $posts = [
     <li>Serasa — <a href="https://www.serasa.com.br/blog/calendario-bolsa-familia-agosto/" target="_blank" rel="noopener">Calendário Bolsa Família de agosto: veja as datas de pagamento pelo NIS</a></li>
 </ul>
 
-<p>Quer organizar melhor o orçamento do mês com o valor do benefício? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> para planejar gastos fixos e variáveis sem sustos.</p>
+<p>Quer organizar melhor o orçamento do mês com o valor do benefício? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'calendário bolsa família agosto 2026, bolsa família nis final, quando cai o bolsa família, valor bolsa família 2026',
     ],
@@ -687,9 +658,13 @@ $posts = [
 <h2>O Que É o Score de Crédito</h2>
 <p>O score é uma pontuação de 0 a 1.000 que estima a probabilidade de uma pessoa pagar suas contas em dia nos próximos meses. Quanto maior o número, mais confiança as empresas têm para aprovar crédito com juros melhores. As faixas gerais são:</p>
 <ul>
-    <li><strong>0 a 500:</strong> risco mais alto de inadimplência;</li>
-    <li><strong>501 a 700:</strong> risco baixo, faixa considerada boa;</li>
-    <li><strong>701 a 1.000:</strong> risco muito baixo, faixa considerada excelente.</li>
+    <li><strong>0 a 300:</strong> baixo;</li>
+
+    <li><strong>301 a 500:</strong> regular;</li>
+
+    <li><strong>501 a 700:</strong> bom;</li>
+
+    <li><strong>701 a 1.000:</strong> excelente.</li>
 </ul>
 <p>Desde 2025, o Serasa Score é calculado em tempo real: a pontuação muda assim que uma nova informação chega — um pagamento em dia, uma parcela atrasada ou a quitação de uma dívida negativada, por exemplo.</p>
 
@@ -731,60 +706,48 @@ $posts = [
     <li>Serasa — <a href="https://www.serasa.com.br/imprensa/10-anos-do-mapa-de-inadimplencia/" target="_blank" rel="noopener">Mapa da Inadimplência: 83,9 milhões de brasileiros negativados em julho de 2026</a></li>
 </ul>
 
-<p>Já sabe seu score e quer organizar as finanças para mantê-lo em alta? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de orçamento e planejamento financeiro.</p>
+<p>Já sabe seu score e quer organizar as finanças para mantê-lo em alta? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'como aumentar o score de crédito, score de crédito serasa, score de 0 a 1000, consultar score grátis',
     ],
 
     [
         'slug' => 'novo-limite-mei-2026',
-        'title' => 'Novo Limite do MEI: Proposta de R$ 110 Mil Pode Ser Votada Após o Recesso',
+        'title' => 'Novo Limite do MEI: R$ 110 Mil em 2027 e R$ 140 Mil em 2028',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-08-18',
         'read_time' => '4 min',
-        'excerpt' => 'Entenda a proposta que eleva o novo limite do MEI de R$ 81 mil para R$ 110 mil em 2026 e R$ 140 mil em 2027, e por que a votação foi adiada.',
+        'excerpt' => 'A Lei Complementar 238/2026 manteve o limite do MEI em R$ 81 mil até o fim de 2026 e o elevou para R$ 110 mil em 2027 e R$ 140 mil a partir de 2028.',
         'image' => '/assets/img/post-novo-limite-mei-2026.jpg',
         'full' => true,
         'content' => '
-<p>O novo limite do MEI voltou a ser discutido no Congresso, mas quem espera o aumento do teto de faturamento ainda precisa ter paciência. Segundo o InfoMoney, a Câmara dos Deputados deve adiar a votação do projeto que amplia o limite do Microempreendedor Individual para depois do recesso parlamentar, que se encerra em agosto de 2026.</p>
+<p>O novo limite do MEI já é lei. A Lei Complementar nº 238, de 21 de outubro de 2026, aumentou o faturamento anual permitido ao Microempreendedor Individual em duas etapas.</p>
 
-<h2>O Que Muda Se o Projeto For Aprovado</h2>
-<p>Pela proposta em tramitação, o teto anual de faturamento do MEI subiria dos atuais R$ 81 mil para:</p>
+<h2>Qual é o Limite em Cada Ano</h2>
 <ul>
-    <li><strong>R$ 110 mil</strong> ainda em 2026, se aprovado a tempo;</li>
-    <li><strong>R$ 140 mil</strong> a partir de 2027.</li>
+    <li><strong>Até 31/12/2026:</strong> R$ 81 mil;</li>
+    <li><strong>Em 2027:</strong> R$ 110 mil (média de R$ 9.166,67 por mês para quem abrir a empresa no ano);</li>
+    <li><strong>A partir de 2028:</strong> R$ 140 mil (média de R$ 11.666,67 por mês para quem abrir a empresa no ano).</li>
 </ul>
-<p>Além do valor de faturamento, o texto também prevê permitir que o MEI contrate até dois funcionários — hoje o limite é de apenas um empregado.</p>
+<p>O limite maior não vale para o faturamento de 2026: quem passar de R$ 81 mil neste ano continua sujeito às regras de desenquadramento. A lei também condiciona a ampliação à previsão da renúncia de receita nos orçamentos, por isso confira as orientações do Portal do Empreendedor.</p>
 
-<h2>Por Que a Votação Foi Adiada</h2>
-<p>O principal impasse não está no limite do MEI em si, mas nas faixas de alíquota do Simples Nacional como um todo. Deputados querem aproveitar o projeto para revisar as faixas do Simples e tornar a correção do teto de faturamento automática pela inflação — o que o Ministério da Fazenda resiste em aceitar sem cálculos mais detalhados sobre o impacto fiscal.</p>
-<p>Segundo estimativas da Fazenda, o aumento do teto do MEI sozinho teria impacto fiscal de R$ 8,1 bilhões até 2029. Incluir a correção automática das faixas do Simples elevaria esse custo para a casa dos R$ 50 bilhões anuais, segundo a equipe econômica — por isso o governo pediu mais tempo até agosto para apresentar números mais precisos antes de qualquer votação.</p>
-
-<h2>Outras Mudanças em Discussão</h2>
-<p>Além do valor do teto, parlamentares também avaliam incluir no texto:</p>
+<h2>Outras Mudanças a Partir de 2027</h2>
 <ul>
-    <li>Criação de novas alíquotas de contribuição para o MEI, além dos atuais 5% que garantem cobertura previdenciária;</li>
-    <li>Redução do prazo de exclusão de MEIs inadimplentes do regime, hoje fixado em 12 meses.</li>
+    <li><strong>Empregados:</strong> o MEI poderá contratar até dois, e não apenas um, pagando o salário mínimo ou o piso da categoria;</li>
+    <li><strong>Dívidas:</strong> a lei perdoa débitos da contribuição mensal fixa do MEI com a União, com fatos geradores até 13 de outubro de 2026. Há condições, entre elas manter em dia as contribuições dos seis meses seguintes à entrada em vigor da lei. Valores já pagos não são devolvidos.</li>
 </ul>
-<p>Nenhuma dessas mudanças está definida — todas dependem do acordo entre Congresso e governo que ainda está sendo costurado.</p>
 
-<h2>O Limite Continua em R$ 81 Mil Por Enquanto</h2>
-<p>Até a aprovação definitiva do projeto, sanção presidencial e publicação no Diário Oficial, o teto de faturamento do MEI segue em R$ 81 mil ao ano. Quem ultrapassar esse valor no ano-calendário precisa migrar para microempresa (ME) e reavaliar o enquadramento tributário — algo que pode pegar de surpresa quem não acompanha o próprio faturamento mês a mês.</p>
-
-<h2>Como Se Preparar Enquanto o Projeto Não Sai</h2>
-<p>Se o seu negócio está próximo do limite atual, vale simular os dois cenários: seguir como MEI (mais simples, porém limitado) ou migrar voluntariamente para ME assim que fizer sentido para o seu faturamento. Organizar o fluxo de caixa mensal ajuda a identificar esse momento com antecedência — nosso guia sobre <a href="/artigo/dinheiro-durar-ate-fim-do-mes">como fazer o dinheiro durar até o fim do mês</a> traz uma lógica de controle de gastos que também funciona para separar despesas pessoais das do negócio.</p>
-<p>Independentemente do que for aprovado, manter as contas organizadas — e uma reserva separada para impostos e imprevistos — continua sendo o passo mais importante para qualquer microempreendedor.</p>
+<h2>Como Se Preparar</h2>
+<p>Acompanhe o faturamento mês a mês e separe as contas pessoais das do negócio. Antes de decidir entre continuar como MEI ou virar microempresa, converse com um contador. O guia sobre <a href="/artigo/mei-microempresa-epp-diferenca-quando-migrar">diferenças entre MEI, ME e EPP</a> ajuda a entender a mudança de categoria.</p>
 
 <div class="callout">
-    <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. O projeto de aumento do limite do MEI ainda não foi votado nem sancionado — os valores podem mudar até a aprovação final. Consulte sempre um contador para decisões sobre enquadramento tributário do seu negócio.</p>
+    <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Confirme as regras no Portal do Empreendedor e com um contador antes de tomar decisões.</p>
 </div>
 
 <h2>Fontes</h2>
 <ul>
-    <li>InfoMoney — <a href="https://www.infomoney.com.br/politica/camara-deve-adiar-votacao-de-projeto-que-eleva-teto-do-mei-para-depois-do-recesso/" target="_blank" rel="noopener">Câmara deve adiar votação de projeto que eleva teto do MEI para depois do recesso</a></li>
+    <li><a href="https://planalto.gov.br/ccivil_03/leis/lcp/lcp238.htm" target="_blank" rel="noopener">Lei Complementar nº 238/2026</a></li>
 </ul>
-
-<p>Quer organizar o fluxo de caixa do seu negócio antes da mudança valer? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> para planejar gastos e reservas com mais previsibilidade.</p>
 ',
         'tags' => 'novo limite do mei, limite de faturamento mei 2026, mei pode contratar 2 funcionários, quando muda o limite do mei',
     ],
@@ -841,7 +804,7 @@ $posts = [
     <li>InfoMoney — <a href="https://www.infomoney.com.br/minhas-financas/seguro-de-carro-pode-ficar-r-900-mais-barato-para-motorista-de-menor-risco/" target="_blank" rel="noopener">Seguro de carro pode ficar R$ 900 mais barato para motorista de menor risco</a></li>
 </ul>
 
-<p>Quer organizar o orçamento para caber seguro, IPVA e outras despesas do carro sem sustos? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer organizar o orçamento para caber seguro, IPVA e outras despesas do carro sem sustos? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'seguro de carro mais barato, desconto seguro auto motorista de menor risco, como reduzir o valor do seguro do carro, sinistralidade seguro auto',
     ],
@@ -866,7 +829,7 @@ $posts = [
 <p>Depois de nove meses de testes, o BC já identifica resultados: a queda nas concessões de crédito imobiliário, que vinha sendo um problema, parou. Houve inclusive aumento nas operações de até R$ 1 milhão e nas operações entre R$ 1 milhão e R$ 2,2 milhões.</p>
 
 <h2>A Mudança Que Mais Importa: Taxas Diferentes por Faixa de Valor</h2>
-<p>A principal diferença prática do novo modelo aparece nos imóveis de maior valor. Antes, financiamentos acima de R$ 2,2 milhões costumavam ter as taxas mais baixas do mercado. Com o novo funding, essas operações agora apresentam taxas até 75 pontos percentuais superiores às praticadas em imóveis de até R$ 1 milhão.</p>
+<p>A principal diferença prática do novo modelo aparece nos imóveis de maior valor. Antes, financiamentos acima de R$ 2,2 milhões costumavam ter as taxas mais baixas do mercado. Com o novo funding, essas operações passaram a ter taxas superiores às praticadas em imóveis de até R$ 1 milhão, segundo o Banco Central.</p>
 <p>Já para quem financia imóveis de até R$ 1 milhão — a maior parte dos compradores — as taxas seguem estáveis, sem o mesmo impacto observado nas faixas mais altas.</p>
 
 <h2>O Que Isso Significa Para Quem Vai Financiar um Imóvel</h2>
@@ -888,6 +851,8 @@ $posts = [
 <ul>
     <li>InfoMoney — <a href="https://www.infomoney.com.br/minhas-financas/bc-ve-primeiros-resultados-de-novo-modelo-para-financiar-credito-imobiliario/" target="_blank" rel="noopener">BC vê primeiros resultados de novo modelo para financiar crédito imobiliário</a></li>
     <li>Banco Central do Brasil (BC) — declarações de Gilneu Vieira, diretor de Regulação</li>
+
+    <li><a href="https://www.infomoney.com.br/minhas-financas/bc-ve-primeiros-resultados-de-novo-modelo-para-financiar-credito-imobiliario/" target="_blank" rel="noopener">InfoMoney: primeiros resultados do novo modelo</a></li>
 </ul>
 
 <p>Quer simular diferentes cenários de financiamento antes de decidir? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos</a> e compare o custo total em cada prazo.</p>
@@ -939,7 +904,7 @@ $posts = [
     <li>InfoMoney — <a href="https://www.infomoney.com.br/minhas-financas/stf-proibe-prefeituras-de-cobrarem-aliquotas-maiores-de-iptu-por-tamanho-do-imovel/" target="_blank" rel="noopener">STF proíbe prefeituras de cobrarem alíquotas maiores de IPTU por tamanho do imóvel</a></li>
 </ul>
 
-<p>Quer organizar o orçamento considerando IPTU, financiamento e demais custos do seu imóvel? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer organizar o orçamento considerando IPTU, financiamento e demais custos do seu imóvel? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'iptu por tamanho do imóvel, restituição de iptu pago a mais, stf decisão iptu 2026, alíquota de iptu por metro quadrado',
     ],
@@ -966,7 +931,7 @@ $posts = [
     <li><strong>7,18%</strong> vão reajustar acima de 12%;</li>
     <li><strong>0,5%</strong> não vão reajustar a mensalidade.</li>
 </ul>
-<p>Ou seja, a grande maioria das famílias com filhos na rede particular vai sentir um aumento de dois dígitos percentuais no próximo ano — bem acima da inflação projetada para o período.</p>
+<p>Somando as duas primeiras faixas, cerca de 8 em cada 10 escolas ouvidas planejam reajustes entre 7% e 11%.</p>
 
 <h2>8 Dicas Para Negociar a Mensalidade Escolar</h2>
 <h3>1. Aproveite o desconto por múltiplos filhos</h3>
@@ -998,21 +963,22 @@ $posts = [
     <li>InfoMoney — <a href="https://www.infomoney.com.br/minhas-financas/mensalidade-escolar-pode-subir-entre-7-e-11-diz-pesquisa-veja-dicas-para-negociar/" target="_blank" rel="noopener">Mensalidade escolar pode subir entre 7% e 11%, diz pesquisa. Veja dicas para negociar</a></li>
 </ul>
 
-<p>Quer organizar o orçamento familiar antes do reajuste chegar? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> para planejar gastos fixos e variáveis do ano que vem.</p>
+<p>Quer organizar o orçamento familiar antes do reajuste chegar? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'como negociar mensalidade escolar, reajuste mensalidade escolar 2027, desconto mensalidade escolar, aumento mensalidade escola particular',
     ],
 
     [
         'slug' => 'fim-isencao-lci-lca-tributacao',
-        'title' => 'Fim da Isenção de LCI e LCA: O Que Muda Para Quem Investe',
+        'title' => 'Isenção de LCI e LCA: O Que Continua Valendo Para Quem Investe',
         'category' => ['Finanças', 'Notícias'],
         'date' => '2026-08-18',
         'read_time' => '4 min',
-        'excerpt' => 'Governo estuda o fim da isenção de LCI e LCA. Entenda a proposta, o que dizem os bancos e o impacto para quem investe nesses papéis.',
+        'excerpt' => 'LCI e LCA seguem isentas de IR para pessoa física. Entenda o debate sobre o fim da isenção, o que dizem os bancos e o que acompanhar.',
         'image' => '/assets/img/post-fim-isencao-lci-lca-tributacao.jpg',
         'full' => true,
         'content' => '
+<div class="callout"><p><strong>Atualização em 28/12/2026:</strong> LCI e LCA <strong>continuam isentas</strong> de Imposto de Renda para pessoa física. A MP 1.303/2025, que previa tributar novas emissões, perdeu a validade em outubro de 2025. O texto abaixo trata de uma sinalização feita em agosto de 2026.</p></div>
 <p>O fim da isenção de LCI e LCA voltou a ser discutido pelo governo federal, e a notícia já preocupa quem investe nesses papéis de renda fixa justamente pela ausência de Imposto de Renda. Segundo o InfoMoney, o ministro da Fazenda, Dario Durigan, sinalizou que a medida pode ser revisitada em um eventual segundo mandato, para corrigir o que classifica como "distorções do mercado".</p>
 
 <h2>O Que São LCI e LCA</h2>
@@ -1044,6 +1010,8 @@ $posts = [
 <h2>Fontes</h2>
 <ul>
     <li>InfoMoney — <a href="https://www.infomoney.com.br/minhas-financas/na-mira-do-governo-fim-da-isencao-de-lci-travaria-credito-imobiliario-dizem-bancos/" target="_blank" rel="noopener">Na mira do governo, fim da isenção de LCI travaria crédito imobiliário, dizem bancos</a></li>
+
+    <li><a href="https://borainvestir.b3.com.br/tipos-de-investimentos/renda-fixa/lci-lca-e-lc/investimentos-isentos-como-declarar-lci-e-lca-corretamente-no-imposto-de-renda-2026/" target="_blank" rel="noopener">B3 Bora Investir: como declarar LCI e LCA em 2026</a></li>
 </ul>
 
 <p>Quer comparar o rendimento líquido de diferentes investimentos de renda fixa? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos e investimentos</a> gratuito.</p>
@@ -1053,11 +1021,11 @@ $posts = [
 
     [
         'slug' => 'mulheres-previdencia-privada-menos-investem',
-        'title' => 'Mulheres na Previdência Privada: Por Que Elas Investem 30% Menos e Como Mudar Isso',
+        'title' => 'Mulheres na Previdência Privada: Por Que o Aporte Delas é 23% Menor e Como Mudar Isso',
         'category' => ['Educação', 'Finanças'],
         'date' => '2026-08-19',
         'read_time' => '4 min',
-        'excerpt' => 'Pesquisa da Susep mostra que mulheres aportam 30% menos na previdência privada que homens. Entenda os motivos e como começar a investir na aposentadoria.',
+        'excerpt' => 'Pesquisa da Susep mostra que o aporte médio das mulheres na previdência privada é cerca de 23% menor que o dos homens. Entenda os motivos.',
         'image' => '/assets/img/post-mulheres-previdencia-privada-menos-investem.jpg',
         'full' => true,
         'content' => '
@@ -1067,7 +1035,7 @@ $posts = [
 <p>Segundo a pesquisa, a previdência privada aberta é justamente onde as mulheres têm maior participação relativa entre os produtos analisados: 44,9% dos participantes são mulheres. Ainda assim, o valor médio de aporte é bem menor:</p>
 <ul>
     <li><strong>Homens:</strong> R$ 17.218 em média;</li>
-    <li><strong>Mulheres:</strong> R$ 13.187 em média — cerca de 30% a menos.</li>
+    <li><strong>Mulheres:</strong> R$ 13.187 em média — cerca de 23% a menos.</li>
 </ul>
 <p>Em seguros climáticos e rurais, a participação feminina cai para apenas 13,4%, a menor entre todas as categorias analisadas pela pesquisa.</p>
 
@@ -1125,14 +1093,13 @@ $posts = [
 <p>Saber o que acontece com os direitos trabalhistas quando a empresa entra em recuperação judicial é essencial para qualquer trabalhador — não só para quem está diretamente envolvido em um caso como o das Casas Bahia, que voltou ao noticiário em agosto de 2026. Diferente de uma demissão comum, receber tudo o que é devido pode não acontecer de forma integral nem imediata.</p>
 
 <h2>Por Que os Demitidos Podem Receber Menos</h2>
-<p>Quando uma empresa entra com pedido de recuperação judicial, boa parte das verbas rescisórias deixa de ser paga integralmente e à vista. Segundo o InfoMoney, valores como férias vencidas com terço constitucional, 13º salário proporcional, multa de 40% do FGTS e aviso prévio indenizado passam a integrar o plano de recuperação judicial da empresa — sujeitos a deságio (desconto) e parcelamento de até três anos.</p>
+<p>Quando uma empresa entra com pedido de recuperação judicial, boa parte das verbas rescisórias deixa de ser paga integralmente e à vista. Segundo o InfoMoney, valores como férias vencidas com terço constitucional, 13º salário proporcional, multa de 40% do FGTS e aviso prévio indenizado passam a integrar o plano de recuperação judicial da empresa — sujeitos às condições do plano. Pelo artigo 54 da Lei nº 11.101/2005, o prazo para pagar créditos trabalhistas vencidos até o pedido é de um ano, e pode ser estendido em até mais dois se houver garantias aceitas pelo juiz, aprovação dos credores trabalhistas e pagamento integral.</p>
 <p>Como explica o advogado trabalhista Jamil Rangel: "O trabalhador não vai poder executar o seu crédito. Ele vai habilitar esse crédito para receber, posteriormente, numa fila."</p>
 
 <h2>Quais Verbas Ficam Protegidas</h2>
 <p>Nem tudo entra nessa fila de credores. Alguns créditos recebem proteção especial e prioridade de pagamento:</p>
 <ul>
-    <li><strong>Créditos de natureza estritamente salarial:</strong> salários já vencidos e não pagos têm prioridade sobre outros credores;</li>
-    <li><strong>FGTS até cinco salários mínimos:</strong> essa parcela específica do FGTS também recebe proteção especial dentro do processo.</li>
+    <li><strong>Salários atrasados recentes:</strong> os créditos estritamente salariais vencidos nos três meses anteriores ao pedido, até cinco salários mínimos por trabalhador, devem ser pagos em até 30 dias.</li>
 </ul>
 <p>Já férias vencidas, 13º proporcional, multa de 40% do FGTS e aviso prévio indenizado não têm essa mesma prioridade — entram no plano de recuperação judicial como qualquer outro credor.</p>
 
@@ -1143,7 +1110,7 @@ $posts = [
 <ul>
     <li><strong>Solicite o seguro-desemprego:</strong> esse benefício é pago diretamente pelo governo, não pela empresa em recuperação, e não é afetado pelo processo;</li>
     <li><strong>Acompanhe a atuação do sindicato:</strong> em processos de recuperação judicial, o sindicato da categoria costuma negociar coletivamente em nome dos trabalhadores, o que pode melhorar as condições de pagamento;</li>
-    <li><strong>Fique atento ao prazo de parcelamento:</strong> se o pagamento for negociado para um prazo superior a um ano, a lei não permite desconto (deságio) sobre o valor devido;</li>
+    <li><strong>Fique atento ao prazo de parcelamento:</strong> se o prazo passar de um ano, a lei exige o pagamento integral, sem desconto (deságio);</li>
     <li><strong>Habilite seu crédito no processo:</strong> é necessário formalizar a habilitação do crédito trabalhista dentro da recuperação judicial para entrar na fila de recebimento — geralmente com apoio do sindicato ou de um advogado.</li>
 </ul>
 
@@ -1157,9 +1124,13 @@ $posts = [
 <h2>Fontes</h2>
 <ul>
     <li>InfoMoney — <a href="https://www.infomoney.com.br/minhas-financas/demitidos-da-casas-bahia-podem-receber-menos-do-que-tem-direito-entenda/" target="_blank" rel="noopener">Demitidos da Casas Bahia podem receber menos do que têm direito; entenda</a></li>
+
+    <li><a href="https://planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm" target="_blank" rel="noopener">Lei nº 11.101/2005</a></li>
+
+    <li><a href="https://www.migalhas.com.br/amp/depeso/381540/desmistificando-o-credito-trabalhista-na-recuperacao-judicial" target="_blank" rel="noopener">Migalhas: crédito trabalhista na recuperação judicial</a></li>
 </ul>
 
-<p>Quer calcular o que você tem direito a receber numa rescisão? Use nossa <a href="/calculadoras.php">calculadora de rescisão trabalhista</a> gratuita.</p>
+<p>Quer calcular o que você tem direito a receber numa rescisão? Use nossa <a href="/calculadoras/rescisao.php">calculadora de rescisão trabalhista</a> gratuita.</p>
 ',
         'tags' => 'direitos trabalhistas recuperação judicial, demitido empresa recuperação judicial direitos, fgts recuperação judicial, seguro desemprego demissão recuperação judicial',
     ],
@@ -1174,6 +1145,7 @@ $posts = [
         'image' => '/assets/img/post-taxa-juros-credito-pequenas-empresas.jpg',
         'full' => true,
         'content' => '
+<div class="callout"><p><strong>Atualização em 28/12/2026:</strong> este texto é de agosto de 2026, com a Selic em 14% ao ano. Em dezembro de 2026, a taxa estava em 13,75%.</p></div>
 <p>A taxa de juros do crédito para pequenas empresas é, segundo um novo estudo, algo que a maioria dos donos de negócio simplesmente não sabe informar. Um levantamento da Safegold, divulgado pelo InfoMoney em agosto de 2026, mostra que mais de 63% dos empresários desconhecem a taxa efetiva de juros que pagam aos bancos — um problema que ajuda a explicar por que a inadimplência das micro, pequenas e médias empresas (MPMEs) bateu recorde neste ano.</p>
 
 <h2>O Tamanho do Problema em Números</h2>
@@ -1185,7 +1157,7 @@ $posts = [
 </ul>
 
 <h2>Por Que os Pequenos Negócios Devem Mais</h2>
-<p>O estudo aponta várias causas para esse cenário, além dos juros altos do país (com a Selic em 13,75% ao ano):</p>
+<p>O estudo aponta várias causas para esse cenário, além dos juros altos do país (com a Selic em 14% ao ano):</p>
 <ul>
     <li><strong>Mudança contábil regulatória:</strong> a Resolução CMN nº 4.966, que alterou o critério de "perda incorrida" para "perda esperada" no balanço dos bancos, é responsável por cerca de 70% do aumento registrado na inadimplência — ou seja, parte do salto é um efeito estatístico, não necessariamente um agravamento real da situação das empresas;</li>
     <li><strong>Falta de profissionalização:</strong> muitos pequenos negócios ainda não têm uma gestão financeira estruturada;</li>
@@ -1218,7 +1190,7 @@ $posts = [
     <li>Safegold — estudo "Crédito estressado: quem compra, quem vende e quem deve" (2026)</li>
 </ul>
 
-<p>Quer organizar o fluxo de caixa do seu negócio e planejar o próximo crédito com mais segurança? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer organizar o fluxo de caixa do seu negócio e planejar o próximo crédito com mais segurança? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'taxa de juros do crédito para pequenas empresas, inadimplência pmes 2026, cet custo efetivo total empresa, gestão financeira para microempreendedor',
     ],
@@ -1316,7 +1288,7 @@ $posts = [
 <p>O FGTS é composto por depósitos mensais feitos pela empresa em uma conta vinculada ao trabalhador, aberta na Caixa Econômica Federal. Diferente do salário, esse valor não é descontado do trabalhador — é um custo adicional pago integralmente pelo empregador.</p>
 
 <h2>Como Funciona o Depósito Mensal</h2>
-<p>Todo mês, a empresa deposita o equivalente a <strong>8% do salário bruto</strong> do funcionário na conta do FGTS. Esse valor rende, atualmente, Taxa Referencial (TR) mais 3% ao ano — uma rentabilidade historicamente considerada baixa se comparada a outros investimentos, mas que funciona como uma proteção obrigatória e de baixo risco.</p>
+<p>Todo mês, a empresa deposita o equivalente a <strong>8% do salário bruto</strong> do funcionário na conta do FGTS. Esse valor rende Taxa Referencial (TR) mais 3% ao ano, além da distribuição anual de parte dos lucros do fundo. Desde 2024, por decisão do STF, essa soma deve garantir no mínimo a inflação medida pelo IPCA, sem pagamento retroativo de perdas passadas.</p>
 
 <h2>Quando Você Pode Sacar o FGTS</h2>
 <p>O saque não é livre a qualquer momento — a lei prevê situações específicas:</p>
@@ -1351,6 +1323,11 @@ $posts = [
 <div class="callout">
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Regras de saque, alíquotas e prazos podem sofrer alterações — confirme sempre as informações atualizadas diretamente no aplicativo FGTS ou nos canais oficiais da Caixa Econômica Federal.</p>
 </div>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://portal.trt3.jus.br/internet/jurisprudencia/repercussao-geral-e-controle-concentrado-adi-adc-e-adpf-stf/downloads/adi-5090-acordao-publicado-09-10-2024-procedencia-parcial.pdf" target="_blank" rel="noopener">STF, ADI 5090 (acórdão, no portal do TRT-3)</a></li>
+</ul>
 
 <p>Quer saber exatamente quanto você tem disponível no FGTS? Use nossa <a href="/calculadoras/fgts.php">calculadora gratuita</a> e simule seu saldo agora.</p>
 ',
@@ -1405,7 +1382,7 @@ $posts = [
     <li>O limite oferecido é compatível com sua renda, sem incentivar gastos além do orçamento?</li>
     <li>A instituição é regulamentada e confiável?</li>
 </ul>
-<p>Se você está comparando o cartão com outras formas de pagamento parcelado, como o Pix Parcelado, vale conferir nosso guia sobre <a href="/artigo/pix-parcelado-como-funciona">como funciona o Pix parcelado</a> antes de decidir qual opção sai mais barata para o seu caso.</p>
+<p>Se você está comparando o cartão com outras formas de pagamento parcelado, como o parcelamento no Pix, vale conferir nosso guia sobre <a href="/artigo/pix-parcelado-como-funciona">como funciona o parcelamento no Pix</a> antes de decidir qual opção sai mais barata para o seu caso.</p>
 
 <div class="callout">
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Taxas, anuidades e benefícios variam entre instituições e podem mudar a qualquer momento — confirme sempre as condições atualizadas diretamente com o banco ou financeira antes de contratar um cartão.</p>
@@ -1467,7 +1444,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Cada situação financeira é única — os passos aqui são um ponto de partida, não uma fórmula garantida para todos os casos.</p>
 </div>
 
-<p>Quer simular diferentes cenários de orçamento? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> para planejar seus gastos com mais previsibilidade.</p>
+<p>Quer simular diferentes cenários de orçamento? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'como fazer o dinheiro durar até o fim do mês, controle de gastos mensais, planilha de orçamento, dicas para economizar dinheiro',
     ],
@@ -1524,7 +1501,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Condições de negociação variam por instituição e por dívida — avalie sempre sua capacidade real de pagamento antes de fechar qualquer acordo.</p>
 </div>
 
-<p>Quer simular quanto cabe no seu orçamento antes de negociar? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer simular quanto cabe no seu orçamento antes de negociar? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'como negociar dívida com banco, negociação de dívidas bancárias, assessoria de cobrança, desconto para pagamento à vista',
     ],
@@ -1570,7 +1547,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. O método mais adequado depende do seu perfil financeiro e emocional — não existe uma fórmula única que funcione igualmente bem para todos.</p>
 </div>
 
-<p>Quer organizar suas dívidas antes de aplicar o método? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> para planejar sua quitação com números reais.</p>
+<p>Quer organizar suas dívidas antes de aplicar o método? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'método bola de neve dívidas, como quitar dívidas, método avalanche vs bola de neve, estratégia para sair das dívidas',
     ],
@@ -1698,6 +1675,7 @@ $posts = [
         'image' => '/assets/img/post-recursos-esquecidos-banco-central.jpg',
         'full' => true,
         'content' => '
+<div class="callout"><p><strong>Atualização em 28/12/2026:</strong> em maio de 2026, valores não resgatados foram transferidos ao Fundo Garantidor de Operações (FGO), usado no Desenrola. A regra prevê edital do Ministério da Fazenda e prazo de <strong>30 dias após a publicação</strong> para o titular contestar a transferência. Consulte o sistema oficial do Banco Central e o edital antes de contar com o dinheiro.</p></div>
 <p>Muita gente não sabe, mas pode haver dinheiro esquecido em bancos e financeiras no seu nome — e a consulta para descobrir isso é simples, oficial e totalmente gratuita. O sistema é mantido pelo próprio Banco Central do Brasil e já devolveu bilhões de reais a pessoas físicas e jurídicas que nem sabiam ter esses valores parados.</p>
 
 <h2>O Que É o Sistema de Valores a Receber (SVR)</h2>
@@ -1732,7 +1710,12 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. A consulta e o resgate de valores esquecidos são gratuitos e feitos exclusivamente pelo site oficial do Banco Central — desconfie de qualquer cobrança relacionada a esse serviço.</p>
 </div>
 
-<p>Quer organizar o que fazer com um dinheiro extra encontrado? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> para planejar o melhor destino para esse valor.</p>
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://investnews.com.br/financas/dinheiro-esquecido-desentola-resgate-fgts/amp/" target="_blank" rel="noopener">InvestNews: dinheiro esquecido e o Desenrola 2.0</a></li>
+</ul>
+
+<p>Quer organizar o que fazer com um dinheiro extra encontrado? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'dinheiro esquecido no banco, valores a receber banco central, consultar recursos esquecidos, resgate de dinheiro esquecido',
     ],
@@ -1782,7 +1765,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Cada situação financeira é única — os passos aqui são um ponto de partida para organizar o essencial, não uma solução definitiva para problemas financeiros estruturais.</p>
 </div>
 
-<p>Quer organizar seu orçamento essencial com mais clareza? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer organizar seu orçamento essencial com mais clareza? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'orçamento de sobrevivência, como cortar gastos em crise financeira, priorizar contas essenciais, orçamento apertado',
     ],
@@ -1800,7 +1783,8 @@ $posts = [
 <p>A nova lei do vale-alimentação e refeição mudou uma das principais reclamações de quem recebe esse benefício: a obrigatoriedade de usar apenas os estabelecimentos credenciados por uma única bandeira. Agora, o trabalhador tem mais liberdade para escolher onde gastar o saldo do VA e do VR, e o comércio também ganhou regras mais claras sobre as taxas cobradas pelas operadoras.</p>
 
 <h2>O Que É a Interoperabilidade</h2>
-<p>O principal ponto da nova legislação é a interoperabilidade: os cartões de vale-alimentação e vale-refeição passam a funcionar em qualquer maquininha credenciada, independentemente da bandeira emissora do benefício. Antes, um cartão de uma operadora específica só funcionava em estabelecimentos conveniados àquela mesma empresa, limitando as opções do trabalhador.</p>
+<p>As mudanças vêm do Decreto nº 12.712/2025. Ele limita em 3,6% a taxa cobrada dos estabelecimentos, fixa o repasse em até 15 dias corridos e prevê a interoperabilidade, em vigor desde 7 de novembro de 2026. A adaptação das maquininhas pode não ser imediata.</p>
+<p>O principal ponto para o trabalhador é a interoperabilidade: os cartões de vale-alimentação e vale-refeição passam a funcionar em qualquer maquininha credenciada, independentemente da bandeira emissora do benefício. Antes, um cartão de uma operadora específica só funcionava em estabelecimentos conveniados àquela mesma empresa, limitando as opções do trabalhador.</p>
 <p>Com a interoperabilidade, o comércio pode aceitar qualquer cartão de VA/VR, desde que tenha a máquina credenciada para processar esse tipo de pagamento — não é mais preciso ter contrato individual com cada operadora.</p>
 
 <h2>Limite de Taxas Para os Comércios</h2>
@@ -1823,7 +1807,14 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Regras de interoperabilidade e taxas podem variar conforme a regulamentação vigente — confirme sempre as condições atualizadas com o RH da sua empresa ou a operadora do benefício.</p>
 </div>
 
-<p>Quer organizar melhor seu orçamento mensal considerando os benefícios que você recebe? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comite-gestor-do-pat-2014-cgepat/legislacao/decreto-no-12-712-de-11-de-novembro-de-2025.pdf" target="_blank" rel="noopener">Decreto nº 12.712/2025</a></li>
+
+    <li><a href="https://exame.com/brasil/novas-regras-do-vale-alimentacao-e-refeicao-comecam-hoje-cartao-funcionara-em-qualquer-maquininha/" target="_blank" rel="noopener">Exame: novas regras do VA e VR começam a valer</a></li>
+</ul>
+
+<p>Quer organizar melhor seu orçamento mensal considerando os benefícios que você recebe? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'nova lei vale-alimentação, interoperabilidade vale-refeição, vale-refeição em qualquer estabelecimento, taxas vale-alimentação comércio',
     ],
@@ -1862,7 +1853,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Valores e regras de vale-refeição variam conforme a política de cada empresa — consulte o RH para informações específicas do seu benefício.</p>
 </div>
 
-<p>Quer organizar seu orçamento mensal considerando gastos com alimentação? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer organizar seu orçamento mensal considerando gastos com alimentação? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'vale-refeição acabando antes do mês, como fazer o vr durar mais, saldo vale-refeição, orçamento alimentação',
     ],
@@ -1948,22 +1939,22 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional e não substitui acompanhamento psicológico profissional. Se o estresse financeiro estiver afetando significativamente sua saúde mental, considere buscar apoio especializado.</p>
 </div>
 
-<p>Quer dar o primeiro passo organizando suas dívidas? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> para visualizar sua situação financeira com clareza.</p>
+<p>Quer dar o primeiro passo organizando suas dívidas? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'estresse financeiro, ansiedade com dinheiro, saúde mental e finanças, como parar de se preocupar com dinheiro',
     ],
 
     [
         'slug' => 'melhores-cartoes-credito-2026',
-        'title' => 'Os Melhores Cartões de Crédito 2026: Alta Renda, Ultra e VIP',
+        'title' => 'Cartões de Crédito para Alta Renda em 2026: Como Escolher entre Black, Infinite e Ultra',
         'category' => ['Cartão de Crédito'],
         'date' => '2026-07-26',
         'read_time' => '6 min',
-        'excerpt' => 'Veja os critérios que definem os melhores cartões de crédito para alta renda em 2026: categorias, benefícios de milhas, salas VIP e quando valem a pena.',
+        'excerpt' => 'Veja os critérios para comparar cartões de alta renda em 2026: categorias, milhas, salas VIP, seguros e quando a anuidade compensa.',
         'image' => '/assets/img/post-melhores-cartoes-credito-2026.jpg',
         'full' => true,
         'content' => '
-<p>Encontrar os melhores cartões de crédito 2026 para quem tem alta renda envolve entender categorias específicas — Black, Infinite, Ultra, entre outras nomenclaturas que os bancos usam para segmentar seus produtos premium. Cada faixa tem critérios de renda mínima e um conjunto de benefícios que só compensa a anuidade mais alta se realmente forem usados.</p>
+<p>Escolher um cartão de crédito de alta renda em 2026 envolve entender categorias específicas — Black, Infinite, Ultra, entre outras nomenclaturas que os bancos usam para segmentar seus produtos premium. Cada faixa tem critérios de renda mínima e um conjunto de benefícios que só compensa a anuidade mais alta se realmente forem usados.</p>
 
 <h2>As Categorias de Cartões Premium</h2>
 <ul>
@@ -2082,7 +2073,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Ferramentas e práticas de gestão financeira devem ser avaliadas conforme a realidade específica de cada negócio.</p>
 </div>
 
-<p>Quer organizar o fluxo de caixa do seu negócio? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer organizar o fluxo de caixa do seu negócio? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'gestão financeira corporativa, tecnologia em finanças empresariais, ia na gestão financeira, esg e crédito empresarial',
     ],
@@ -2097,13 +2088,13 @@ $posts = [
         'image' => '/assets/img/post-indice-bovespa.jpg',
         'full' => true,
         'content' => '
-<p>O Índice Bovespa, o Ibovespa, é o principal termômetro do mercado de ações brasileiro. Criado em 1968 pela B3, ele reúne as ações mais negociadas da bolsa em um único indicador, permitindo acompanhar de forma resumida se o mercado, em conjunto, está subindo ou caindo — mesmo sem analisar empresa por empresa.</p>
+<p>O Índice Bovespa, o Ibovespa, é o principal termômetro do mercado de ações brasileiro. Criado em 1968 pela então Bovespa (hoje B3), ele reúne as ações mais negociadas da bolsa em um único indicador, permitindo acompanhar de forma resumida se o mercado, em conjunto, está subindo ou caindo — mesmo sem analisar empresa por empresa.</p>
 
 <h2>O Que É o Ibovespa</h2>
-<p>O Ibovespa é um índice composto pelas ações de maior liquidez negociadas na B3, ponderadas principalmente pelo volume financeiro negociado por cada uma. Quando o noticiário diz que "a bolsa subiu" ou "a bolsa caiu", geralmente está se referindo à variação do Ibovespa naquele dia.</p>
+<p>O Ibovespa é um índice composto pelas ações de maior liquidez negociadas na B3, ponderadas pelo valor de mercado das ações em circulação (free float), com limites de peso por empresa. Quando o noticiário diz que "a bolsa subiu" ou "a bolsa caiu", geralmente está se referindo à variação do Ibovespa naquele dia.</p>
 
 <h2>Como o Índice É Calculado</h2>
-<p>A composição do Ibovespa é revisada periodicamente pela B3, que define quais ações entram e saem do índice com base em critérios como liquidez e volume de negociação nos meses anteriores. Cada ação tem um peso proporcional à sua representatividade no mercado, o que significa que empresas com ações mais negociadas influenciam mais o resultado final do índice do que empresas menores.</p>
+<p>A composição do Ibovespa é revisada periodicamente pela B3, que define quais ações entram e saem do índice com base em critérios como liquidez e volume de negociação nos meses anteriores. A liquidez ajuda a definir quem entra, mas o peso de cada ação segue principalmente o valor de mercado dos papéis em livre circulação.</p>
 
 <h2>Por Que o Ibovespa Sobe e Desce</h2>
 <p>O movimento do índice reflete a expectativa coletiva dos investidores sobre a economia e as empresas que o compõem. Alguns fatores que costumam influenciar o Ibovespa:</p>
@@ -2127,6 +2118,11 @@ $posts = [
 <div class="callout">
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional e não constitui recomendação de investimento. O Ibovespa pode apresentar oscilações significativas, e rentabilidades passadas não garantem resultados futuros.</p>
 </div>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://www.b3.com.br/pt_br/market-data-e-indices/indices/indices-amplos/ibovespa.htm" target="_blank" rel="noopener">B3: Ibovespa</a></li>
+</ul>
 
 <p>Quer simular cenários de investimento em renda variável e renda fixa? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos</a> gratuito.</p>
 ',
@@ -2174,7 +2170,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Condições de crédito para autônomos variam entre instituições — compare sempre propostas antes de contratar qualquer linha de crédito.</p>
 </div>
 
-<p>Quer simular quanto cabe no seu orçamento considerando renda variável? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer simular quanto cabe no seu orçamento considerando renda variável? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'crédito para motorista de aplicativo, comprovar renda autônomo, mei para motorista de app, crédito para autônomos',
     ],
@@ -2213,7 +2209,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Taxas de juros de crédito sem garantia variam entre instituições — evite recorrer a essas linhas como solução recorrente para o orçamento mensal.</p>
 </div>
 
-<p>Quer organizar suas dívidas e reduzir a exposição a juros altos? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer organizar suas dívidas e reduzir a exposição a juros altos? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'perigo do rotativo do cartão, dívidas sem garantia, juros do cartão de crédito, banco central alerta endividamento',
     ],
@@ -2302,7 +2298,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. O uso do cartão de crédito exige disciplina — se você tem dificuldade de controlar gastos com cartão, considere usar débito até reorganizar o orçamento.</p>
 </div>
 
-<p>Quer organizar seus gastos mensais, incluindo os do cartão de crédito? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer organizar seus gastos mensais, incluindo os do cartão de crédito? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'gestão de despesas cartão de crédito, controlar gastos no cartão, como usar cartão de crédito sem se endividar, fatura do cartão de crédito',
     ],
@@ -2343,7 +2339,7 @@ $posts = [
 <p>Assim como qualquer investimento em renda variável, o valor das cotas de FIIs pode oscilar, e a distribuição de rendimentos não é garantida — imóveis vagos ou inadimplência dos inquilinos, por exemplo, podem reduzir o valor distribuído em determinados meses. Também vale considerar o risco de vacância (imóveis sem locatários) e a qualidade da gestão do fundo.</p>
 
 <h2>Tributação dos Fundos Imobiliários</h2>
-<p>Os rendimentos mensais distribuídos por FIIs são isentos de Imposto de Renda para pessoas físicas, desde que o fundo tenha no mínimo 50 cotistas e suas cotas sejam negociadas exclusivamente em bolsa — uma das vantagens tributárias que tornam essa modalidade atrativa frente a outros investimentos de renda variável.</p>
+<p>Os rendimentos mensais distribuídos por FIIs são isentos de Imposto de Renda para pessoas físicas, desde que as cotas sejam negociadas exclusivamente em bolsa ou balcão organizado e o fundo tenha <strong>no mínimo 100 cotistas</strong>. Há também limites de concentração: a isenção não vale para quem, sozinho ou com pessoas ligadas, detém fatia relevante do fundo.</p>
 
 <h2>Antes de Investir em FIIs</h2>
 <p>Como qualquer investimento em renda variável, vale entender os fundamentos antes de aplicar dinheiro em fundos imobiliários. Nosso guia sobre <a href="/artigo/como-comecar-a-investir">como começar a investir do zero</a> explica os passos anteriores, incluindo a importância de montar uma reserva de emergência em ativos de maior liquidez antes de partir para investimentos como os FIIs.</p>
@@ -2351,6 +2347,11 @@ $posts = [
 <div class="callout">
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional e não constitui recomendação de investimento. Fundos imobiliários envolvem risco de mercado e de vacância — avalie sempre a gestão e a composição do fundo antes de investir.</p>
 </div>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14754.htm" target="_blank" rel="noopener">Lei nº 14.754/2023</a></li>
+</ul>
 
 <p>Quer simular quanto seus investimentos podem render ao longo do tempo? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos</a> gratuito.</p>
 ',
@@ -2370,7 +2371,7 @@ $posts = [
 <p>Todos os anos, o governo distribui parte do lucro do FGTS entre os trabalhadores que têm saldo no fundo — um valor extra que costuma passar despercebido por boa parte de quem tem direito a ele. Entender como essa distribuição funciona ajuda a acompanhar se o crédito caiu na sua conta e a planejar melhor o uso desse dinheiro.</p>
 
 <h2>De Onde Vem Esse Lucro</h2>
-<p>O FGTS não é apenas uma poupança parada — os recursos do fundo são usados pelo governo para financiar programas de habitação popular, saneamento básico e infraestrutura urbana. Os retornos financeiros dessas aplicações geram lucro, que por lei deve ser parcialmente distribuído aos próprios trabalhadores que têm saldo no fundo, além de compor o Fundo de Amparo ao Trabalhador (FAT).</p>
+<p>O FGTS não é apenas uma poupança parada — os recursos do fundo são usados pelo governo para financiar programas de habitação popular, saneamento básico e infraestrutura urbana. Os retornos financeiros dessas aplicações geram lucro, que por lei deve ser parcialmente distribuído aos próprios trabalhadores que têm saldo no fundo.</p>
 
 <h2>Como Funciona a Distribuição</h2>
 <p>A distribuição do lucro do FGTS acontece anualmente, geralmente no mês de agosto, e o valor creditado para cada trabalhador é proporcional ao saldo médio que ele manteve na conta vinculada ao longo do ano anterior. Ou seja, quem teve saldo maior e por mais tempo recebe uma fatia proporcionalmente maior da distribuição.</p>
@@ -2396,22 +2397,22 @@ $posts = [
 
     [
         'slug' => 'educacao-financeira-lei-aprovada',
-        'title' => 'Educação Financeira nas Escolas: O Que Diz a Lei e Por Que Isso Importa',
+        'title' => 'Educação Financeira nas Escolas: Projeto Aprovado Aguarda Sanção',
         'category' => ['Educação'],
         'date' => '2026-07-20',
         'read_time' => '4 min',
-        'excerpt' => 'Entenda a lei que tornou a educação financeira obrigatória nas escolas brasileiras e por que ensinar isso desde cedo faz diferença na vida adulta.',
+        'excerpt' => 'O Congresso aprovou o PL 2.979/2023, que inclui a educação financeira nos ensinos fundamental e médio. Em 28/12/2026, o texto aguardava sanção.',
         'image' => '/assets/img/post-educacao-financeira-lei-aprovada.jpg',
         'full' => true,
         'content' => '
-<p>A educação financeira nas escolas deixou de ser opcional no Brasil. O Senado Federal aprovou o projeto de lei nº 2.979/2023, tornando obrigatória a inclusão de conteúdos de educação financeira nos currículos do ensino fundamental e médio em todo o país — uma mudança que pode impactar diretamente a relação que futuras gerações terão com o dinheiro.</p>
+<p>O Congresso Nacional concluiu em dezembro de 2026 a votação do projeto de lei nº 2.979/2023, que inclui a educação financeira nos currículos do ensino fundamental e médio. <strong>Em 28 de dezembro de 2026, o texto ainda aguardava sanção ou veto presidencial</strong>, com prazo até 11 de janeiro de 2027. Portanto, ainda não é uma obrigação em vigor.</p>
 
-<h2>O Que a Lei Determina</h2>
-<p>A legislação estabelece que escolas de ensino fundamental e médio devem incluir, de forma transversal ou como disciplina específica (a depender da rede de ensino), conteúdos relacionados a planejamento financeiro, consumo consciente, funcionamento do sistema financeiro e conceitos básicos de investimento e crédito.</p>
+<h2>O Que o Projeto Determina</h2>
+<p>O texto altera a Lei de Diretrizes e Bases da Educação (Lei nº 9.394/1996) para tratar a educação financeira como tema transversal e integrador nos currículos do ensino fundamental e médio, ou seja, trabalhado dentro das disciplinas.</p>
 
 <h2>Por Que a Educação Financeira Precoce Faz Diferença</h2>
 <p>Estudos de finanças comportamentais mostram que hábitos financeiros começam a se formar ainda na infância e adolescência, muito antes da primeira renda própria. Crianças e adolescentes que crescem entendendo conceitos como juros, planejamento e consequências de dívidas tendem a tomar decisões financeiras mais conscientes quando chegam à vida adulta.</p>
-<p>No Brasil, historicamente, a educação financeira ficou restrita ao aprendizado informal — muitas vezes através de erros próprios ou observação do comportamento familiar. A obrigatoriedade nas escolas busca democratizar esse conhecimento, independentemente do nível de educação financeira dos pais ou responsáveis.</p>
+<p>No Brasil, historicamente, a educação financeira ficou restrita ao aprendizado informal — muitas vezes através de erros próprios ou observação do comportamento familiar. A inclusão no currículo busca democratizar esse conhecimento, independentemente do nível de educação financeira dos pais ou responsáveis.</p>
 
 <h2>Temas Que Costumam Ser Abordados</h2>
 <ul>
@@ -2422,17 +2423,22 @@ $posts = [
     <li>Consumo consciente e impacto de decisões financeiras no médio e longo prazo.</li>
 </ul>
 
-<h2>O Papel dos Pais Mesmo Com a Lei em Vigor</h2>
-<p>Ainda que a escola passe a abordar esses temas formalmente, o reforço em casa continua sendo fundamental. Pequenas práticas cotidianas — como incluir os filhos em decisões simples de compra ou explicar por que determinado gasto está ou não no orçamento do mês — complementam o aprendizado escolar de forma prática. Se você quer reforçar esse aprendizado em casa, especialmente durante períodos de férias, nosso guia sobre <a href="/artigo/educacao-financeira-nas-ferias">como ensinar educação financeira nas férias</a> traz atividades práticas para fazer isso de forma lúdica.</p>
+<h2>O Papel dos Pais</h2>
+<p>Mesmo que a escola passe a abordar esses temas formalmente, o reforço em casa continua sendo fundamental. Pequenas práticas cotidianas — como incluir os filhos em decisões simples de compra ou explicar por que determinado gasto está ou não no orçamento do mês — complementam o aprendizado escolar de forma prática. Se você quer reforçar esse aprendizado em casa, especialmente durante períodos de férias, nosso guia sobre <a href="/artigo/educacao-financeira-nas-ferias">como ensinar educação financeira nas férias</a> traz atividades práticas para fazer isso de forma lúdica.</p>
 
 <h2>O Impacto de Longo Prazo Esperado</h2>
 <p>A expectativa de especialistas em educação financeira é que, com o tempo, a nova geração chegue à vida adulta com menos vulnerabilidade a dívidas de alto custo e mais preparo para tomar decisões financeiras informadas — desde o primeiro emprego até o planejamento da aposentadoria.</p>
 
 <div class="callout">
-    <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. A implementação da lei pode variar conforme a rede de ensino e o estado — consulte a escola do seu filho para detalhes sobre a aplicação local do currículo.</p>
+    <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. A aplicação, se o projeto for sancionado, pode variar conforme a rede de ensino e o estado — consulte a escola do seu filho para detalhes sobre a aplicação local do currículo.</p>
 </div>
 
-<p>Quer reforçar a educação financeira da sua família com ferramentas práticas? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://www25.senado.leg.br/web/atividade/materias/-/materia/171326" target="_blank" rel="noopener">Senado: tramitação do PL 2.979/2023</a></li>
+</ul>
+
+<p>Quer reforçar a educação financeira da sua família com ferramentas práticas? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'educação financeira nas escolas, lei educação financeira obrigatória, ensinar finanças para crianças, projeto de lei 2979/2023',
     ],
@@ -2471,7 +2477,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Condições, prazos e disponibilidade de programas de renegociação como o Desenrola Brasil variam e podem não estar mais ativos — confirme sempre a situação atual em canais oficiais do governo ou da Serasa.</p>
 </div>
 
-<p>Quer organizar suas dívidas e planejar a quitação? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer organizar suas dívidas e planejar a quitação? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'o que foi o desenrola brasil, programa de renegociação de dívidas, como limpar o nome com desconto, mutirão de negociação',
     ],
@@ -2515,7 +2521,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Regras de licença-maternidade e salário-maternidade podem variar conforme o vínculo empregatício — consulte o RH da sua empresa ou o INSS para informações específicas do seu caso.</p>
 </div>
 
-<p>Quer organizar o orçamento familiar para a chegada do bebê? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer organizar o orçamento familiar para a chegada do bebê? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'desafio financeiro maternidade, orçamento para bebê, licença maternidade renda, como se preparar financeiramente para filho',
     ],
@@ -2537,13 +2543,13 @@ $posts = [
 
 <h2>Por Que Isso Afeta o Cartão de Crédito</h2>
 <p>Cartões de crédito têm um modelo de negócio baseado, em parte, nas taxas cobradas dos estabelecimentos comerciais a cada transação — a chamada taxa de intercâmbio. Com o Pix oferecendo uma alternativa sem essas taxas, muitos comércios passaram a incentivar o pagamento via Pix, oferecendo descontos para quem paga dessa forma em vez de usar o cartão.</p>
-<p>Essa pressão competitiva levou o mercado de cartões a reagir de duas formas principais: de um lado, criando modalidades como o Pix Parcelado, que tenta unir a praticidade do Pix com a possibilidade de parcelamento — algo que só o cartão oferecia antes. De outro, bancos e emissores de cartão passaram a investir mais em benefícios (pontos, milhas, cashback) para manter a atratividade do cartão frente à gratuidade do Pix.</p>
+<p>Essa pressão competitiva levou o mercado de cartões a reagir de duas formas principais: de um lado, com o crédito parcelado no Pix, que tenta unir a praticidade do Pix com a possibilidade de parcelamento — algo que só o cartão oferecia antes. De outro, bancos e emissores de cartão passaram a investir mais em benefícios (pontos, milhas, cashback) para manter a atratividade do cartão frente à gratuidade do Pix.</p>
 
 <h2>O Que Isso Significa Para o Consumidor</h2>
 <ul>
     <li><strong>Mais opções de pagamento:</strong> a concorrência entre Pix e cartão tende a beneficiar o consumidor, que ganha mais alternativas e, em alguns casos, descontos para pagar via Pix;</li>
     <li><strong>Cartões precisam justificar sua existência com benefícios reais:</strong> programas de pontos e cashback se tornaram ainda mais importantes para o cartão continuar competitivo frente à gratuidade do Pix;</li>
-    <li><strong>Novas modalidades híbridas surgiram:</strong> como o Pix Parcelado, que tenta capturar a demanda por parcelamento sem depender do cartão tradicional — veja mais no nosso guia sobre <a href="/artigo/pix-parcelado-como-funciona">como funciona o Pix Parcelado</a>.</li>
+    <li><strong>Novas modalidades híbridas surgiram:</strong> como o parcelamento no Pix, que tenta capturar a demanda por parcelamento sem depender do cartão tradicional — veja mais no nosso guia sobre <a href="/artigo/pix-parcelado-como-funciona">como funciona o parcelamento no Pix</a>.</li>
 </ul>
 
 <h2>Vale Mais a Pena Usar Pix ou Cartão de Crédito?</h2>
@@ -2599,7 +2605,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional e não substitui acompanhamento psicológico profissional. Se você está enfrentando sofrimento emocional significativo, procure ajuda especializada.</p>
 </div>
 
-<p>Quer dar o primeiro passo organizando suas finanças com mais clareza? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer dar o primeiro passo organizando suas finanças com mais clareza? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'saúde mental e dinheiro, ansiedade financeira, como cuidar das finanças e da mente, estresse com contas',
     ],
@@ -2696,7 +2702,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Critérios de elegibilidade para o cashback do Imposto de Renda são definidos pela Receita Federal e podem ser atualizados — confirme sempre pelos canais oficiais.</p>
 </div>
 
-<p>Quer planejar o melhor destino para um valor extra recebido? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer planejar o melhor destino para um valor extra recebido? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'cashback do imposto de renda, quem tem direito ao cashback do ir, restituição para quem não declara, receita federal devolução automática',
     ],
@@ -2736,13 +2742,13 @@ $posts = [
 </ul>
 
 <h2>Continuando o Aprendizado Depois das Férias</h2>
-<p>O ideal é que essas práticas não fiquem restritas às férias — pequenos hábitos, como o cofrinho de metas ou a participação em decisões de compra, podem continuar ao longo do ano letivo, reforçando o aprendizado formal que agora também é obrigatório nas escolas, como explicamos no nosso guia sobre <a href="/artigo/educacao-financeira-lei-aprovada">a lei da educação financeira nas escolas</a>.</p>
+<p>O ideal é que essas práticas não fiquem restritas às férias — pequenos hábitos, como o cofrinho de metas ou a participação em decisões de compra, podem continuar ao longo do ano letivo, reforçando o que a escola ensina (o projeto que inclui o tema no currículo aguardava sanção em 28/12/2026).<a href="/artigo/educacao-financeira-lei-aprovada">a lei da educação financeira nas escolas</a>.</p>
 
 <div class="callout">
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Adapte as atividades à idade e ao contexto familiar de cada criança.</p>
 </div>
 
-<p>Quer organizar o orçamento familiar considerando atividades e passeios das férias? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer organizar o orçamento familiar considerando atividades e passeios das férias? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'educação financeira para crianças, ensinar filhos a lidar com dinheiro, atividades financeiras nas férias, mesada e responsabilidade financeira',
     ],
@@ -2788,7 +2794,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Percentuais de desconto e condições de negociação variam conforme o tipo de dívida e o momento — confirme sempre as condições atualizadas diretamente no Serasa.</p>
 </div>
 
-<p>Quer simular quanto cabe no seu orçamento antes de negociar? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer simular quanto cabe no seu orçamento antes de negociar? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'negociar dívida caixa serasa, desconto dívida caixa econômica, serasa limpa nome caixa, como negociar empréstimo caixa',
     ],
@@ -2886,7 +2892,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Metodologias de cálculo de score podem ser ajustadas pelas instituições — consulte sempre o birô ou banco específico para informações atualizadas sobre sua pontuação.</p>
 </div>
 
-<p>Quer organizar suas finanças para manter um bom histórico de crédito? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer organizar suas finanças para manter um bom histórico de crédito? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'serasa score e nuscore diferença, por que meu score muda em cada app, nuscore o que é, score de crédito varia entre bancos',
     ],
@@ -2973,7 +2979,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Prazos e procedimentos para contestação de fraude variam entre instituições financeiras — confirme sempre as regras específicas do seu banco.</p>
 </div>
 
-<p>Quer organizar suas finanças e reduzir a exposição a fraudes financeiras? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer organizar suas finanças e reduzir a exposição a fraudes financeiras? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'cartão por aproximação roubado, o que fazer cartão roubado, desativar pagamento por aproximação, contestar compra não reconhecida',
     ],
@@ -3018,7 +3024,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Cada relacionamento tem uma dinâmica única — o modelo de organização financeira deve ser definido em conjunto, considerando as necessidades específicas do casal.</p>
 </div>
 
-<p>Quer organizar o orçamento do casal com mais clareza? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer organizar o orçamento do casal com mais clareza? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'dinheiro do casal junto ou separado, finanças de casal como organizar, conta conjunta vale a pena, dinheiro motivo de briga no relacionamento',
     ],
@@ -3064,7 +3070,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Regras específicas podem variar conforme acordo ou convenção coletiva da categoria — consulte o RH da sua empresa ou o sindicato para informações específicas do seu contrato.</p>
 </div>
 
-<p>Quer calcular o valor exato das suas férias? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer calcular o valor exato das suas férias? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'férias coletivas e individuais diferenças, férias coletivas direitos do trabalhador, quantos dias tem férias coletivas, pagamento férias coletivas',
     ],
@@ -3097,7 +3103,7 @@ $posts = [
 
 <h2>O Que Isso Significa Para os Preços</h2>
 <p>A reforma representa uma mudança conceitual na forma de calcular tributos sobre consumo: em vez do imposto "por dentro" do preço, o modelo adota o princípio de transparência, com cobrança no destino da operação — o que deve tornar mais claro, ao longo do tempo, quanto de imposto está embutido em cada compra.</p>
-<p>Um ponto importante para o consumidor final: o relator da reforma zerou a alíquota de IBS e CBS para os itens da cesta básica nacional, o que significa que esses produtos ficarão isentos dos novos tributos — a lista definitiva de itens ainda depende de regulamentação por lei complementar.</p>
+<p>Um ponto importante para o consumidor final: os itens da cesta básica nacional têm alíquota zero de IBS e CBS, e a lista já está definida no Anexo I da Lei Complementar nº 214/2025.</p>
 
 <h2>O Que Isso Significa Para Pequenos Empresários e MEIs</h2>
 <p>Empresas de todos os portes precisam se adaptar aos novos campos fiscais e entender como a transição afeta a precificação de produtos e serviços. Para quem já lida com o dia a dia de gestão financeira de um pequeno negócio, entender esses novos tributos passa a ser tão importante quanto acompanhar mudanças no limite do MEI — veja mais no nosso guia sobre o <a href="/artigo/novo-limite-mei-2026">novo limite do MEI</a>.</p>
@@ -3106,7 +3112,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. A implementação da reforma tributária está em andamento e detalhes podem ser ajustados por regulamentação complementar — consulte sempre um contador para o enquadramento específico do seu negócio.</p>
 </div>
 
-<p>Quer organizar o fluxo de caixa do seu negócio durante essa transição tributária? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer organizar o fluxo de caixa do seu negócio durante essa transição tributária? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'ibs e cbs o que é, reforma tributária o que muda no preço, ibs cbs nota fiscal, cesta básica isenta reforma tributária',
     ],
@@ -3138,13 +3144,8 @@ $posts = [
 </ul>
 <p>Em lojas físicas, a troca por simples arrependimento (sem defeito no produto) depende exclusivamente da política interna de cada loja — não é uma obrigação legal, diferente das compras à distância.</p>
 
-<h2>Exceções ao Direito de Arrependimento</h2>
-<ul>
-    <li>Produtos personalizados ou feitos sob medida para o cliente;</li>
-    <li>Itens perecíveis;</li>
-    <li>Conteúdos digitais já consumidos imediatamente após a compra (como um filme assistido ou um e-book já baixado e aberto);</li>
-    <li>Compras presenciais sem qualquer defeito no produto.</li>
-</ul>
+<h2>Existe Exceção?</h2>
+<p>O artigo 49 do CDC não traz uma lista de exceções para compras feitas fora do estabelecimento comercial. Se a empresa negar o cancelamento alegando que o produto é personalizado, perecível ou digital, peça a justificativa por escrito e procure o Procon. Já a compra feita presencialmente, sem defeito, não é coberta por esse artigo.</p>
 
 <h2>Como Exercer o Direito de Arrependimento na Prática</h2>
 <ol>
@@ -3163,7 +3164,12 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Condições específicas de devolução podem variar conforme a política de cada empresa, respeitando sempre o mínimo garantido pelo Código de Defesa do Consumidor.</p>
 </div>
 
-<p>Quer organizar seu orçamento antes de fazer novas compras online? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://planalto.gov.br/ccivil_03/leis/l8078compilado.htm" target="_blank" rel="noopener">Código de Defesa do Consumidor (art. 49)</a></li>
+</ul>
+
+<p>Quer organizar seu orçamento antes de fazer novas compras online? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'direito de arrependimento como funciona, posso devolver compra online, prazo para cancelar compra pela internet, direito de arrependimento cdc',
     ],
@@ -3184,7 +3190,7 @@ $posts = [
 <p>O rotativo é ativado automaticamente sempre que o consumidor paga apenas parte da fatura do cartão até a data de vencimento — seja o valor mínimo ou qualquer quantia menor que o total devido. A partir daí, o saldo remanescente passa a ser cobrado com juros, que estão historicamente entre os mais altos do mercado de crédito brasileiro.</p>
 
 <h2>Como Funciona o Teto de 100%</h2>
-<p>Desde 2024, uma lei limita o total de juros e encargos do crédito rotativo a 100% do valor original da dívida. Na prática, isso significa que uma dívida de R$ 500 no rotativo não pode ultrapassar R$ 1.000 no total, somando o valor original mais todos os juros e encargos acumulados — independentemente de quanto tempo o consumidor levar para quitar.</p>
+<p>Desde janeiro de 2024, a Lei nº 14.690/2023 limita o total de juros e encargos do crédito rotativo a 100% do valor original da dívida. Na prática, isso significa que uma dívida de R$ 500 no rotativo não pode ultrapassar R$ 1.000 no total, somando o valor original mais todos os juros e encargos acumulados — independentemente de quanto tempo o consumidor levar para quitar.</p>
 <p>Antes dessa regra, era possível que a dívida crescesse indefinidamente, ultrapassando várias vezes o valor original conforme o tempo passava sem pagamento. O teto trouxe um limite claro, mas isso não torna o rotativo uma opção barata — apenas evita que a dívida cresça ao infinito.</p>
 
 <h2>O Limite de 30 Dias no Rotativo</h2>
@@ -3206,7 +3212,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Taxas de juros do rotativo variam entre instituições, respeitando sempre o teto legal — evite usar essa modalidade como parte recorrente do seu planejamento financeiro.</p>
 </div>
 
-<p>Quer organizar suas dívidas e sair do rotativo o quanto antes? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer organizar suas dívidas e sair do rotativo o quanto antes? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'juros rotativo cartão de crédito, teto do rotativo cartão de crédito, quanto tempo posso ficar no rotativo, como sair do rotativo do cartão',
     ],
@@ -3304,7 +3310,7 @@ $posts = [
     <li>InfoMoney — <a href="https://www.infomoney.com.br/minhas-financas/depois-do-pix-o-comercio-agentico-e-a-nova-revolucao-para-consumidores-e-empresas/" target="_blank" rel="noopener">Depois do Pix, o comércio agêntico é a nova revolução para consumidores e empresas</a></li>
 </ul>
 
-<p>Quer organizar seu orçamento antes de testar novas formas de comprar? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer organizar seu orçamento antes de testar novas formas de comprar? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'comércio agêntico, ia fazendo compras online, assistente de ia para comprar, cuidados com compras feitas por ia',
     ],
@@ -3354,7 +3360,7 @@ $posts = [
     <li>InfoMoney — <a href="https://www.infomoney.com.br/politica/governo-lanca-desenrola-adimplentes-para-renegociar-dividas-com-juros-menores/" target="_blank" rel="noopener">Governo lança Desenrola Adimplentes com taxa de juros máxima de 1,99% ao mês</a></li>
 </ul>
 
-<p>Quer simular se vale a pena trocar seu empréstimo atual por uma condição melhor? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer simular se vale a pena trocar seu empréstimo atual por uma condição melhor? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'desenrola adimplentes como funciona, renegociar empréstimo pessoal juros baixos, trocar contrato de empréstimo, desenrola para quem paga em dia',
     ],
@@ -3403,7 +3409,7 @@ $posts = [
     <li>Serasa — dados de Score por região, 2026</li>
 </ul>
 
-<p>Quer organizar suas finanças para manter um bom histórico de crédito? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer organizar suas finanças para manter um bom histórico de crédito? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'por que meu score caiu, score de crédito no sudeste, score jovem menor que idoso, queda do score de crédito 2026',
     ],
@@ -3474,10 +3480,11 @@ $posts = [
         'category' => ['Notícias', 'Educação'],
         'date' => '2026-08-20',
         'read_time' => '4 min',
-        'excerpt' => 'O prazo para solicitar adesão ao Simples Nacional muda de janeiro para setembro em 2026. Veja o novo cronograma e quem precisa ficar atento.',
+        'excerpt' => 'Em 2026, o pedido de adesão ao Simples Nacional para 2027 passou de janeiro para setembro. Entenda o cronograma e a mudança.',
         'image' => '/assets/img/post-simples-nacional-prazo-adesao-setembro.jpg',
         'full' => true,
         'content' => '
+<div class="callout"><p><strong>Atualização em 28/12/2026:</strong> o mês de setembro de 2026 já passou. Antes de planejar o enquadramento de 2027, confirme no Portal do Simples Nacional ou com um contador o que ainda pode ser feito.</p></div>
 <p>O prazo de adesão ao Simples Nacional mudou de forma significativa para quem pretende ingressar no regime a partir de 2027. Diferente do calendário tradicional, em que o pedido era feito em janeiro, o processo passa a ocorrer em setembro, alinhado às mudanças trazidas pela reforma tributária.</p>
 
 <h2>O Que Muda no Calendário</h2>
@@ -3513,7 +3520,7 @@ $posts = [
     <li>InfoMoney — <a href="https://www.infomoney.com.br/minhas-financas/simples-nacional-prazo-para-solicitar-adesao-muda-e-comeca-em-setembro/" target="_blank" rel="noopener">Simples Nacional: prazo para solicitar adesão muda e começa em setembro</a></li>
 </ul>
 
-<p>Quer organizar o fluxo de caixa do seu negócio antes da mudança valer? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer organizar o fluxo de caixa do seu negócio antes da mudança valer? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'simples nacional prazo de adesão 2026, como aderir ao simples nacional, ibs cbs simples nacional boleto único, quando abrir empresa simples nacional 2027',
     ],
@@ -3562,7 +3569,7 @@ $posts = [
     <li>InfoMoney — <a href="https://www.infomoney.com.br/minhas-financas/carro-eletrico-seguro-custa-mais-veja-7-cuidados-antes-de-contratar/" target="_blank" rel="noopener">Carro elétrico: seguro custa mais? Veja 7 cuidados antes de contratar</a></li>
 </ul>
 
-<p>Quer organizar o orçamento considerando seguro, financiamento e manutenção do seu veículo? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer organizar o orçamento considerando seguro, financiamento e manutenção do seu veículo? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'seguro de carro elétrico, seguro carro elétrico custa mais, bateria carro elétrico seguro cobre, franquia seguro carro elétrico',
     ],
@@ -3621,7 +3628,7 @@ $posts = [
     <li>InfoMoney — <a href="https://www.infomoney.com.br/minhas-financas/uber-testa-modelo-de-assinatura-para-motorista-com-pagamento-fixo-entenda/" target="_blank" rel="noopener">Uber testa modelo de assinatura para motorista, com pagamento fixo; entenda</a></li>
 </ul>
 
-<p>Quer organizar seus ganhos e planejar o orçamento como motorista de aplicativo? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer organizar seus ganhos e planejar o orçamento como motorista de aplicativo? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'uber passe assinatura motorista, uber sem taxa de serviço, passe por tempo uber, quanto custa o uber passe',
     ],
@@ -3737,7 +3744,7 @@ $posts = [
     <li>Serasa — <a href="https://www.serasa.com.br/blog/mercado-livre-entregador/" target="_blank" rel="noopener">Mercado Livre Entregador: como funciona e como se cadastrar</a></li>
 </ul>
 
-<p>Quer organizar sua renda extra e planejar o orçamento mensal? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> de planejamento financeiro.</p>
+<p>Quer organizar sua renda extra e planejar o orçamento mensal? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'quanto ganha um entregador do mercado livre, como ser entregador mercado livre, mei para entregador, envios extra mercado livre',
     ],
@@ -3851,7 +3858,7 @@ $posts = [
     <li>Serasa Experian — <a href="https://www.serasaexperian.com.br/sala-de-imprensa/indicadores/recorde-inadimplencia-das-empresas-superou-9-milhoes-de-reais-em-junho-e-dividas-chegaram-a-232-bilhoes-de-reais-revela-serasa-experian/" target="_blank" rel="noopener">Recorde: inadimplência das empresas superou 9,1 milhões em junho e dívidas chegaram a R$ 232,9 bilhões</a></li>
 </ul>
 
-<p>Precisa organizar as contas do seu negócio ou da sua casa? Use nossas <a href="/calculadoras.php">calculadoras financeiras gratuitas</a> para planejar os próximos passos.</p>
+<p>Precisa organizar as contas do seu negócio ou da sua casa? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'inadimplência das empresas, mei negativado, cnpj negativado o que fazer, dívida mei serasa',
     ],
@@ -3955,7 +3962,7 @@ $posts = [
 <h2>Onde o CDI Aparece</h2>
 <p>Além dos CDBs, o CDI serve de referência para:</p>
 <ul>
-    <li>LCI e LCA (Letras de Crédito Imobiliário e do Agronegócio) — veja como ficou a tributação desses produtos após o <a href="/artigo/fim-isencao-lci-lca-tributacao">fim da isenção de LCI e LCA</a>;</li>
+    <li>LCI e LCA (Letras de Crédito Imobiliário e do Agronegócio) — continuam isentas de IR para pessoa física; veja o <a href="/artigo/fim-isencao-lci-lca-tributacao">debate sobre a isenção de LCI e LCA</a>;</li>
     <li>Fundos DI e fundos de renda fixa referenciados;</li>
     <li>Fundos multimercado, que costumam usar o CDI como meta mínima de rentabilidade (benchmark);</li>
     <li>Operações de crédito entre instituições financeiras, o que indiretamente influencia o custo do crédito para o consumidor final.</li>
@@ -4255,27 +4262,27 @@ $posts = [
     <li>De 361 a 720 dias: 17,5%;</li>
     <li>Acima de 720 dias: 15%.</li>
 </ul>
-<p>Essa tabela vale para CDBs e, agora, também para LCIs e LCAs contratadas após a mudança na isenção. Por isso, resgates de curtíssimo prazo pagam mais imposto proporcionalmente — outro motivo para reservar essas aplicações a objetivos com prazo definido, e não misturá-las com o dinheiro de uso imediato.</p>
+<p>Essa tabela vale para os CDBs. LCIs e LCAs continuam isentas de Imposto de Renda para pessoa física: a Medida Provisória 1.303/2025, que previa tributá-las, perdeu a validade em outubro de 2025 sem virar lei. Como o imposto do CDB é maior nos prazos curtos, vale olhar sempre o rendimento líquido.</p>
 
 <h2>O Que é LCI e LCA</h2>
-<p>LCI (Letra de Crédito Imobiliário) e LCA (Letra de Crédito do Agronegócio) funcionam de forma parecida ao CDB — também são títulos emitidos por bancos —, mas o dinheiro captado é direcionado obrigatoriamente para financiar os setores imobiliário ou do agronegócio, respectivamente. Historicamente, esses produtos eram isentos de Imposto de Renda para pessoa física, o que os tornava mais vantajosos mesmo com uma rentabilidade nominal um pouco menor que a de um CDB equivalente. Mas essa realidade mudou: veja o que aconteceu com o <a href="/artigo/fim-isencao-lci-lca-tributacao">fim da isenção de LCI e LCA</a> e como isso afeta o cálculo de qual opção compensa mais hoje.</p>
+<p>LCI (Letra de Crédito Imobiliário) e LCA (Letra de Crédito do Agronegócio) funcionam de forma parecida ao CDB — também são títulos emitidos por bancos —, mas o dinheiro captado é direcionado obrigatoriamente para financiar os setores imobiliário ou do agronegócio, respectivamente. Para pessoa física, os rendimentos são isentos de Imposto de Renda, e por isso podem superar um CDB mesmo com um percentual do CDI menor. O debate sobre tributá-las está no artigo sobre <a href="/artigo/fim-isencao-lci-lca-tributacao">a isenção de LCI e LCA</a>.</p>
 
 <h2>Principais Diferenças Entre os Três</h2>
 <ul>
     <li><strong>Emissor:</strong> os três são emitidos por bancos, mas CDB não tem restrição de destinação do recurso, enquanto LCI e LCA precisam financiar imóveis ou agronegócio;</li>
-    <li><strong>Tributação:</strong> CDB sempre teve Imposto de Renda regressivo; LCI e LCA, que eram isentas, agora também passaram a ter tributação, reduzindo parte da vantagem histórica;</li>
+    <li><strong>Tributação:</strong> o CDB paga Imposto de Renda pela tabela regressiva; LCI e LCA são isentas para pessoa física;</li>
     <li><strong>Valor mínimo de aplicação:</strong> LCI e LCA costumam exigir aportes iniciais mais altos que muitos CDBs disponíveis no mercado;</li>
     <li><strong>Liquidez:</strong> CDBs com liquidez diária são mais comuns; LCI e LCA costumam ter prazos de carência mais longos, geralmente de 90 dias ou mais;</li>
     <li><strong>Garantia do FGC:</strong> os três contam com a proteção do Fundo Garantidor de Créditos até o limite de R$ 250 mil por CPF e instituição, o que os torna investimentos de baixo risco.</li>
 </ul>
 
 <h3>Exemplo Prático de Comparação</h3>
-<p>Imagine R$ 10.000 aplicados por 24 meses (alíquota de 15% de IR) em duas opções: um CDB a 100% do CDI e uma LCA a 90% do CDI, hoje já tributada. Com o CDI em torno de 13,65% ao ano, o CDB renderia cerca de R$ 2.916 em juros no período, resultando em aproximadamente R$ 2.479 líquidos após o desconto do IR. A LCA a 90% do CDI renderia cerca de R$ 2.608 em juros, e após a mesma alíquota de 15%, ficaria em torno de R$ 2.217 líquidos — nesse cenário, o CDB a 100% do CDI leva vantagem, mesmo com os dois produtos tributados. A conta muda dependendo do percentual do CDI oferecido por cada um, por isso vale sempre simular os números reais antes de decidir, em vez de comparar apenas o rótulo do produto.</p>
+<p>Imagine R$ 10.000 aplicados por 24 meses, com o CDI em torno de 13,65% ao ano (mantido constante só para o exemplo). Um CDB a 100% do CDI renderia cerca de R$ 2.916; descontado o IR de 15%, sobram cerca de R$ 2.479. Uma LCA a 90% do CDI renderia cerca de R$ 2.608, sem IR. Nesse cenário a LCA leva vantagem: para empatar com ela, o CDB precisaria pagar perto de 105% do CDI. A conta muda conforme o percentual oferecido e o prazo, por isso vale simular antes de decidir.</p>
 
 <h2>Qual Escolher de Acordo com o Objetivo</h2>
 <ul>
     <li><strong>Para a reserva de emergência:</strong> prefira um CDB com liquidez diária e rentabilidade de pelo menos 100% do CDI — veja nosso guia sobre <a href="/artigo/reserva-de-emergencia-quanto-guardar">quanto guardar e onde investir a reserva de emergência</a>;</li>
-    <li><strong>Para objetivos de médio prazo, sem necessidade de resgate imediato:</strong> compare a rentabilidade líquida (já descontado o imposto, quando houver) entre um CDB de prazo parecido e uma LCI ou LCA — às vezes a diferença de tributação ainda compensa a LCI/LCA, dependendo do prazo;</li>
+    <li><strong>Para objetivos de médio prazo, sem necessidade de resgate imediato:</strong> compare a rentabilidade líquida (CDB já descontado o imposto) com a de uma LCI ou LCA de prazo parecido; a isenção costuma pesar a favor delas, desde que você possa esperar a carência;</li>
     <li><strong>Para quem busca prazos mais longos e consegue deixar o dinheiro parado:</strong> LCI e LCA com boas taxas podem valer a pena, principalmente quando emitidas por bancos menores, que costumam pagar mais para atrair recursos.</li>
 </ul>
 <p>Na dúvida, o cálculo mais confiável é sempre comparar a rentabilidade líquida final de cada opção para o mesmo prazo — não basta olhar o percentual do CDI anunciado, é preciso considerar também o imposto e a liquidez de cada produto.</p>
@@ -4288,6 +4295,8 @@ $posts = [
 <ul>
     <li>CVM — <a href="https://www.gov.br/investidor/pt-br" target="_blank" rel="noopener">Portal do Investidor</a></li>
     <li>B3 — <a href="https://www.b3.com.br/pt_br/market-data-e-indices/indices/renda-fixa/taxa-di" target="_blank" rel="noopener">Taxa DI</a></li>
+
+    <li><a href="https://borainvestir.b3.com.br/tipos-de-investimentos/renda-fixa/lci-lca-e-lc/investimentos-isentos-como-declarar-lci-e-lca-corretamente-no-imposto-de-renda-2026/" target="_blank" rel="noopener">B3 Bora Investir: como declarar LCI e LCA em 2026</a></li>
 </ul>
 
 <p>Quer simular quanto cada opção pode render no seu caso? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
@@ -4301,11 +4310,11 @@ $posts = [
         'category' => ['Score de Crédito', 'Renegociação'],
         'date' => '2026-08-21',
         'read_time' => '5 min',
-        'excerpt' => 'Milhões de aposentados tiveram descontos indevidos no INSS. Veja como identificar cobranças irregulares no benefício e como pedir a devolução do valor.',
+        'excerpt' => 'Saiba como identificar descontos indevidos no benefício do INSS, como funciona o acordo de devolução corrigida pelo IPCA e onde consultar.',
         'image' => '/assets/img/post-inss-consignado-desconto-indevido-devolucao.jpg',
         'full' => true,
         'content' => '
-<p>INSS consignado com desconto indevido afetou milhões de aposentados e pensionistas nos últimos anos, depois que uma investigação da Polícia Federal (Operação Sem Desconto) revelou associações descontando mensalidades e empréstimos consignados sem autorização, direto no benefício, entre 2019 e 2024. Muitos beneficiários só perceberam o problema depois de meses, ou até anos, porque o valor descontado costumava ser pequeno o suficiente para passar despercebido em meio a outros descontos legítimos da folha de pagamento. Se você é aposentado ou pensionista, ou tem pais ou avós nessa situação, e nunca conferiu a folha de pagamento com atenção, este é o momento de checar linha por linha.</p>
+<p>INSS consignado com desconto indevido afetou milhões de aposentados e pensionistas nos últimos anos, depois que uma investigação da Polícia Federal (Operação Sem Desconto) revelou associações descontando mensalidades e empréstimos consignados sem autorização, direto no benefício, nos anos anteriores a 2025. Muitos beneficiários só perceberam o problema depois de meses, ou até anos, porque o valor descontado costumava ser pequeno o suficiente para passar despercebido em meio a outros descontos legítimos da folha de pagamento. Se você é aposentado ou pensionista, ou tem pais ou avós nessa situação, e nunca conferiu a folha de pagamento com atenção, este é o momento de checar linha por linha.</p>
 
 <h2>O Tamanho do Problema</h2>
 <p>Segundo a Serasa, o esquema envolveu cobranças de entidades associativas e empréstimos consignados fraudulentos, sem o consentimento dos beneficiários, somando bilhões de reais descontados de forma irregular ao longo de cinco anos. Mais de R$ 3 bilhões já foram devolvidos aos beneficiários que contestaram os descontos, e milhões de pessoas já registraram contestação junto ao INSS.</p>
@@ -4315,9 +4324,9 @@ $posts = [
 <ul>
     <li>Identificaram descontos de mensalidades associativas que nunca autorizaram;</li>
     <li>Tiveram empréstimos consignados contratados sem seu consentimento;</li>
-    <li>Sofreram esses descontos entre 2019 e 2025, período coberto pela apuração.</li>
+    <li>Sofreram descontos associativos entre março de 2020 e março de 2025, período coberto pelo acordo.</li>
 </ul>
-<p>A devolução, quando confirmada a irregularidade, é feita em dobro do valor descontado, com correção pela inflação (IPCA) — e a Justiça tem reforçado a obrigatoriedade de bancos e associações devolverem esses valores, inclusive com indenização por danos morais em muitos casos julgados.</p>
+<p>No acordo homologado pelo STF para os <strong>descontos de associações</strong>, o valor é devolvido corrigido pelo IPCA, <strong>e não em dobro</strong>. Quem adere desiste de ações contra a União e o INSS sobre esses descontos, mas ainda pode processar a associação. O prazo divulgado para contestar pela via administrativa foi até 20 de junho de 2026: consulte o Meu INSS ou a Central 135 para saber o que ainda é possível no seu caso. Empréstimo consignado não reconhecido não entra nesse acordo: conteste com o banco e o INSS.</p>
 
 <h2>Consignado Fraudulento x Consignado Legítimo: Como Diferenciar</h2>
 <p>Nem todo desconto no benefício é irregular — o consignado legítimo, contratado conscientemente pelo próprio aposentado ou pensionista, continua sendo uma das formas mais baratas de crédito disponíveis, justamente por ter o desconto garantido direto no pagamento. A diferença está no consentimento: se o desconto apareceu na folha sem que você tenha assinado ou autorizado formalmente o contrato — muitas vezes por telefone, com uma gravação genérica usada como "prova" de aceite — trata-se de uma cobrança irregular, o mesmo valendo para mensalidades de associações e sindicatos que você não se lembra de ter aderido.</p>
@@ -4336,7 +4345,7 @@ $posts = [
 <p>A devolução costuma cair automaticamente na mesma conta em que o benefício é pago, sem necessidade de ação judicial na maioria dos casos — mas o processo pode levar tempo. Enquanto isso, vale reorganizar o orçamento considerando apenas a renda líquida atual, sem contar com o valor a receber como certo para o mês. Quem já está com outras dívidas em aberto pode aproveitar para negociar tudo de uma vez: veja nosso guia sobre <a href="/artigo/negociar-dividas-bancos">como negociar dívidas com bancos sem aceitar a primeira proposta</a>.</p>
 
 <h2>E se a Contestação For Negada ou Demorar Demais?</h2>
-<p>Quando a contestação pela via administrativa não é resolvida em prazo razoável, ou quando o INSS nega a devolução mesmo diante de indícios claros de fraude, o beneficiário pode buscar a Justiça — muitas vezes com apoio gratuito da Defensoria Pública da União, sem necessidade de contratar advogado particular. Os tribunais brasileiros já firmaram entendimento consolidado sobre a obrigatoriedade da devolução em dobro nesses casos, o que tem acelerado decisões favoráveis aos aposentados em ações judiciais. Antes de recorrer à Justiça, porém, vale sempre esgotar primeiro os canais administrativos gratuitos, já que a maior parte dos casos é resolvida sem precisar chegar a esse ponto.</p>
+<p>Quando a contestação pela via administrativa não é resolvida em prazo razoável, ou quando o INSS nega a devolução mesmo diante de indícios claros de fraude, o beneficiário pode buscar a Justiça — muitas vezes com apoio gratuito da Defensoria Pública da União, sem necessidade de contratar advogado particular. A devolução em dobro, prevista no Código de Defesa do Consumidor para cobranças indevidas, depende da análise de cada caso pela Justiça e não é garantida. Antes de recorrer à Justiça, porém, vale sempre esgotar primeiro os canais administrativos gratuitos, já que a maior parte dos casos é resolvida sem precisar chegar a esse ponto.</p>
 
 <h2>Como Evitar Novos Descontos Indevidos</h2>
 <p>Depois de resolver os descontos antigos, o próximo passo é proteger o benefício contra novas cobranças irregulares. É possível bloquear preventivamente a contratação de novos consignados e associações pelo próprio aplicativo Meu INSS, na opção de bloqueio de descontos — uma camada extra de proteção especialmente importante para quem já foi vítima de fraude uma vez. Para quem depende do consignado de forma legítima, vale entender também como funciona o <a href="/artigo/consignado-clt-fgts-garantia">consignado com garantia do FGTS</a>, uma alternativa geralmente mais barata que o consignado tradicional.</p>
@@ -4348,6 +4357,8 @@ $posts = [
 <h2>Fontes</h2>
 <ul>
     <li>Serasa — <a href="https://www.serasa.com.br/blog/devolucao-de-valores-do-inss/" target="_blank" rel="noopener">Devolução de valores do INSS: veja o calendário</a></li>
+
+    <li><a href="https://www.mpf.mp.br/o-mpf/unidades/procuradoria-geral-da-republica-pgr/noticias/stf-homologa-acordo-para-garantir-ressarcimento-integral-de-valores-descontados-de-aposentados-e-pensionistas-do-inss" target="_blank" rel="noopener">MPF: STF homologa acordo de ressarcimento</a></li>
 </ul>
 
 <p>Quer organizar o orçamento enquanto aguarda a devolução? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
@@ -4735,11 +4746,11 @@ $posts = [
 
     [
         'slug' => 'busca-credito-cresce-baixa-renda-serasa-2026',
-        'title' => 'Busca por Crédito Cresce 35% Entre Quem Ganha Até 2 Salários Mínimos, Mostra Serasa',
+        'title' => 'Busca por Crédito Cresce 35% Entre Quem Ganha de 1 a 2 Salários Mínimos, Mostra Serasa',
         'category' => ['Notícias', 'Educação'],
         'date' => '2026-08-23',
         'read_time' => '5 min',
-        'excerpt' => 'A demanda por crédito cresceu 16,5% em 12 meses, e mais entre quem ganha até 2 salários mínimos. Veja o que isso revela sobre o orçamento das famílias.',
+        'excerpt' => 'A demanda por crédito cresceu 16,5% em 12 meses, e 35,2% entre quem ganha de 1 a 2 salários mínimos. Veja o que isso revela sobre o orçamento.',
         'image' => '/assets/img/post-busca-credito-cresce-baixa-renda-serasa-2026.jpg',
         'full' => true,
         'content' => '
@@ -4754,7 +4765,7 @@ $posts = [
     <li><strong>Acima de 10 salários mínimos:</strong> +12,9% (menor crescimento);</li>
     <li><strong>De 2 a 5 salários mínimos:</strong> única faixa em contração, com queda de 1,5%.</li>
 </ul>
-<p>O padrão nas pontas é claro: entre quem ganha até 2 salários mínimos, o crescimento na busca por crédito passa de 30%, bem acima da média geral de 16,5% — um sinal de que famílias de baixa renda estão recorrendo cada vez mais ao crédito para lidar com o dia a dia.</p>
+<p>O destaque é a faixa de 1 a 2 salários mínimos, com alta de 35,2%, mais que o dobro da média geral de 16,5%. Entre quem ganha até 1 salário mínimo, o avanço foi de 18,1%.</p>
 <p>Chama atenção também o comportamento oposto da faixa intermediária, de 2 a 5 salários mínimos, a única a registrar contração na busca por crédito. Uma leitura possível é que essa faixa de renda, nem tão vulnerável quanto quem ganha até 2 salários mínimos, nem tão estável quanto as faixas mais altas, esteja reagindo ao cenário de juros altos evitando novas dívidas — enquanto quem ganha menos muitas vezes não tem essa opção, já que o crédito supre necessidades básicas que não podem simplesmente ser adiadas, como alimentação, contas de energia ou aluguel em atraso — despesas que não esperam o próximo salário chegar.</p>
 
 <h2>Onde a Demanda Mais Cresceu</h2>
@@ -4875,8 +4886,8 @@ $posts = [
 <ul>
     <li><strong>Empréstimo pessoal (pessoa física):</strong> taxa fixa de 0,38% na contratação, mais 0,0082% ao dia sobre o valor, incidindo enquanto a operação estiver em aberto;</li>
     <li><strong>Parcelamento no cartão de crédito:</strong> não há incidência de IOF sobre o parcelamento combinado desde o início da compra — o imposto só passa a incidir se houver atraso ou pagamento parcial da fatura, quando o saldo entra no rotativo;</li>
-    <li><strong>Compras internacionais no cartão:</strong> alíquota de 5,38% sobre o valor total da compra, cobrada em uma única vez no momento da transação — vale até para compras em sites estrangeiros feitas de dentro do Brasil;</li>
-    <li><strong>Câmbio (compra de moeda estrangeira em espécie):</strong> alíquota de 1,1% sobre o valor da operação.</li>
+    <li><strong>Compras internacionais no cartão:</strong> alíquota de 3,5% sobre o valor convertido em reais (Decreto 12.499/2025), inclusive em sites estrangeiros;</li>
+    <li><strong>Câmbio (compra de moeda estrangeira em espécie):</strong> alíquota de 3,5% sobre o valor da operação.</li>
 </ul>
 
 <h2>Por Que o IOF Pesa Mais do que Parece</h2>
@@ -4885,7 +4896,7 @@ $posts = [
 <h2>Como Reduzir o Impacto do IOF no Seu Bolso</h2>
 <ol>
     <li>Ao comparar propostas de crédito, sempre olhe o Custo Efetivo Total (CET), que já inclui o IOF — não compare só a taxa de juros anunciada;</li>
-    <li>Para compras internacionais frequentes, avalie cartões que oferecem IOF reduzido ou isento em parcerias específicas, comparando o custo total antes de decidir;</li>
+    <li>Para compras no exterior, compare o custo total (cotação, spread e IOF) entre cartão, moeda em espécie e outras formas de pagamento antes de decidir;</li>
     <li>Evite deixar a fatura do cartão cair no rotativo — além dos juros altíssimos dessa modalidade, o IOF passa a incidir também sobre o saldo não pago;</li>
     <li>Em empréstimos, quanto menor o prazo, menor o valor total pago de IOF, já que a taxa diária se acumula com o tempo — vale considerar esse fator na hora de negociar o prazo do contrato.</li>
 </ol>
@@ -4905,6 +4916,8 @@ $posts = [
 <ul>
     <li>Receita Federal — <a href="https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/tributos/IOF" target="_blank" rel="noopener">IOF — Imposto sobre Operações Financeiras</a></li>
     <li>InfoMoney — <a href="https://www.infomoney.com.br/guias/iof/" target="_blank" rel="noopener">IOF: o que é, quando é cobrado e como o imposto é calculado</a></li>
+
+    <li><a href="https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12499.htm" target="_blank" rel="noopener">Decreto nº 12.499/2025</a></li>
 </ul>
 
 <p>Quer calcular o custo real de um empréstimo antes de contratar? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
@@ -4922,10 +4935,10 @@ $posts = [
         'image' => '/assets/img/post-divida-prescrita-quanto-tempo-sai-nome.jpg',
         'full' => true,
         'content' => '
-<p>Dívida prescrita é aquela que, depois de um determinado prazo, não pode mais manter seu CPF negativado nos birôs de crédito. A regra é clara: após 5 anos contados do vencimento ou da data de inclusão da negativação, o registro deve ser removido automaticamente do Serasa e do SPC Brasil — mas isso não significa que a dívida deixa de existir, e entender essa diferença evita mal-entendidos na hora de negociar ou de planejar as próprias finanças.</p>
+<p>Dívida prescrita é aquela que, depois de um determinado prazo, não pode mais manter seu CPF negativado nos birôs de crédito. A regra é clara: após 5 anos contados do vencimento da dívida (e não da data em que o nome foi negativado), o registro deve ser removido automaticamente do Serasa e do SPC Brasil — mas isso não significa que a dívida deixa de existir, e entender essa diferença evita mal-entendidos na hora de negociar ou de planejar as próprias finanças.</p>
 
 <h2>O Que Muda Depois dos 5 Anos</h2>
-<p>Segundo a Serasa, depois de 5 anos da data de negativação, a dívida deve aparecer apenas como conta em atraso, sem a negativação propriamente dita. Na prática, isso significa que:</p>
+<p>Segundo a Serasa, depois de 5 anos do vencimento, a dívida deve aparecer apenas como conta em atraso, sem a negativação propriamente dita. Na prática, isso significa que:</p>
 <ul>
     <li>A dívida deixa de negativar o CPF nos birôs de crédito;</li>
     <li>Ela não afeta mais diretamente o Serasa Score;</li>
@@ -4936,11 +4949,11 @@ $posts = [
 <p>Não. A prescrição afeta apenas a possibilidade de manter o CPF negativado publicamente — a dívida continua registrada nos sistemas internos da empresa credora, que pode inclusive oferecer uma proposta de negociação com condições facilitadas para quem quiser regularizar a situação. É comum, inclusive, que credores ofereçam descontos maiores justamente para dívidas antigas, já que o custo de cobrança judicial de uma dívida prescrita costuma não compensar para a empresa.</p>
 
 <h2>A Remoção é Automática ou Preciso Solicitar?</h2>
-<p>Pela regra, o gestor do cadastro — Serasa, SPC ou qualquer outro birô — deve retirar automaticamente o nome do consumidor de seu banco de dados assim que a dívida completa 5 anos de negativação. Na prática, porém, vale sempre conferir se a remoção realmente aconteceu:</p>
+<p>Pela regra, o gestor do cadastro — Serasa, SPC ou qualquer outro birô — deve retirar automaticamente o nome do consumidor de seu banco de dados assim que o vencimento da dívida completa 5 anos. Na prática, porém, vale sempre conferir se a remoção realmente aconteceu:</p>
 <ol>
     <li>Consulte seu CPF gratuitamente pelo site ou aplicativo da Serasa ou do SPC Brasil;</li>
-    <li>Verifique a data de inclusão de cada negativação listada;</li>
-    <li>Se encontrar uma dívida com mais de 5 anos ainda negativada, solicite a exclusão diretamente pelo canal de atendimento do birô de crédito;</li>
+    <li>Verifique a data de vencimento de cada dívida listada;</li>
+    <li>Se encontrar uma dívida vencida há mais de 5 anos ainda negativada, solicite a exclusão diretamente pelo canal de atendimento do birô de crédito;</li>
     <li>Guarde o protocolo do pedido, caso precise cobrar a remoção depois.</li>
 </ol>
 
@@ -4964,9 +4977,13 @@ $posts = [
 <ul>
     <li>Serasa — <a href="https://www.serasa.com.br/limpa-nome-online/blog/divida-prescrita/" target="_blank" rel="noopener">Dívida prescrita ainda pode ser cobrada?</a></li>
     <li>Serasa — <a href="https://www.serasa.com.br/limpa-nome-online/blog/divida-com-mais-de-5-anos/" target="_blank" rel="noopener">Dívida com mais de cinco anos: o que acontece?</a></li>
+
+    <li><a href="https://planalto.gov.br/ccivil_03/leis/l8078compilado.htm" target="_blank" rel="noopener">Código de Defesa do Consumidor (art. 43)</a></li>
+
+    <li><a href="https://www.dizerodireito.com.br/2016/11/o-prazo-maximo-de-5-anos-que-o-nome-do.html" target="_blank" rel="noopener">Dizer o Direito: o prazo de 5 anos começa no vencimento</a></li>
 </ul>
 
-<p>Quer organizar suas dívidas antes que elas neguem seu nome por anos? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
+<p>Quer organizar suas dívidas antes que elas deixem seu nome negativado por anos? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
         'tags' => 'dívida prescrita, depois de quantos anos a dívida sai do nome, dívida com mais de 5 anos, prescrição de dívida serasa',
     ],
@@ -5127,7 +5144,7 @@ $posts = [
 <p>Bancos e financeiras são obrigados a exibir o CET de forma clara no contrato e, geralmente, também em simulações feitas pelo aplicativo ou site antes da contratação. Se a informação não aparecer automaticamente, o consumidor pode — e deve — solicitá-la diretamente, por escrito, antes de assinar qualquer proposta de crédito pessoal, financiamento de veículo ou imóvel, ou consignado.</p>
 
 <h2>Exemplo Prático: Duas Propostas, Mesma Taxa de Juros</h2>
-<p>Imagine duas propostas de empréstimo de R$ 10.000 em 12 parcelas, ambas anunciadas com a mesma taxa de juros de 2% ao mês. A Proposta A não cobra nenhuma tarifa adicional, resultando num CET próximo de 26,8% ao ano — praticamente equivalente aos juros compostos anualizados. Já a Proposta B cobra uma tarifa de cadastro de R$ 300 e um seguro prestamista obrigatório de R$ 50 por mês, elevando o CET para algo em torno de 34% ao ano, mesmo com a taxa de juros anunciada sendo idêntica. Sem comparar o CET, essa diferença de quase 8 pontos percentuais ao ano passaria despercebida até o consumidor já estar com o contrato assinado — e é justamente esse tipo de custo escondido que a exigência legal de divulgação do CET busca evitar.</p>
+<p>Imagine duas propostas de empréstimo de R$ 10.000 em 12 parcelas, ambas anunciadas com a mesma taxa de juros de 2% ao mês. A Proposta A não cobra nenhuma tarifa adicional, resultando num CET próximo de 26,8% ao ano — praticamente equivalente aos juros compostos anualizados. Já a Proposta B cobra uma tarifa de cadastro de R$ 300 e um seguro prestamista obrigatório de R$ 50 por mês, elevando o CET para cerca de 48,7% ao ano, mesmo com a taxa de juros anunciada sendo idêntica (cálculo com a tarifa descontada do valor liberado e sem considerar o IOF, para as duas propostas). Sem comparar o CET, essa diferença de cerca de 22 pontos percentuais ao ano passaria despercebida até o consumidor já estar com o contrato assinado — e é justamente esse tipo de custo escondido que a exigência legal de divulgação do CET busca evitar.</p>
 
 <h3>CET e o Empréstimo Pessoal com Juros Abusivos</h3>
 <p>O CET é especialmente útil para identificar propostas de crédito pessoal com juros abusivos, tema que tem ganhado atenção da Senacon. Quando o CET informado passa de um patamar muito acima da média do mercado — como os casos de crédito pessoal não consignado com taxas acima de 800% ao ano identificados em investigações recentes — é um sinal claro de que vale buscar outras opções antes de assinar. Veja mais sobre esse tema em nosso artigo sobre <a href="/artigo/emprestimo-pessoal-juros-abusivos-senacon-investiga">empréstimos pessoais com juros abusivos investigados pela Senacon</a>.</p>
@@ -5171,11 +5188,11 @@ $posts = [
 <p>Trabalhadores também podem solicitar o adiantamento da primeira parcela junto com as férias, se preferirem receber esse valor mais cedo no ano.</p>
 
 <h2>Como Funciona o Desconto de Imposto de Renda</h2>
-<p>O Imposto de Renda sobre o 13º salário é calculado separadamente do salário mensal — não soma ao rendimento do mês nem entra na mesma faixa da tabela progressiva usada no salário regular. A base de cálculo é o valor bruto do 13º menos o INSS correspondente, permitindo apenas as deduções legais de INSS e pensão alimentícia judicial (dependentes e outras deduções comuns do IR mensal não entram aqui).</p>
+<p>O Imposto de Renda sobre o 13º salário é calculado separadamente do salário mensal — não soma ao rendimento do mês nem entra na mesma faixa da tabela progressiva usada no salário regular. A base de cálculo é o valor bruto do 13º menos o INSS correspondente, com as deduções legais correspondentes, como INSS, dependentes, pensão alimentícia e previdência complementar. O desconto simplificado mensal não se aplica ao 13º.</p>
 <p>Esse imposto é retido integralmente no pagamento da segunda parcela, em dezembro, e não pode ser compensado ou ajustado na declaração anual do Imposto de Renda — o 13º entra na declaração como rendimento sujeito à tributação exclusiva, separado do restante dos rendimentos do ano.</p>
 
 <h2>Exemplo Prático de Cálculo</h2>
-<p>Um trabalhador com salário de R$ 3.000 que trabalhou o ano inteiro tem direito a R$ 3.000 de 13º bruto. A primeira parcela, de R$ 1.500, é paga sem desconto até 30 de novembro. Na segunda parcela, o cálculo do IR considera o valor bruto total (R$ 3.000) menos o INSS sobre esse valor, aplicando a alíquota correspondente da tabela progressiva sobre essa base — o resultado é descontado apenas da segunda parcela, junto com o INSS.</p>
+<p>Um trabalhador com salário de R$ 3.000 que trabalhou o ano inteiro tem direito a R$ 3.000 de 13º bruto. A primeira parcela, de R$ 1.500, é paga sem desconto até 30 de novembro. Na segunda parcela, o cálculo do IR considera o valor bruto total (R$ 3.000) menos o INSS sobre esse valor e outras deduções legais, como dependentes, aplicando a alíquota correspondente da tabela progressiva sobre essa base — o resultado é descontado apenas da segunda parcela, junto com o INSS.</p>
 <p>Já um trabalhador que atua há apenas 6 meses na empresa no ano-calendário tem direito a metade do 13º: (R$ 3.000 ÷ 12) × 6 = R$ 1.500 de 13º bruto, seguindo a mesma lógica de duas parcelas, mas com valores proporcionalmente menores em cada uma.</p>
 
 <h2>O Que Fazer com o 13º Salário</h2>
@@ -5197,6 +5214,8 @@ $posts = [
 <h2>Fontes</h2>
 <ul>
     <li>InfoMoney — <a href="https://www.infomoney.com.br/minhas-financas/como-funciona-o-imposto-retido-no-13o-salario-na-hora-da-declaracao-do-ir/" target="_blank" rel="noopener">Como funciona o imposto retido no 13º salário na hora da declaração do IR</a></li>
+
+    <li><a href="https://www.legisweb.com.br/legislacao/?id=276335" target="_blank" rel="noopener">Instrução Normativa RFB nº 1.500/2014 (art. 13)</a></li>
 </ul>
 
 <p>Quer simular quanto do seu 13º sobra depois dos descontos? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
@@ -5401,21 +5420,22 @@ $posts = [
 <h2>Como Funciona a Margem Consignável</h2>
 <p>Nem todo o valor do benefício pode ser comprometido com empréstimos — existe um limite chamado margem consignável, definido em percentual sobre o valor recebido:</p>
 <ul>
-    <li><strong>Aposentados e pensionistas do INSS:</strong> até 40% do benefício;</li>
-    <li><strong>Beneficiários do BPC (Benefício de Prestação Continuada):</strong> até 35%;</li>
-    <li><strong>Trabalhadores CLT:</strong> até 35% do salário, seguindo regra equivalente aplicada pelas empresas.</li>
+    <li><strong>Total:</strong> até 45% do benefício, para aposentados e pensionistas do INSS;</li>
+    <li><strong>Empréstimo consignado:</strong> até 35%;</li>
+    <li><strong>Cartão de crédito consignado:</strong> até 5%;</li>
+    <li><strong>Cartão consignado de benefício:</strong> até 5%.</li>
 </ul>
-<p>Esses percentuais têm previsão de redução gradual de 2 pontos percentuais ao ano, com o objetivo de chegar a um teto de 30% em 2031 — uma mudança pensada para reduzir o superendividamento de aposentados ao longo do tempo.</p>
+<p>Por decisão do TCU, as operações com os dois cartões estão suspensas. Na prática, para um novo contrato o espaço é o de 35% do empréstimo. A MP 1.355/2026, que havia reduzido o total para 40%, perdeu a validade em 31 de agosto de 2026; contratos assinados durante a sua vigência mantêm as condições originais. BPC e trabalhadores CLT têm regras próprias.</p>
 
 <h2>O Teto de Juros em 2026</h2>
 <p>O Conselho Nacional de Previdência Social (CNPS) define periodicamente a taxa máxima que os bancos podem cobrar no consignado do INSS. Em 2026, o teto está em 1,85% ao mês para o consignado tradicional, e em 2,46% ao mês para cartão de crédito consignado e cartão de benefício consignado. Nenhuma instituição financeira pode cobrar acima desse teto — fazer isso é infração legal, e o consumidor pode denunciar aos canais oficiais do INSS.</p>
 
 <h2>Como Calcular Quanto Você Pode Pegar Emprestado</h2>
-<p>O cálculo básico é: <strong>Margem Consignável = Valor do Benefício × Percentual da Margem</strong>. Por exemplo, um aposentado que recebe R$ 2.000 por mês, com margem de 40%, pode comprometer até R$ 800 mensais com parcelas de consignado. O valor total do empréstimo depende do prazo contratado — quanto mais longo o prazo (até 108 meses para benefícios do INSS), menor a parcela mensal, mas maior o total pago em juros ao longo do contrato.</p>
+<p>O cálculo básico é: <strong>Margem Consignável = Valor do Benefício × Percentual da Margem</strong>. Por exemplo, um aposentado que recebe R$ 2.000 por mês, com margem de 35% para empréstimo, pode comprometer até R$ 700 mensais com parcelas de consignado. O valor total do empréstimo depende do prazo contratado — quanto mais longo o prazo (até 108 meses para benefícios do INSS), menor a parcela mensal, mas maior o total pago em juros ao longo do contrato.</p>
 <p>Vale lembrar que a margem consignável é calculada sobre o valor bruto do benefício, não sobre o valor líquido já com descontos de outras naturezas — por isso, quem já tem outros descontos ativos no benefício (como plano de saúde ou associação) deve verificar quanto da margem já está comprometida antes de simular um novo consignado. Simular a operação diretamente no aplicativo Meu INSS costuma trazer o valor exato da margem disponível, evitando surpresas na hora de fechar o contrato com o banco.</p>
 
 <h2>Cartão Consignado x Empréstimo Consignado Tradicional</h2>
-<p>Vale entender a diferença antes de escolher: o empréstimo consignado tradicional tem parcelas fixas e juros mais baixos, sendo a opção mais barata na maioria dos casos. Já o cartão consignado funciona como um cartão de crédito com desconto no benefício, com teto de juros mais alto (2,46% ao mês) — por isso, especialistas recomendam usá-lo apenas para emergências pontuais ou uso ocasional, nunca como fonte principal de crédito. Um erro comum é usar o cartão consignado para pagar despesas recorrentes do mês, o que transforma um instrumento pensado para emergências em uma fonte de endividamento contínuo, silenciosamente comprometendo cada vez mais margem do benefício.</p>
+<p>Vale entender a diferença antes de escolher: o empréstimo consignado tradicional tem parcelas fixas e juros mais baixos, sendo a opção mais barata na maioria dos casos. Hoje suspenso para novas operações, o cartão consignado funciona como um cartão de crédito com desconto no benefício, com teto de juros mais alto (2,46% ao mês) — por isso, especialistas recomendam usá-lo apenas para emergências pontuais ou uso ocasional, nunca como fonte principal de crédito. Um erro comum é usar o cartão consignado para pagar despesas recorrentes do mês, o que transforma um instrumento pensado para emergências em uma fonte de endividamento contínuo, silenciosamente comprometendo cada vez mais margem do benefício.</p>
 
 <h2>Cuidados Antes de Contratar</h2>
 <ol>
@@ -5435,6 +5455,8 @@ $posts = [
 <h2>Fontes</h2>
 <ul>
     <li>Ministério da Previdência Social — <a href="https://www.gov.br/previdencia/pt-br/noticias/2025/janeiro/novo-teto-de-juros-para-emprestimos-consignados-do-inss" target="_blank" rel="noopener">Novo teto de juros para empréstimos consignados do INSS</a></li>
+
+    <li><a href="https://anasps.org.br/noticias/inss-margem-do-consignado-volta-a-45-mas-cartoes-seguem-suspensos" target="_blank" rel="noopener">ANASPS: margem volta a 45%, mas cartões seguem suspensos</a></li>
 </ul>
 
 <p>Quer simular o custo total de um consignado antes de contratar? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
@@ -5456,7 +5478,7 @@ $posts = [
 
 <h2>Os Limites de Faturamento de Cada Categoria</h2>
 <ul>
-    <li><strong>MEI (Microempreendedor Individual):</strong> até R$ 81 mil por ano;</li>
+    <li><strong>MEI (Microempreendedor Individual):</strong> até R$ 81 mil em 2026, R$ 110 mil em 2027 e R$ 140 mil a partir de 2028 (<a href="/artigo/novo-limite-mei-2026">veja a nova lei</a>);</li>
     <li><strong>ME (Microempresa):</strong> até R$ 360 mil por ano;</li>
     <li><strong>EPP (Empresa de Pequeno Porte):</strong> até R$ 4,8 milhões por ano.</li>
 </ul>
@@ -5471,7 +5493,7 @@ $posts = [
 </ul>
 
 <h2>O Que Acontece Quando o Faturamento Ultrapassa o Limite</h2>
-<p>Quando a receita bruta anual passa do teto da categoria atual, ocorre o desenquadramento — a empresa precisa migrar automaticamente para a categoria seguinte. Um MEI que fatura mais de R$ 81 mil no ano, por exemplo, precisa migrar para ME, o que muda completamente a forma de tributação, de uma guia fixa mensal para o cálculo por alíquota progressiva sobre o faturamento.</p>
+<p>Quando a receita bruta anual passa do teto da categoria atual, ocorre o desenquadramento — a empresa precisa migrar automaticamente para a categoria seguinte. Um MEI que ultrapassa o limite do ano (R$ 81 mil em 2026), por exemplo, precisa migrar para ME, o que muda completamente a forma de tributação, de uma guia fixa mensal para o cálculo por alíquota progressiva sobre o faturamento.</p>
 
 <h2>Por Que Vale Planejar a Migração com Antecedência</h2>
 <p>Migrar de categoria não é apenas uma formalidade — envolve mudanças reais na contabilidade, na forma de emitir notas fiscais e, frequentemente, na carga tributária total do negócio. Quem se aproxima do teto da categoria atual deve:</p>
@@ -5483,7 +5505,7 @@ $posts = [
 </ol>
 
 <h2>MEI Não é Apenas uma "Versão Menor" de Empresa</h2>
-<p>Vale reforçar que o MEI tem características próprias além do limite de faturamento — inclui benefícios previdenciários simplificados, mas também restrições, como o número máximo de um funcionário contratado e a proibição de exercer determinadas atividades. Migrar para ME nem sempre é uma opção disponível ou desejável para quem se enquadra nessas restrições; em muitos casos, o dono do negócio prefere limitar o crescimento antes de assumir a complexidade de uma microempresa formal.</p>
+<p>Vale reforçar que o MEI tem características próprias além do limite de faturamento — inclui benefícios previdenciários simplificados, mas também restrições, como o limite de um funcionário em 2026 (dois a partir de 2027) e a proibição de exercer determinadas atividades. Migrar para ME nem sempre é uma opção disponível ou desejável para quem se enquadra nessas restrições; em muitos casos, o dono do negócio prefere limitar o crescimento antes de assumir a complexidade de uma microempresa formal.</p>
 
 <h3>O Que Considerar Além dos Impostos na Hora de Migrar</h3>
 <p>A carga tributária costuma ser o primeiro fator analisado, mas não é o único. Migrar de MEI para ME também significa deixar de ter direito a algumas facilidades exclusivas do MEI, como a aposentadoria com contribuição reduzida, e passar a ter obrigações contábeis mais formais, incluindo a necessidade de um contador para a maioria das rotinas fiscais. Por outro lado, a ME e a EPP abrem portas que o MEI não tem, como a possibilidade de ter mais de um sócio e de contratar quantos funcionários o negócio precisar, sem o limite de apenas um empregado imposto ao MEI.</p>
@@ -5566,6 +5588,7 @@ $posts = [
         'image' => '/assets/img/post-boletim-focus-pib-2026-cai-195-o-que-muda.jpg',
         'full' => true,
         'content' => '
+<div class="callout"><p><strong>Atualização em 28/12/2026:</strong> os números abaixo são projeções do Boletim Focus de agosto de 2026. A Selic encerrou o ano em 13,75% ao ano.</p></div>
 <p>O Boletim Focus, relatório semanal do Banco Central com projeções de mais de 130 instituições financeiras, revisou para baixo a expectativa de crescimento do PIB brasileiro em 2026: a mediana caiu de 1,98% para 1,95% na divulgação de 24 de agosto. Entre as respostas mais recentes, dos últimos cinco dias úteis, a projeção fica ainda mais baixa, em 1,93% — um sinal de que o movimento de revisão pode continuar nas próximas semanas.</p>
 
 <h2>O Que Mais Mostrou o Boletim</h2>
@@ -5623,10 +5646,11 @@ $posts = [
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-08-26',
         'read_time' => '5 min',
-        'excerpt' => 'O Simpósio de Jackson Hole acontece entre 27 e 29 de agosto, com o primeiro discurso do novo presidente do Fed. Veja o que está em jogo para o dólar.',
+        'excerpt' => 'Análise publicada antes do Simpósio de Jackson Hole de agosto de 2026: o que estava em jogo para o dólar e os investimentos.',
         'image' => '/assets/img/post-jackson-hole-2026-novo-fed-o-que-esperar-dolar.jpg',
         'full' => true,
         'content' => '
+<div class="callout"><p><strong>Atualização em 28/12/2026:</strong> o simpósio de agosto de 2026 já aconteceu. O texto abaixo mostra o que se esperava antes dele.</p></div>
 <p>O Simpósio de Jackson Hole, um dos eventos mais acompanhados pelo mercado financeiro mundial, acontece entre 27 e 29 de agosto de 2026, no Wyoming (Estados Unidos), organizado pelo Federal Reserve de Kansas City. O tema oficial desta edição é "Inovação Financeira: Implicações Para Pagamentos e Política Econômica" — mas o evento ganha atenção extra por outro motivo: será o primeiro discurso de Kevin Warsh como presidente do Federal Reserve, o banco central americano, marcado para sexta-feira (28), às 10h no horário de Brasília.</p>
 
 <h2>Por Que Esse Discurso Importa Tanto</h2>
@@ -5757,9 +5781,9 @@ $posts = [
 
 <h2>Regras Que Você Precisa Conhecer</h2>
 <ul>
-    <li><strong>Parcelas já pagas:</strong> é necessário ter pago parte das parcelas do contrato original antes de solicitar a portabilidade;</li>
-    <li><strong>Limite do novo contrato:</strong> o novo contrato não pode ter valor nem prazo superiores aos do contrato original — ou seja, a portabilidade serve para melhorar as condições, não para alongar a dívida;</li>
-    <li><strong>Prazo de resposta:</strong> a instituição original tem até 15 dias para fornecer as informações sobre o saldo devedor à instituição de destino;</li>
+    <li><strong>Saldo e prazo:</strong> a portabilidade se refere à dívida que ainda falta pagar;</li>
+    <li><strong>Limite do novo contrato:</strong> em regra, o valor e o prazo não podem superar o saldo devedor e o prazo restante;</li>
+    <li><strong>Prazo de resposta:</strong> a instituição original tem até cinco dias úteis, a partir do pedido, para pedir a transferência dos recursos; é nesse intervalo que costuma fazer contraproposta;</li>
     <li><strong>Sem custo:</strong> o cliente não paga pela efetivação da portabilidade, e os custos de comunicação entre as instituições não podem ser repassados ao consumidor.</li>
 </ul>
 
@@ -5784,6 +5808,8 @@ $posts = [
 <h2>Fontes</h2>
 <ul>
     <li>Banco Central do Brasil — <a href="https://www.bcb.gov.br/content/publicacoes/Documents/reb/boxesreb2020/boxe_2_evolucao_portabilidade_credito_brasil.pdf" target="_blank" rel="noopener">Evolução da Portabilidade de Crédito no Brasil</a></li>
+
+    <li><a href="https://www.lex.com.br/resolucao-bacen-no-5-057-de-15-de-dezembro-de-2022/" target="_blank" rel="noopener">Resolução CMN nº 5.057/2022</a></li>
 </ul>
 
 <p>Quer comparar o custo real de diferentes propostas de crédito? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
@@ -5814,8 +5840,8 @@ $posts = [
 <p>Antes de virar dívida ativa, o débito passa por um processo de cobrança administrativa dentro do próprio órgão de origem — a inscrição na dívida ativa costuma ser o passo seguinte, quando o contribuinte não regulariza a pendência dentro do prazo dado pela notificação inicial.</p>
 
 <h2>A Transação Tributária: Como Funciona</h2>
-<p>A PGFN publica periodicamente editais de transação tributária, abrindo janelas específicas para negociação de débitos inscritos em dívida ativa. A edição mais recente, o Edital PGFN nº 6/2026, está com adesão aberta até 30 de setembro de 2026, exclusivamente pelo portal Regularize, e vale para pessoas físicas e jurídicas com débitos de até R$ 45 milhões por contribuinte.</p>
-<p>Para participar dessa edição específica, a inscrição em dívida ativa precisa ter ocorrido até 1º de junho de 2025 (para a modalidade de pequeno valor) ou até 3 de março de 2026 (para as modalidades gerais).</p>
+<p>A PGFN publica periodicamente editais de transação tributária, abrindo janelas específicas para negociação de débitos inscritos em dívida ativa. A edição mais recente, o Edital PGFN nº 6/2026, teve o prazo prorrogado: a adesão vai até as 19h de 29 de janeiro de 2027, exclusivamente pelo portal Regularize, e vale para pessoas físicas e jurídicas com débitos de até R$ 45 milhões por contribuinte.</p>
+<p>Para participar dessa edição específica, a inscrição em dívida ativa precisa ter ocorrido até 1º de outubro de 2025 (para a modalidade de pequeno valor) ou até 3 de julho de 2026 (para as demais modalidades).</p>
 
 <h2>Os Descontos Disponíveis</h2>
 <p>O edital prevê diferentes modalidades de transação, voltadas principalmente para contribuintes cuja capacidade de pagamento presumida seja insuficiente para quitar a dívida integralmente em até 5 anos. Os descontos podem chegar a 100% sobre juros, multas e encargos legais, respeitando os limites específicos de cada modalidade — mas nunca sobre o valor principal do tributo devido, que precisa ser pago integralmente.</p>
@@ -5842,6 +5868,8 @@ $posts = [
 <h2>Fontes</h2>
 <ul>
     <li>Procuradoria-Geral da Fazenda Nacional — <a href="https://www.gov.br/pgfn/pt-br/servicos/orientacoes-contribuintes/acordo-de-transacao" target="_blank" rel="noopener">Transação tributária na dívida ativa</a></li>
+
+    <li><a href="https://www.gov.br/pgfn/pt-br/servicos/orientacoes-contribuintes/acordo-de-transacao/edital-no-6-2026/edital-de-transacao-por-adesao-pgdau-no-10-de-30-de-setembro-de-2026.pdf" target="_blank" rel="noopener">PGFN: Edital nº 10/2026 (prorrogação)</a></li>
 </ul>
 
 <p>Quer organizar suas dívidas antes de negociar com a União? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
@@ -5932,7 +5960,7 @@ $posts = [
     <li>InfoMoney (dados do Banco Central) — <a href="https://www.infomoney.com.br/economia/divida-bruta-do-governo-geral-fica-em-825-do-pib-em-julho-ante-819-em-junho/" target="_blank" rel="noopener">Dívida Bruta do Governo Geral fica em 82,5% do PIB em julho</a></li>
 </ul>
 
-<p>Quer planejar suas finanças considerando o cenário de juros? Use nossas <a href="/calculadoras.php">calculadoras financeiras gratuitas</a>.</p>
+<p>Quer planejar suas finanças considerando o cenário de juros? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'dívida bruta do governo geral, dbgg 2026, dívida pública brasileira, juros e dívida pública',
     ],
@@ -6046,7 +6074,7 @@ $posts = [
     <li>Caixa Econômica Federal — <a href="https://caixanoticias.caixa.gov.br/Paginas/Not%C3%ADcias/2026/03-MAR%C3%87O/CAIXA-amplia-financiamento-para-im%C3%B3veis-acima-de-R$-2,25-milh%C3%B5es.aspx" target="_blank" rel="noopener">CAIXA amplia financiamento para imóveis acima de R$ 2,25 milhões</a></li>
 </ul>
 
-<p>Quer simular quanto você pagaria de parcela em um financiamento imobiliário? Use nossas <a href="/calculadoras.php">calculadoras financeiras gratuitas</a>.</p>
+<p>Quer simular quanto você pagaria de parcela em um financiamento imobiliário? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
         'tags' => 'como funciona financiamento imobiliário, sfh sistema financeiro habitação, financiamento imobiliário passo a passo, cet financiamento',
     ],
@@ -6110,6 +6138,7 @@ $posts = [
         'image' => '/assets/img/post-ipca-15-deflacao-agosto-2026-o-que-significa.jpg',
         'full' => true,
         'content' => '
+<div class="callout"><p><strong>Atualização em 28/12/2026:</strong> este texto é de agosto de 2026, com a Selic em 14% ao ano. Em dezembro de 2026, a taxa estava em 13,75%.</p></div>
 <p>O IPCA-15, prévia oficial da inflação, registrou deflação de 0,40% em agosto de 2026 — a maior queda mensal desde agosto de 2022. O resultado, divulgado pelo IBGE em 26 de agosto, veio bem mais forte do que o mercado esperava: a mediana das projeções apontava para uma queda de apenas 0,30%.</p>
 
 <h2>O Que Diz o IBGE</h2>
@@ -6130,7 +6159,7 @@ $posts = [
 <p>Para quem organiza o orçamento doméstico, o efeito prático de um mês de deflação também costuma ser mais discreto do que a manchete sugere: ele ajuda a segurar o custo de vida, mas dificilmente reverte, sozinho, o efeito acumulado de meses anteriores de alta nos mesmos itens. O ganho real tende a aparecer de forma mais consistente quando vários meses seguidos confirmam a mesma tendência de queda, e não apenas em um resultado isolado.</p>
 
 <h2>O Que Isso Tem a Ver com os Seus Juros</h2>
-<p>A trajetória da inflação é um dos principais fatores que o Banco Central observa para decidir os próximos passos da Selic, hoje em 13,75% ao ano. Uma inflação surpreendendo para baixo, de forma consistente ao longo de vários meses, tende a abrir espaço para cortes futuros na taxa básica — mas o Copom costuma agir com cautela diante de um único resultado mensal, especialmente quando ele vem concentrado em itens mais voláteis como neste caso. Vale acompanhar como esse número se reflete nas próximas edições do <a href="/artigo/boletim-focus-pib-2026-cai-195-o-que-muda">Boletim Focus</a>, que reúne as projeções do mercado para a inflação e para os juros nos próximos meses.</p>
+<p>A trajetória da inflação é um dos principais fatores que o Banco Central observa para decidir os próximos passos da Selic, hoje em 14% ao ano. Uma inflação surpreendendo para baixo, de forma consistente ao longo de vários meses, tende a abrir espaço para cortes futuros na taxa básica — mas o Copom costuma agir com cautela diante de um único resultado mensal, especialmente quando ele vem concentrado em itens mais voláteis como neste caso. Vale acompanhar como esse número se reflete nas próximas edições do <a href="/artigo/boletim-focus-pib-2026-cai-195-o-que-muda">Boletim Focus</a>, que reúne as projeções do mercado para a inflação e para os juros nos próximos meses.</p>
 
 <h2>O Que Fazer Com Essa Informação</h2>
 <p>Se a inflação realmente estiver perdendo força de forma consistente, isso tende a favorecer, no médio prazo, quem tem títulos prefixados ou parte da carteira em renda fixa com taxa de juros travada — o retorno real dessas aplicações melhora quando a inflação futura vem menor do que o esperado na hora da compra. Já quem está começando a investir agora e ainda não decidiu entre os tipos de título disponíveis pode aproveitar para entender melhor as opções no nosso guia sobre <a href="/artigo/como-comecar-a-investir">como começar a investir</a>. Independentemente do cenário de inflação, o primeiro passo continua sendo o mesmo: manter uma <a href="/artigo/reserva-de-emergencia-quanto-guardar">reserva de emergência</a> bem definida antes de se preocupar com o restante da carteira.</p>
@@ -6145,18 +6174,18 @@ $posts = [
     <li>InfoMoney (dados do IBGE) — <a href="https://www.infomoney.com.br/economia/ipca-15-previa-inflacao-ibge-agosto-2026/" target="_blank" rel="noopener">IPCA-15: prévia da inflação cai 0,40% em agosto</a></li>
 </ul>
 
-<p>Quer simular o efeito da inflação e dos juros nos seus investimentos? Use nossas <a href="/calculadoras.php">calculadoras financeiras gratuitas</a>.</p>
+<p>Quer simular o efeito da inflação e dos juros nos seus investimentos? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
         'tags' => 'ipca-15 agosto 2026, deflação o que significa, inflação brasil 2026, ipca-15 explicado',
     ],
 
     [
         'slug' => 'orcamento-2027-salario-minimo-1741-superavit-primario',
-        'title' => 'Orçamento de 2027 Projeta Salário Mínimo de R$ 1.741: o Que Isso Significa Pro Seu Bolso',
+        'title' => 'Salário Mínimo de 2027: da Proposta de R$ 1.741 ao Valor de R$ 1.743',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-09-01',
         'read_time' => '6 min',
-        'excerpt' => 'O governo projetou o salário mínimo de 2027 em R$ 1.741 e um superávit primário ajustado de R$ 18,6 bi. Entenda o que isso muda pra você.',
+        'excerpt' => 'A proposta de orçamento projetava salário mínimo de R$ 1.741 para 2027; o valor fixado foi R$ 1.743. Entenda a proposta e a meta fiscal.',
         'image' => '/assets/img/post-orcamento-2027-salario-minimo-1741-superavit-primario.jpg',
         'full' => true,
         'content' => '
@@ -6240,7 +6269,7 @@ $posts = [
     <li>Tesouro Nacional — <a href="https://www.tesourotransparente.gov.br/temas/divida-publica-federal/tesouro-direto" target="_blank" rel="noopener">Tesouro Direto: como funciona</a></li>
 </ul>
 
-<p>Quer simular quanto seu dinheiro pode render investindo todo mês? Use nossas <a href="/calculadoras.php">calculadoras financeiras gratuitas</a>.</p>
+<p>Quer simular quanto seu dinheiro pode render investindo todo mês? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
         'tags' => 'como investir no tesouro direto, tesouro selic ipca+ prefixado, tesouro direto passo a passo, tesouro direto imposto de renda',
     ],
@@ -6258,7 +6287,7 @@ $posts = [
 <p>As regras de aposentadoria do INSS mudaram de forma significativa com a reforma da Previdência de 2019 (Emenda Constitucional 103), e ainda geram dúvida em quem está próximo de se aposentar. Não existe mais uma única regra válida para todo mundo — o caminho depende de quando você começou a contribuir e de quanto tempo de contribuição já tinha acumulado na data da reforma, 13 de novembro de 2019.</p>
 
 <h2>Regra Geral, Para Quem Começou a Contribuir Depois da Reforma</h2>
-<p>Segundo o INSS, quem entrou no mercado de trabalho depois de 13 de novembro de 2019 segue a regra permanente criada pela reforma: aposentadoria por idade aos 65 anos, para homens, e 62 anos, para mulheres, com um mínimo de 15 anos de contribuição (carência de 180 meses).</p>
+<p>Quem se filiou ao INSS depois de 13 de novembro de 2019 segue a regra criada pela reforma: <strong>mulheres</strong> se aposentam aos 62 anos, com pelo menos 15 anos de contribuição; <strong>homens</strong>, aos 65 anos, com pelo menos 20 anos de contribuição. Em ambos os casos há carência de 180 contribuições mensais.</p>
 
 <h2>Direito Adquirido: Quem Já Tinha Completado os Requisitos Antes da Reforma</h2>
 <p>Quem já havia cumprido os requisitos das regras antigas até 13 de novembro de 2019 mantém o direito adquirido de se aposentar por elas, mesmo que só vá dar entrada no pedido mais tarde. Nesse grupo, existem duas opções: aposentadoria por tempo de contribuição, sem idade mínima, com 35 anos de contribuição para homens e 30 anos para mulheres; ou aposentadoria por idade nas regras antigas, aos 65 anos (homens) e 60 anos (mulheres), com 180 meses de contribuição.</p>
@@ -6277,7 +6306,7 @@ $posts = [
 <p>Vale revisar esse extrato com atenção antes de confiar cegamente no resultado do simulador: períodos de trabalho informal, contribuições como autônomo feitas fora do prazo ou vínculos antigos não registrados corretamente podem não aparecer no CNIS, o que reduziria artificialmente o tempo de contribuição calculado. Corrigir esse tipo de lacuna, quando existe, pode exigir a apresentação de documentos comprobatórios diretamente em uma agência do INSS.</p>
 
 <h2>Por Que Isso Importa Mesmo Para Quem Ainda Está Longe de se Aposentar</h2>
-<p>Entender essas regras com antecedência ajuda a planejar o ritmo de contribuição e a decidir, por exemplo, se vale a pena complementar a renda da aposentadoria com outras fontes, como o <a href="/artigo/mulheres-previdencia-privada-menos-investem">investimento em previdência privada</a> ou aplicações próprias em renda fixa. Também vale lembrar que quem recebe o piso do INSS depende diretamente do valor do salário mínimo definido a cada ano no orçamento federal — como mostramos na projeção de <a href="/artigo/orcamento-2027-salario-minimo-1741-superavit-primario">R$ 1.741 para 2027</a>.</p>
+<p>Entender essas regras com antecedência ajuda a planejar o ritmo de contribuição e a decidir, por exemplo, se vale a pena complementar a renda da aposentadoria com outras fontes, como o <a href="/artigo/mulheres-previdencia-privada-menos-investem">investimento em previdência privada</a> ou aplicações próprias em renda fixa. Também vale lembrar que quem recebe o piso do INSS depende diretamente do valor do salário mínimo definido a cada ano no orçamento federal — como mostramos na projeção de <a href="/artigo/orcamento-2027-salario-minimo-1741-superavit-primario">R$ 1.743 em 2027</a>.</p>
 <p>Quanto mais cedo alguém entende em qual regra provavelmente vai se enquadrar, mais tempo tem para ajustar a estratégia — seja contribuindo de forma mais consistente para evitar lacunas no histórico do CNIS, seja avaliando se compensa antecipar ou adiar o pedido de aposentadoria diante das diferentes combinações de idade e tempo de contribuição disponíveis. Lacunas no histórico de contribuição, em especial, são um dos motivos mais comuns de atraso na análise do pedido pelo INSS, já que exigem comprovação adicional antes da concessão do benefício.</p>
 
 <div class="callout">
@@ -6288,6 +6317,8 @@ $posts = [
 <ul>
     <li>INSS — <a href="https://www.gov.br/inss/pt-br/direitos-e-deveres/aposentadorias/regras-de-aposentadorias" target="_blank" rel="noopener">Regras de Aposentadorias</a></li>
     <li>INSS — <a href="https://www.gov.br/inss/pt-br/direitos-e-deveres/aposentadorias/aposentadoria-por-idade-urbana" target="_blank" rel="noopener">Aposentadoria por Idade Urbana</a></li>
+
+    <li><a href="https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm" target="_blank" rel="noopener">Emenda Constitucional 103/2019 (art. 19)</a></li>
 </ul>
 
 <p>Quer simular quanto você precisa guardar todo mês para complementar sua aposentadoria? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
@@ -6443,7 +6474,7 @@ $posts = [
     <li>FGC — Fundo Garantidor de Créditos, regras de cobertura por CPF e conglomerado financeiro</li>
 </ul>
 
-<p>Quer simular quanto seu dinheiro pode rentabilizar em investimentos protegidos pelo FGC? Use nossas <a href="/calculadoras.php">calculadoras financeiras gratuitas</a>.</p>
+<p>Quer simular quanto seu dinheiro pode rentabilizar em investimentos protegidos pelo FGC? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
         'tags' => 'o que é fgc, fundo garantidor de créditos, fgc limite 250 mil, fgc cobertura investimentos',
     ],
@@ -6464,7 +6495,7 @@ $posts = [
 <p>Quem trabalha com carteira assinada (CLT) tem a rede de proteção mais completa: FGTS depositado mensalmente pelo empregador, 13º salário, férias remuneradas com adicional de um terço, seguro-desemprego em caso de demissão sem justa causa, e contribuição previdenciária descontada automaticamente da folha, contando para a aposentadoria sem esforço adicional. Em troca, o trabalhador CLT tem menos flexibilidade de horário e, normalmente, uma carga tributária embutida no custo que o empregador paga por ele, mesmo que isso não apareça diretamente no salário líquido recebido.</p>
 
 <h2>MEI: Simplicidade Para Faturamento Menor</h2>
-<p>O Microempreendedor Individual (MEI) paga uma taxa mensal fixa (o DAS), que já inclui o INSS, e tem o limite de faturamento anual em R$ 81 mil — valor que pode subir dependendo do andamento do projeto de lei que propõe elevar esse teto, como já explicamos no artigo sobre o <a href="/artigo/novo-limite-mei-2026">novo limite do MEI</a>. É o formato mais simples para quem presta serviço ou vende produtos de forma recorrente, mas tem menos benefícios do que a CLT: não há FGTS, e o valor da aposentadoria tende a ser mais baixo, já que a contribuição do MEI incide sobre uma base de cálculo reduzida.</p>
+<p>O Microempreendedor Individual (MEI) paga uma taxa mensal fixa (o DAS), que já inclui o INSS, e tem limite de faturamento anual de R$ 81 mil em 2026, R$ 110 mil em 2027 e R$ 140 mil a partir de 2028, como explicamos no artigo sobre o <a href="/artigo/novo-limite-mei-2026">novo limite do MEI</a>.</p>
 
 <h2>Autônomo (Contribuinte Individual): Mais Liberdade, Mais Responsabilidade</h2>
 <p>O profissional autônomo que não se formaliza como MEI — geralmente porque presta serviço técnico ou intelectual fora das atividades permitidas ao MEI — paga Imposto de Renda via carnê-leão sobre o rendimento mensal, seguindo a tabela progressiva, e precisa contribuir voluntariamente para o INSS como contribuinte individual para ter direito a benefícios como aposentadoria e auxílio-doença. É o formato com maior liberdade de atuação, mas também o que exige mais organização, já que nada é descontado automaticamente — cabe ao próprio profissional guardar parte da renda para pagar os tributos devidos e fazer a própria previdência.</p>
@@ -6491,7 +6522,7 @@ $posts = [
     <li>INSS — regras de contribuição para segurados empregado e contribuinte individual</li>
 </ul>
 
-<p>Quer simular quanto sobra no fim do mês em cada cenário de renda? Use nossas <a href="/calculadoras.php">calculadoras financeiras gratuitas</a>.</p>
+<p>Quer simular quanto sobra no fim do mês em cada cenário de renda? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
         'tags' => 'mei autônomo ou clt, diferença mei autônomo clt, qual vale mais a pena mei ou clt, aposentadoria mei autônomo',
     ],
@@ -6538,7 +6569,7 @@ $posts = [
     <li>Receita Federal — tributação de ganho de capital em renda variável</li>
 </ul>
 
-<p>Quer simular quanto seu dinheiro pode acumular investindo todo mês? Use nossas <a href="/calculadoras.php">calculadoras financeiras gratuitas</a>.</p>
+<p>Quer simular quanto seu dinheiro pode acumular investindo todo mês? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
         'tags' => 'como comprar ações, como investir na bolsa de valores, b3 lote fracionário, imposto de renda ações',
     ],
@@ -6562,7 +6593,7 @@ $posts = [
 <p>Assim como o rotativo do cartão, o cheque especial é um crédito sem garantia e de altíssimo risco de inadimplência para o banco, o que justifica, na visão das instituições financeiras, o custo elevado. A diferença é que o cheque especial costuma ser usado de forma ainda mais silenciosa: como o valor "some" da conta corrente sem nenhuma etapa de confirmação, é comum a pessoa só perceber que está no vermelho ao revisar o extrato ou notar a cobrança de juros no mês seguinte.</p>
 
 <h2>O Teto Legal do Cheque Especial</h2>
-<p>Assim como acontece com o <a href="/artigo/juros-rotativo-cartao-credito-como-sair">rotativo do cartão de crédito</a>, existe um limite legal para os juros do cheque especial: a dívida não pode superar o dobro do valor original tomado no limite. Isso não torna a modalidade barata — apenas evita que ela cresça de forma ilimitada caso a pessoa fique presa ao saldo negativo por muito tempo sem conseguir quitar.</p>
+<p>Para pessoas físicas e MEIs, os juros do cheque especial têm teto de <strong>8% ao mês</strong> (Resolução CMN nº 4.765/2019). Esse percentual, composto por 12 meses, passa de 150% ao ano. Não confunda com o limite de 100% do valor da dívida: ele vale para o <a href="/artigo/juros-rotativo-cartao-credito-como-sair">rotativo e o parcelamento da fatura do cartão</a>, não para o cheque especial.</p>
 
 <h2>Como Cair no Cheque Especial Sem Perceber</h2>
 <p>O padrão mais comum é o saldo ficar no vermelho por poucos dias no fim do mês, entre o pagamento de contas e o recebimento do salário — o que, isoladamente, parece inofensivo, mas se repete todos os meses e nunca é quitado por completo, os juros diários vão se acumulando sobre um saldo que nunca zera de verdade.</p>
@@ -6587,6 +6618,8 @@ $posts = [
 <h2>Fontes</h2>
 <ul>
     <li>Banco Central do Brasil — estatísticas de taxas de juros e spread bancário por modalidade de crédito</li>
+
+    <li><a href="https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50875/Res_4765_v2_P.pdf" target="_blank" rel="noopener">Banco Central: Resolução CMN nº 4.765/2019</a></li>
 </ul>
 
 <p>Quer simular quanto tempo levaria para sair de uma dívida no cheque especial? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
@@ -6640,51 +6673,40 @@ $posts = [
 
     [
         'slug' => 'golpe-pix-med-prazo-80-dias',
-        'title' => 'Golpe do Pix: Banco Central Amplia Prazo do MED de 30 para 80 Dias',
+        'title' => 'Pix e MED: Quem Recebeu um Pix Legítimo Agora Tem 80 Dias Para Contestar a Devolução',
         'category' => ['Notícias', 'Renegociação'],
         'date' => '2026-09-03',
         'read_time' => '6 min',
-        'excerpt' => 'Desde 1º de setembro, o prazo para pedir devolução de Pix golpe pelo MED subiu de 30 para 80 dias. Entenda como funciona e o que fazer.',
+        'excerpt' => 'Desde 1º de setembro de 2026, quem teve um Pix legítimo devolvido pelo MED tem 80 dias, e não mais 30, para contestar. Para a vítima de golpe, nada mudou.',
         'image' => '/assets/img/post-golpe-pix-med-prazo-80-dias.jpg',
         'full' => true,
         'content' => '
-<p>Desde 1º de setembro de 2026, o Banco Central ampliou de 30 para 80 dias o prazo para acionar o Mecanismo Especial de Devolução (MED), o canal oficial para tentar recuperar dinheiro perdido em golpes envolvendo Pix. A mudança dá bem mais tempo para quem só percebe o golpe depois que o prazo antigo já teria se esgotado.</p>
+<p>Desde 1º de setembro de 2026, o usuário que recebeu um Pix legítimo e teve o dinheiro retirado por uma devolução do Mecanismo Especial de Devolução (MED) tem <strong>80 dias, contados da devolução</strong>, para contestá-la. Antes eram 30 dias. A mudança protege principalmente lojistas e pessoas que foram alvo de uma contestação falsa.</p>
 
-<h2>O Que É o MED</h2>
-<p>O MED é o mecanismo criado pelo Banco Central para tentar bloquear e devolver valores transferidos por Pix em casos de fraude comprovada. Ele funciona através do próprio banco ou instituição de pagamento da vítima — não é preciso acionar diretamente o Banco Central nem abrir um processo judicial para dar entrada no pedido.</p>
-<p>Vale entender que o MED não é um seguro nem uma garantia automática de devolução: ele depende de a instituição de destino conseguir efetivamente bloquear o valor antes que o golpista o retire ou transfira para outra conta. Por isso, quanto mais rápido a vítima reportar o golpe ao próprio banco, maiores as chances de recuperar o dinheiro — mesmo com o prazo agora estendido para 80 dias, agir assim que a fraude é percebida continua sendo a atitude mais eficaz.</p>
+<h2>E Para Quem Caiu em um Golpe?</h2>
+<p>O prazo da vítima não mudou: quem fez o Pix e foi enganado pode pedir a devolução pelo MED em até <strong>80 dias, contados da data do Pix</strong>. Mesmo assim, não espere: a devolução depende de ainda haver dinheiro a bloquear.</p>
 
-<h2>O Que Mudou</h2>
-<p>Até agosto, a vítima tinha até 30 dias após a transação fraudulenta para formalizar a reclamação junto ao seu banco e ativar o MED. A partir de setembro, esse prazo passa para 80 dias — uma mudança relevante para golpes mais elaborados, em que a vítima demora mais tempo para perceber que caiu em uma fraude, diferente de um golpe óbvio identificado no mesmo dia.</p>
-<p>Essa diferença de prazo importa especialmente em golpes que só se revelam depois de um tempo — por exemplo, quando a vítima percebe a fraude apenas ao notar uma cobrança recorrente inesperada, ou quando o golpe envolve várias etapas até o valor final ser desviado. Com 30 dias, muita gente simplesmente perdia o direito de acionar o mecanismo antes mesmo de entender completamente o que havia acontecido.</p>
+<h2>Os Dois Prazos Lado a Lado</h2>
+<ul>
+    <li><strong>Vítima de fraude (quem pagou):</strong> até 80 dias a partir do Pix para pedir o MED;</li>
+    <li><strong>Recebedor de Pix legítimo (quem teve o valor devolvido):</strong> até 80 dias a partir da devolução para contestá-la.</li>
+</ul>
 
-<h2>Como Funciona o Processo Passo a Passo</h2>
-<ol>
-    <li><strong>Reporte o golpe ao seu banco</strong> assim que perceber a fraude, dentro do novo prazo de 80 dias;</li>
-    <li><strong>O banco da vítima aciona o banco de destino</strong>, que bloqueia preventivamente os valores disponíveis na conta de quem recebeu o Pix;</li>
-    <li><strong>A instituição financeira do lado do recebedor tem até 7 dias</strong> para analisar e responder ao pedido de devolução;</li>
-    <li><strong>Se a fraude for confirmada, a devolução — total ou parcial — acontece em até 96 horas</strong> depois da confirmação;</li>
-    <li><strong>Se o valor já tiver sido usado ou transferido para outro lugar</strong>, o mecanismo pode bloquear outros pagamentos da conta do golpista até recuperar o valor total ou até 90 dias se passarem, o que ocorrer primeiro.</li>
-</ol>
-<p>Vale notar que o resultado do MED depende diretamente de haver saldo disponível na conta de destino no momento do bloqueio. Se o golpista já tiver sacado ou transferido o dinheiro para fora do sistema bancário antes do acionamento, a devolução pode ser parcial ou, em alguns casos, não acontecer — daí a importância de agir o mais rápido possível, mesmo com o prazo agora mais generoso.</p>
-
-<h2>Por Que a Ampliação do Prazo Importa</h2>
-<p>Um dos esquemas mais elaborados que motivou a mudança envolve fraudadores se passando por vítimas de uma transferência "por engano": o golpista pede a devolução de um Pix para um lojista ou pessoa física alegando erro, recebe o dinheiro de volta e, depois, aciona o próprio MED contra a vítima original, tentando reaver o valor uma segunda vez de forma fraudulenta. Esse tipo de golpe é mais difícil de perceber rapidamente, o que reforça por que um prazo maior para contestação faz diferença real na prática.</p>
+<h2>Como a Contestação Falsa Acontece</h2>
+<p>O golpista faz um Pix para um lojista ou pessoa física, recebe o produto ou o serviço e depois aciona o MED alegando fraude, para reaver o dinheiro. Se isso ocorrer com você, procure seu banco, explique que a venda foi legítima e apresente as provas.</p>
 
 <h2>O Que Fazer Se Você Caiu em um Golpe do Pix</h2>
-<p>Além de acionar o MED dentro do novo prazo, é importante reunir o máximo de evidências possível — prints da conversa, comprovante da transferência, qualquer contato do golpista — antes de formalizar a reclamação com o banco. Já detalhamos o processo completo, incluindo o que fazer se o banco negar o primeiro pedido, no nosso guia sobre <a href="/artigo/golpe-pix-como-recuperar-dinheiro-2026">como recuperar dinheiro de um golpe no Pix</a>.</p>
-<p>Também vale registrar um boletim de ocorrência, mesmo que a devolução pelo MED já esteja em andamento. O registro formal ajuda em eventuais desdobramentos, como uma ação judicial contra o golpista caso o valor não seja recuperado pela via administrativa, e serve como comprovação adicional caso o banco solicite mais documentação durante a análise do pedido de devolução.</p>
+<p>Conteste a transação no aplicativo do seu banco assim que perceber, guarde comprovantes e conversas e registre boletim de ocorrência. O passo a passo está no guia <a href="/artigo/golpe-pix-como-recuperar-dinheiro-2026">como recuperar dinheiro de um golpe no Pix</a>.</p>
 
 <div class="callout">
-    <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional e informativo, e não constitui recomendação de investimento, crédito ou qualquer produto financeiro. Antes de tomar uma decisão, avalie sua situação e, se necessário, procure orientação profissional habilitada.</p>
+    <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. O MED não garante a devolução; o resultado depende da análise do caso e do saldo disponível.</p>
 </div>
 
 <h2>Fontes</h2>
 <ul>
-    <li>InfoMoney (dados do Banco Central) — <a href="https://www.infomoney.com.br/minhas-financas/nova-funcao-antifraudes-pix/" target="_blank" rel="noopener">Pix: como funciona a nova função antifraudes?</a></li>
+    <li><a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/nova-regra-do-pix-amplia-prazo-para-contestar-golpe" target="_blank" rel="noopener">Agência Brasil: nova regra do Pix amplia prazo para contestar</a></li>
+    <li><a href="https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/versoes_futuras/Guia_MED-versao4-4.pdf" target="_blank" rel="noopener">Banco Central: Guia do MED</a></li>
 </ul>
-
-<p>Quer organizar suas finanças enquanto resolve uma situação de golpe? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
         'tags' => 'med pix prazo devolução, golpe pix devolver dinheiro, mecanismo especial de devolução, pix antifraude 2026',
     ],
@@ -6738,7 +6760,7 @@ $posts = [
     <li>InfoMoney — <a href="https://www.infomoney.com.br/minhas-financas/leilao-santander-imoveis/" target="_blank" rel="noopener">Leilão do Santander tem 200 imóveis com descontos de até 82%</a></li>
 </ul>
 
-<p>Quer simular o custo total de um financiamento antes de participar de um leilão? Use nossas <a href="/calculadoras.php">calculadoras financeiras gratuitas</a>.</p>
+<p>Quer simular o custo total de um financiamento antes de participar de um leilão? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
         'tags' => 'leilão de imóveis de banco, como funciona leilão imóvel banco, vale a pena comprar imóvel leilão, edital leilão imóvel',
     ],
@@ -6780,7 +6802,7 @@ $posts = [
 <p>Se encontrar uma informação incorreta, é possível contestar diretamente com o birô responsável, que tem prazo para investigar e corrigir o registro junto à empresa que reportou o dado originalmente. Guardar comprovantes de pagamento por um período razoável facilita bastante esse tipo de contestação, caso ela seja necessária no futuro.</p>
 
 <h2>Você Pode Sair do Cadastro Positivo?</h2>
-<p>Sim — a Lei Geral de Proteção de Dados (LGPD) garante o direito de solicitar a exclusão dos seus dados do Cadastro Positivo a qualquer momento, diretamente com o birô de crédito. Na prática, porém, isso raramente compensa: como o histórico de pagamentos é o fator de maior peso do score, sair do Cadastro Positivo tende a eliminar justamente a informação que mais ajuda quem tem um bom histórico de pagamento. Costuma fazer sentido apenas em casos bem específicos, e mesmo assim vale considerar que negativações explícitas por dívidas em atraso continuam sendo registradas separadamente, independentemente dessa decisão.</p>
+<p>Sim. A Lei nº 12.414/2011 permite pedir o cancelamento do cadastro, de graça, a qualquer gestor, que tem dois dias úteis para atender e avisar os demais. Na prática, porém, isso raramente compensa: como o histórico de pagamentos é o fator de maior peso do score, sair do Cadastro Positivo tende a eliminar justamente a informação que mais ajuda quem tem um bom histórico de pagamento. Costuma fazer sentido apenas em casos bem específicos, e mesmo assim vale considerar que negativações explícitas por dívidas em atraso continuam sendo registradas separadamente, independentemente dessa decisão.</p>
 <p>Antes de solicitar a exclusão, vale simular mentalmente o cenário: se o seu histórico de pagamento é majoritariamente positivo, sair do Cadastro Positivo tende a reduzir sua pontuação, não a proteger. A exclusão só costuma fazer sentido para quem, por algum motivo pessoal ligado à privacidade dos próprios dados, prefere abrir mão desse benefício mesmo sabendo do impacto no score — uma decisão pessoal que vale pesar com calma antes de solicitar.</p>
 
 <div class="callout">
@@ -6790,6 +6812,8 @@ $posts = [
 <h2>Fontes</h2>
 <ul>
     <li>Serasa — <a href="https://www.serasa.com.br/score/blog/cadastro-positivo-influencia-score/" target="_blank" rel="noopener">Como o Cadastro Positivo influencia o Serasa Score</a></li>
+
+    <li><a href="https://planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12414.htm" target="_blank" rel="noopener">Lei nº 12.414/2011</a></li>
 </ul>
 
 <p>Quer simular como um bom histórico de pagamentos pode melhorar suas condições de crédito? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
@@ -6848,14 +6872,15 @@ $posts = [
 
     [
         'slug' => 'ipi-zero-2027-carros-eletrodomesticos',
-        'title' => 'IPI Zero em 2027: Carros e Eletrodomésticos Vão Ficar Mais Baratos? Entenda',
+        'title' => 'IPI Zero em 2027: O Que Muda, Quais São as Exceções e o Efeito nos Preços',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-09-03',
         'read_time' => '6 min',
-        'excerpt' => 'O governo quer zerar o IPI em 2027 na Reforma Tributária. Entenda se isso vai baratear carros e eletrodomésticos de verdade.',
+        'excerpt' => 'A Emenda Constitucional 143/2026 zera o IPI, com exceções ligadas à Zona Franca de Manaus e ao Imposto Seletivo. Entenda o que esperar dos preços.',
         'image' => '/assets/img/post-ipi-zero-2027-carros-eletrodomesticos.jpg',
         'full' => true,
         'content' => '
+<div class="callout"><p><strong>Atualização em 28/12/2026:</strong> o IPI zero foi aprovado pela Emenda Constitucional 143, de dezembro de 2026. Há exceções: produtos com industrialização incentivada na <strong>Zona Franca de Manaus</strong> e produtos sujeitos ao Imposto Seletivo (como veículos, cigarros e bebidas), que seguem com IPI até o imposto novo começar. O texto abaixo é de setembro, antes da aprovação.</p></div>
 <p>O governo anunciou a intenção de zerar o IPI (Imposto sobre Produtos Industrializados) a partir de janeiro de 2027, como parte da transição da Reforma Tributária. A notícia levanta uma pergunta natural para quem está pensando em comprar um carro ou trocar a geladeira: os preços vão realmente cair?</p>
 <p>Manchetes anunciando "imposto zero" costumam gerar expectativa imediata de preços mais baixos, mas a realidade da Reforma Tributária brasileira é mais complexa do que a manchete sugere — e entender os detalhes evita tanto otimismo exagerado quanto uma frustração desnecessária quando a mudança finalmente entrar em vigor.</p>
 
@@ -6881,9 +6906,11 @@ $posts = [
 <h2>Fontes</h2>
 <ul>
     <li>InfoMoney — <a href="https://www.infomoney.com.br/minhas-financas/carros-e-eletrodomesticos-vao-ficar-mais-baratos-com-ipi-zero-em-2027-entenda/" target="_blank" rel="noopener">Carros e eletrodomésticos vão ficar mais baratos com IPI zero em 2027?</a></li>
+
+    <li><a href="https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm" target="_blank" rel="noopener">Emenda Constitucional nº 143/2026</a></li>
 </ul>
 
-<p>Quer simular o custo total de um financiamento antes de decidir comprar agora ou esperar? Use nossas <a href="/calculadoras.php">calculadoras financeiras gratuitas</a>.</p>
+<p>Quer simular o custo total de um financiamento antes de decidir comprar agora ou esperar? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
         'tags' => 'ipi zero 2027, reforma tributária carros mais baratos, ibs cbs eletrodomésticos, vale a pena esperar 2027 comprar carro',
     ],
@@ -6928,7 +6955,7 @@ $posts = [
     <li>InfoMoney — <a href="https://www.infomoney.com.br/minhas-financas/move-brasil-teto-para-financiamento-a-taxistas-e-motoristas-de-app-vai-a-r200-mil/" target="_blank" rel="noopener">Move Brasil: teto para financiamento a taxistas e motoristas de app vai a R$ 200 mil</a></li>
 </ul>
 
-<p>Quer simular as parcelas de um financiamento de veículo antes de contratar? Use nossas <a href="/calculadoras.php">calculadoras financeiras gratuitas</a>.</p>
+<p>Quer simular as parcelas de um financiamento de veículo antes de contratar? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
         'tags' => 'move brasil financiamento carro, financiamento taxista motorista de app, move brasil taxa de juros, crédito carro novo motorista aplicativo',
     ],
@@ -6981,7 +7008,7 @@ $posts = [
     <li>Governo Federal (gov.br) — <a href="https://www.gov.br/pt-br/servicos/receber-o-abono-salarial" target="_blank" rel="noopener">Consultar e receber o Abono Salarial</a></li>
 </ul>
 
-<p>Quer simular o melhor destino para esse valor extra? Use nossas <a href="/calculadoras.php">calculadoras financeiras gratuitas</a>.</p>
+<p>Quer simular o melhor destino para esse valor extra? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'abono salarial pis pasep 2026, quem tem direito ao abono salarial, calendário abono salarial 2026, quanto recebe abono salarial',
     ],
@@ -7013,7 +7040,7 @@ $posts = [
 <p>Também é preciso não ter renda própria suficiente para o próprio sustento e o da família, e não estar recebendo outro benefício previdenciário contínuo, com poucas exceções, como o auxílio-acidente. Quem pede demissão voluntariamente ou é demitido por justa causa não tem direito ao benefício — a exigência de demissão sem justa causa é um dos requisitos mais rígidos e menos flexíveis dessa lista.</p>
 
 <h2>Quantas Parcelas e Quanto Você Recebe</h2>
-<p>O número de parcelas e o valor exato variam conforme o tempo trabalhado e o salário médio recebido nos últimos meses antes da demissão — o cálculo é feito automaticamente pelo sistema no momento da solicitação, e o resultado pode ser acompanhado pelos canais oficiais de consulta.</p>
+<p>São de <strong>3 a 5 parcelas</strong>, conforme o tempo trabalhado e o número de vezes que o benefício já foi pedido. O valor é calculado pelo sistema a partir dos salários anteriores à demissão.</p>
 <p>De forma geral, quem tem um histórico de trabalho mais longo e contínuo tende a ter direito a mais parcelas do que quem está solicitando o benefício por uma segunda ou terceira vez em um período curto. O valor de cada parcela também não é simplesmente igual ao último salário recebido — existe uma fórmula própria de cálculo que considera a média dos últimos salários, respeitando um valor mínimo (nunca inferior a um salário mínimo) e um teto máximo definido anualmente pelo governo.</p>
 
 <h2>Como Solicitar</h2>
@@ -7023,7 +7050,7 @@ $posts = [
     <li><strong>Por telefone:</strong> ligando para o número 158 ou entrando em contato com a superintendência do trabalho do seu estado;</li>
     <li><strong>Documentos necessários:</strong> termo de rescisão do contrato de trabalho e CPF.</li>
 </ol>
-<p>O serviço é gratuito, e o prazo de processamento costuma variar entre 31 e 60 dias úteis a partir da solicitação — por isso, vale dar entrada assim que possível depois da demissão, em vez de esperar. Atrasar a solicitação não aumenta o valor do benefício, apenas posterga o momento em que o dinheiro começa a entrar — o que pode pesar bastante justamente no período em que a renda já está reduzida ou zerada.</p>
+<p>O serviço é gratuito. O trabalhador com carteira deve pedir o benefício entre o 7º e o 120º dia após a dispensa (para o empregado doméstico, até o 90º dia). Atrasar a solicitação não aumenta o valor do benefício, apenas posterga o momento em que o dinheiro começa a entrar — o que pode pesar bastante justamente no período em que a renda já está reduzida ou zerada.</p>
 
 <h2>Como Se Planejar Enquanto Recebe o Benefício</h2>
 <p>O seguro-desemprego costuma ser insuficiente para manter o mesmo padrão de vida do salário anterior, funcionando mais como uma ponte do que como substituição completa de renda. Por isso, ajustar o orçamento imediatamente após a demissão — usando um método como o <a href="/artigo/metodo-50-30-20-orcamento">50-30-20</a> ou priorizando apenas o essencial — ajuda a fazer o benefício durar até a recolocação. Se a demissão também envolveu <a href="/artigo/distribuicao-fgts-2026">saque do FGTS</a>, vale considerar esse valor como parte do mesmo planejamento, em vez de gastá-lo separadamente sem um plano definido. Tratar o conjunto de recursos disponíveis — seguro-desemprego, FGTS e qualquer reserva pessoal — como um único orçamento a ser distribuído ao longo dos meses até a recolocação tende a evitar que o dinheiro acabe antes do esperado.</p>
@@ -7035,6 +7062,8 @@ $posts = [
 <h2>Fontes</h2>
 <ul>
     <li>Governo Federal (gov.br) — <a href="https://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego" target="_blank" rel="noopener">Solicitar o Seguro-Desemprego</a></li>
+
+    <li><a href="https://www.jb.com.br/editorias/2026/12/04/seguro-desemprego-prazo-7-a-120-dias-carteira-de-trabalho-digital.html" target="_blank" rel="noopener">Jornal do Brasil: prazo de 7 a 120 dias e número de parcelas</a></li>
 </ul>
 
 <p>Quer organizar seu orçamento enquanto recebe o seguro-desemprego? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
@@ -7132,7 +7161,7 @@ $posts = [
     <li>InfoMoney (dados do índice IBV Auto/BV) — <a href="https://www.infomoney.com.br/minhas-financas/mercado-de-carros-usados-comeca-a-desacelerar-neste-inicio-de-semestre/" target="_blank" rel="noopener">Mercado de carros usados começa a desacelerar neste início de semestre</a></li>
 </ul>
 
-<p>Quer simular o custo total de um financiamento antes de comprar? Use nossas <a href="/calculadoras.php">calculadoras financeiras gratuitas</a>.</p>
+<p>Quer simular o custo total de um financiamento antes de comprar? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
         'tags' => 'carros usados 2026, ibv auto índice, vale a pena comprar carro usado, carro elétrico desvalorização',
     ],
@@ -7222,7 +7251,7 @@ $posts = [
     <li>CVM — Portal do Investidor (gov.br/investidor), material educacional sobre renda fixa</li>
 </ul>
 
-<p>Quer simular quanto seu dinheiro pode render até o vencimento de um título? Use nossas <a href="/calculadoras.php">calculadoras financeiras gratuitas</a>.</p>
+<p>Quer simular quanto seu dinheiro pode render até o vencimento de um título? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
         'tags' => 'o que é marcação a mercado, tesouro ipca+ no vermelho app, por que investimento caiu sem vender, marcação a mercado renda fixa',
     ],
@@ -7388,7 +7417,7 @@ $posts = [
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-09-12',
         'read_time' => '5 min',
-        'excerpt' => 'O Copom se reúne em 15 e 16 de setembro para decidir os rumos da Selic. Veja o que o mercado espera e o que muda no seu crédito e investimentos.',
+        'excerpt' => 'Análise publicada antes da reunião do Copom de setembro de 2026: o que o mercado esperava para a Selic e seu bolso.',
         'image' => '/assets/img/post-copom-setembro-2026-decisao-selic-o-que-esperar.jpg',
         'full' => true,
         'content' => '
@@ -7430,7 +7459,7 @@ $posts = [
     <li>InfoMoney — <a href="https://www.infomoney.com.br/economia/" target="_blank" rel="noopener">Cobertura da reunião do Copom de setembro de 2026</a></li>
 </ul>
 
-<p>Quer simular quanto seu dinheiro pode render com a Selic atual? Use nossas <a href="/calculadoras.php">calculadoras financeiras gratuitas</a>.</p>
+<p>Quer simular quanto seu dinheiro pode render com a Selic atual? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
         'tags' => 'Copom setembro 2026, reunião do Copom, Selic 13,75%, decisão taxa de juros',
     ],
@@ -7553,7 +7582,7 @@ $posts = [
     <li>Governo Federal (gov.br) — <a href="https://www.gov.br/pt-br/servicos/solicitar-beneficio-por-incapacidade-temporaria-auxilio-doenca" target="_blank" rel="noopener">Solicitar Benefício por Incapacidade Temporária (Auxílio-Doença)</a></li>
 </ul>
 
-<p>Quer organizar suas finanças enquanto aguarda a liberação de um benefício? Use nossas <a href="/calculadoras.php">calculadoras financeiras gratuitas</a>.</p>
+<p>Quer organizar suas finanças enquanto aguarda a liberação de um benefício? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
         'tags' => 'auxílio-doença INSS, benefício por incapacidade, como pedir auxílio doença, carência INSS',
     ],
@@ -7620,10 +7649,11 @@ $posts = [
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-09-12',
         'read_time' => '6 min',
-        'excerpt' => 'Greve na Caixa Econômica Federal: veja o que continua funcionando normalmente e o que pode atrasar no FGTS, Bolsa Família e empréstimos.',
+        'excerpt' => 'Retrato da greve da Caixa iniciada em setembro de 2026: o que seguia funcionando e o que podia atrasar no FGTS, Bolsa Família e empréstimos.',
         'image' => '/assets/img/post-greve-caixa-economica-federal-o-que-muda.jpg',
         'full' => true,
         'content' => '
+<div class="callout"><p><strong>Atualização em 28/12/2026:</strong> esta notícia retrata a greve iniciada em 10 de setembro de 2026. Consulte a Caixa para saber a situação atual dos serviços.</p></div>
 <p>A greve na Caixa Econômica Federal, iniciada em 10 de setembro de 2026 por tempo indeterminado, tem deixado clientes em dúvida sobre o que muda no dia a dia. Como a Caixa concentra serviços essenciais como FGTS, Bolsa Família, financiamento habitacional e uma fatia relevante do crédito consignado, entender o que continua funcionando normalmente e o que pode sofrer atraso ajuda a evitar dor de cabeça e imprevistos financeiros.</p>
 
 <h2>Por Que os Bancários da Caixa Estão em Greve</h2>
@@ -7654,7 +7684,7 @@ $posts = [
 <p>Não. As parcelas de financiamento imobiliário, consignado e outros contratos continuam sendo descontadas e processadas normalmente pelos sistemas automatizados do banco — a greve não altera datas de vencimento nem gera cobrança de multa por atraso do próprio banco. O que pode demorar mais é apenas a abertura de <strong>novos</strong> contratos ou pedidos de portabilidade que dependam de análise de crédito feita por um funcionário. Se você está pesquisando as condições atuais de financiamento habitacional, vale conferir nosso guia sobre <a href="/artigo/financiamento-imobiliario-como-funciona-passo-a-passo">como funciona o financiamento imobiliário passo a passo</a> antes de dar entrada em um novo pedido.</p>
 
 <h2>E o Bolsa Família e o Saque do FGTS?</h2>
-<p>Tanto o calendário de pagamento do Bolsa Família quanto os saques do FGTS seguem operando pelos canais digitais, sem depender de atendimento presencial nas agências. Quem prefere confirmar valores ou fazer simulações antes de sacar pode usar a <a href="/calculadoras.php">calculadora de FGTS</a> disponível no site. Para dúvidas sobre valores esquecidos em contas antigas de outros bancos, vale também a leitura do nosso guia sobre <a href="/artigo/recursos-esquecidos-banco-central">como consultar recursos esquecidos no Banco Central</a>.</p>
+<p>Tanto o calendário de pagamento do Bolsa Família quanto os saques do FGTS seguem operando pelos canais digitais, sem depender de atendimento presencial nas agências. Quem prefere confirmar valores ou fazer simulações antes de sacar pode usar a <a href="/calculadoras/fgts.php">calculadora de FGTS</a> disponível no site. Para dúvidas sobre valores esquecidos em contas antigas de outros bancos, vale também a leitura do nosso guia sobre <a href="/artigo/recursos-esquecidos-banco-central">como consultar recursos esquecidos no Banco Central</a>.</p>
 
 <h2>Dica Prática Enquanto a Greve Durar</h2>
 <p>Priorize sempre os canais digitais — app, internet banking e WhatsApp — para qualquer operação que não exija necessariamente ir à agência. Isso evita filas maiores e reduz o risco de encontrar postos de atendimento com funcionamento reduzido. Se precisar mesmo de atendimento presencial, ligue antes para confirmar se a unidade mais próxima está com expediente normal.</p>
@@ -7685,10 +7715,11 @@ $posts = [
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-09-12',
         'read_time' => '6 min',
-        'excerpt' => 'A decisão do Fed em setembro de 2026 pode mexer com o dólar e seus investimentos. Entenda o que está em jogo e como se proteger.',
+        'excerpt' => 'Análise publicada antes da reunião do Fed de setembro de 2026: como a decisão poderia afetar o dólar e seus investimentos.',
         'image' => '/assets/img/post-decisao-fed-setembro-2026-dolar-brasil.jpg',
         'full' => true,
         'content' => '
+<div class="callout"><p><strong>Atualização em 28/12/2026:</strong> a reunião de setembro já aconteceu. O texto abaixo mostra o que se esperava antes dela.</p></div>
 <p>A decisão do Fed em setembro de 2026 é um dos eventos mais aguardados pelo mercado financeiro nas próximas semanas, e não é só assunto para quem investe nos Estados Unidos. Decisões do banco central americano costumam mexer com o dólar, os juros futuros e até o Ibovespa por aqui — o que significa impacto direto no bolso de quem tem investimentos, dívidas em dólar ou planeja viajar para o exterior.</p>
 
 <h2>O Que é o Fed e Por Que Sua Decisão Importa Para o Brasil</h2>
@@ -7767,7 +7798,7 @@ $posts = [
     <li><strong>Regressivo:</strong> a alíquota diminui quanto mais tempo o dinheiro fica investido, chegando a 10% após 10 anos — indicado para quem pretende deixar o dinheiro investido por muito tempo, pensando na aposentadoria;</li>
     <li><strong>Progressivo:</strong> segue a tabela normal do Imposto de Renda, com alíquotas que variam conforme o valor resgatado — pode ser mais indicado para quem pretende resgatar em prazos mais curtos ou tem renda mais baixa na aposentadoria.</li>
 </ul>
-<p>Essa escolha costuma ser definitiva no momento da contratação, por isso vale simular os dois cenários antes de assinar o contrato.</p>
+<p>Desde a Lei nº 14.803/2024, o participante pode escolher o regime até o primeiro resgate ou a concessão do benefício, e não precisa decidir na contratação. Depois de feita, a opção não pode ser desfeita: simule os dois cenários antes.</p>
 
 <h2>Qual Escolher na Prática</h2>
 <p>Antes de contratar qualquer plano, faça as contas considerando sua renda atual, o modelo de declaração de IR que você usa, o prazo que pretende deixar o dinheiro investido e as taxas cobradas pela instituição — taxa de carregamento e taxa de administração podem corroer boa parte da rentabilidade ao longo dos anos. Vale lembrar também que a previdência privada é apenas uma entre várias formas de planejar o longo prazo: para quem ainda está montando a base financeira, o primeiro passo costuma ser garantir uma <a href="/artigo/reserva-de-emergencia-quanto-guardar">reserva de emergência</a> antes de travar dinheiro em um plano de previdência.</p>
@@ -7782,9 +7813,11 @@ $posts = [
     <li>Receita Federal — <a href="https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/perguntas-frequentes/imposto-de-renda/dirpf/declaracao/pgvl-vgbl" target="_blank" rel="noopener">Como declarar PGBL e VGBL</a></li>
     <li>Receita Federal — <a href="https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/perguntas-frequentes/imposto-de-renda/dirpf/deducoes/despesa-de-previdencia-privada" target="_blank" rel="noopener">O quanto posso deduzir com previdência privada</a></li>
     <li>SUSEP — <a href="https://www.gov.br/susep/pt-br/assuntos/meu-futuro-seguro/seguros-previdencia-e-capitalizacao/providencia-complementar-aberta/pgbl-vgbl" target="_blank" rel="noopener">PGBL e VGBL</a></li>
+
+    <li><a href="https://planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14803.htm" target="_blank" rel="noopener">Lei nº 14.803/2024</a></li>
 </ul>
 
-<p>Quer simular quanto seu dinheiro pode render até a aposentadoria? Use nossas <a href="/calculadoras.php">calculadoras financeiras gratuitas</a>.</p>
+<p>Quer simular quanto seu dinheiro pode render até a aposentadoria? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
         'tags' => 'pgbl ou vgbl, previdência privada qual escolher, declaração pgbl vgbl imposto de renda, dedução pgbl 12%',
     ],
@@ -7805,15 +7838,15 @@ $posts = [
 <p>A regra básica do mercado de crédito imobiliário é que a parcela do financiamento não pode comprometer mais de 30% da renda familiar bruta. Essa é a trava que os bancos aplicam na análise de crédito: se a prestação ultrapassar esse percentual da sua renda, o financiamento simplesmente não é aprovado, independentemente do seu histórico de crédito. Especialistas do mercado, no entanto, recomendam um limite ainda mais conservador — entre 20% e 25% da renda bruta — considerando que ao longo dos anos de contrato vão pesar também inflação, aumento de despesas médicas, manutenção do imóvel e a redução de renda projetada para a aposentadoria.</p>
 
 <h2>Exemplo Prático: Simulação Para um Imóvel de R$ 500 Mil</h2>
-<p>Simulações de mercado ajudam a visualizar como essa conta funciona na prática, considerando uma taxa de juros de 11,50% ao ano e prazo de 30 anos:</p>
+<p>Veja o mesmo financiamento de R$ 350 mil (imóvel de R$ 500 mil com R$ 150 mil de entrada), a 11,50% ao ano efetivos, em 360 meses. É um cálculo nosso, sem seguros, tarifas e correção do saldo, que aumentam a parcela real:</p>
 <ul>
-    <li><strong>Sistema SAC, com 30% de entrada (R$ 150 mil):</strong> financiando R$ 350 mil, a parcela inicial fica em torno de R$ 4.027, exigindo uma renda familiar mínima de aproximadamente <strong>R$ 13.423 por mês</strong>;</li>
-    <li><strong>Tabela Price, com 50% de entrada (R$ 250 mil):</strong> financiando R$ 250 mil, a parcela inicial fica em torno de R$ 2.369, exigindo uma renda familiar mínima de aproximadamente <strong>R$ 7.895 por mês</strong>.</li>
+    <li><strong>SAC:</strong> primeira parcela de cerca de R$ 4.161, o que pede renda familiar de aproximadamente <strong>R$ 13.900 por mês</strong>;</li>
+    <li><strong>Price:</strong> parcela de cerca de R$ 3.314, o que pede renda de aproximadamente <strong>R$ 11.050 por mês</strong>.</li>
 </ul>
-<p>Note como o valor de entrada muda completamente a renda necessária: quanto mais dinheiro você consegue dar de entrada, menor o valor financiado e, consequentemente, menor a renda mínima exigida pelo banco.</p>
+<p>Com mais entrada, a renda exigida cai: financiando R$ 250 mil pela Price, nas mesmas condições, a parcela fica perto de R$ 2.367 e a renda, em torno de R$ 7.900.</p>
 
 <h2>SAC ou Price: Como o Sistema Escolhido Muda a Renda Exigida</h2>
-<p>No Sistema de Amortização Constante (SAC), as parcelas começam mais altas e vão diminuindo ao longo do contrato, o que exige uma renda inicial maior para aprovação, mas costuma gerar menos juros pagos no total. Já na Tabela Price, as parcelas são fixas do início ao fim, mas em geral exige uma entrada bem mais robusta — muitas vezes 50% do valor do imóvel — o que reduz o valor financiado e, por tabela, a renda mínima mensal exigida. A escolha entre os dois sistemas deve considerar não só a renda disponível hoje, mas também a expectativa de crescimento (ou redução) dessa renda ao longo dos próximos anos.</p>
+<p>No Sistema de Amortização Constante (SAC), as parcelas começam mais altas e vão diminuindo ao longo do contrato, o que exige uma renda inicial maior para aprovação, mas costuma gerar menos juros pagos no total. Já na Tabela Price, as parcelas são fixas em valor nominal e a primeira é menor que a da SAC, o que exige menos renda para o mesmo valor financiado, mas resulta em mais juros no total. A escolha entre os dois sistemas deve considerar não só a renda disponível hoje, mas também a expectativa de crescimento (ou redução) dessa renda ao longo dos próximos anos.</p>
 
 <h2>Outros Fatores Que Pesam na Aprovação</h2>
 <p>Além da renda comprovada, os bancos avaliam:</p>
@@ -8048,7 +8081,7 @@ $posts = [
     <li>Banco Central do Brasil — <a href="https://www.bcb.gov.br/estatisticas/estatisticasmonetariascredito" target="_blank" rel="noopener">Estatísticas monetárias e de crédito</a></li>
 </ul>
 
-<p>Descobriu quanto as apostas custam por mês e quer ver esse dinheiro trabalhando a seu favor? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> e simule quanto o mesmo valor renderia em um ano.</p>
+<p>Descobriu quanto as apostas custam por mês e quer ver esse dinheiro trabalhando a seu favor? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
         'tags' => 'gasto com apostas online, bets e endividamento, quanto o brasileiro gasta em apostas, como parar de apostar dívida',
     ],
@@ -8133,7 +8166,7 @@ $posts = [
     <li>Ministério da Fazenda — <a href="https://www.gov.br/fazenda/pt-br/acesso-a-informacao/acoes-e-programas/medidas-de-fortalecimento-da-regra-fiscal/isencao-do-imposto-de-renda-de-pessoa-fisica" target="_blank" rel="noopener">Isenção do Imposto de Renda de Pessoa Física</a></li>
 </ul>
 
-<p>Quer conferir seus descontos na folha e o que sobra de fato no fim do mês? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> e confira os números do seu contracheque.</p>
+<p>Quer conferir seus descontos na folha e o que sobra de fato no fim do mês? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
 ',
         'tags' => 'quem ganha até 5 mil paga imposto de renda, tabela imposto de renda 2026, redutor imposto de renda, isenção imposto de renda R$ 5.000',
     ],
@@ -8183,7 +8216,7 @@ $posts = [
     <li><strong>Última parcela:</strong> SAC bem menor que a primeira / Price igual à primeira;</li>
     <li><strong>Total de juros:</strong> SAC menor / Price maior;</li>
     <li><strong>Renda exigida:</strong> SAC maior / Price menor;</li>
-    <li><strong>Amortização antecipada:</strong> mais vantajosa na Price, porque o saldo devedor está inflado nos primeiros anos.</li>
+    <li><strong>Amortização antecipada:</strong> reduz os juros nos dois sistemas, pois abate o saldo devedor.</li>
 </ul>
 
 <h2>Quando Escolher Cada Uma</h2>
@@ -8213,7 +8246,7 @@ $posts = [
     <li><strong>Reduzir o prazo</strong> economiza mais juros no total, porque elimina as parcelas finais;</li>
     <li><strong>Reduzir a parcela</strong> alivia o orçamento no presente, mas economiza menos.</li>
 </ul>
-<p>Se o seu objetivo é pagar menos no total, a combinação mais eficiente costuma ser Price com amortizações frequentes reduzindo prazo — ou, melhor ainda, SAC desde o início, se a renda permitir. Para entender todo o processo de contratação, veja nosso guia sobre <a href="/artigo/financiamento-imobiliario-como-funciona-passo-a-passo">como funciona o financiamento imobiliário passo a passo</a>.</p>
+<p>Comparando o mesmo prazo e a mesma taxa, a SAC paga menos juros que a Price. Se o objetivo é pagar menos no total e a renda comporta a primeira parcela, ela sai na frente; em qualquer sistema, amortizar e reduzir o prazo ajuda. Para entender todo o processo de contratação, veja nosso guia sobre <a href="/artigo/financiamento-imobiliario-como-funciona-passo-a-passo">como funciona o financiamento imobiliário passo a passo</a>.</p>
 
 <h2>Fontes</h2>
 <ul>
@@ -8222,7 +8255,7 @@ $posts = [
     <li>Banco Central do Brasil — <a href="https://www.bcb.gov.br/estabilidadefinanceira/creditoimobiliario" target="_blank" rel="noopener">Crédito imobiliário</a></li>
 </ul>
 
-<p>Quer ver a diferença entre SAC e Price nos seus próprios números antes de assinar? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a> e compare as parcelas nos dois sistemas.</p>
+<p>Nosso <a href="/simuladores-financeiros.php">simulador de financiamento</a> calcula apenas a Tabela Price. Para comparar com a SAC, peça ao banco a simulação nos dois sistemas.</p>
 ',
         'tags' => 'tabela SAC ou Price, diferença entre SAC e Price, sistema de amortização constante, qual a melhor tabela de financiamento',
     ],
@@ -8317,7 +8350,7 @@ foreach ($posts_resumo as $p) {
         'excerpt' => $p[5],
         'image' => $posts_resumo_images[$p[0]] ?? '/assets/img/post-default.jpg',
         'full' => false,
-        'content' => '<p>' . $p[5] . '</p><p>Estamos atualizando este artigo com o conteúdo completo. Enquanto isso, confira nossos <a href="/calculadoras.php">simuladores gratuitos</a> ou veja outros <a href="/financas-pessoais.php">artigos relacionados</a>.</p>',
+        'content' => '<p>' . $p[5] . '</p><p>Estamos atualizando este artigo com o conteúdo completo. Enquanto isso, confira nossos <a href="/simuladores-financeiros.php">simuladores gratuitos</a> ou veja outros <a href="/financas-pessoais.php">artigos relacionados</a>.</p>',
         'tags' => '',
     ];
 }

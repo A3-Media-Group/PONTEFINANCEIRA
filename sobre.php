@@ -27,7 +27,7 @@ include __DIR__ . '/includes/header.php';
                 <span class="eyebrow">Nossa missão</span>
                 <h2>Equilíbrio na mesa de negociação</h2>
                 <p>O sistema financeiro fala uma língua complexa que muitas vezes intimida quem precisa de ajuda. Nosso papel é traduzir juros, prazos e regras para que você recupere o controle da sua vida financeira sem intermediários abusivos.</p>
-                <p>Através de simuladores gratuitos e guias práticos baseados em dados reais, oferecemos o caminho para a renegociação justa. Não prometemos milagres, mas sim planejamento pé no chão e clareza matemática para limpar seu nome.</p>
+                <p>Através de simuladores, planilhas gratuitas e guias práticos baseados em dados reais, oferecemos o caminho para a renegociação justa. Não prometemos milagres, mas sim planejamento pé no chão e clareza matemática para limpar seu nome.</p>
             </div>
             <div class="about-card">
                 <span class="eyebrow">Independência editorial</span>
@@ -51,9 +51,9 @@ include __DIR__ . '/includes/header.php';
             <div class="box">
                 <div>
                     <h3>Pronto para dar o primeiro passo?</h3>
-                    <p>Simule sua dívida gratuitamente e veja o quanto pode economizar.</p>
+                    <p>Baixe a planilha gratuita de priorização de dívidas e veja por onde começar.</p>
                 </div>
-                <a href="/calculadoras.php" class="btn btn-light">Ver Calculadoras</a>
+                <a href="/arquivos-gratuitos.php" class="btn btn-light">Baixar Planilha</a>
             </div>
         </div>
     </div>

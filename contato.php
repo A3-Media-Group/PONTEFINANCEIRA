@@ -2,7 +2,7 @@
 require_once __DIR__ . '/includes/config.php';
 
 $page_title = 'Contato | Ponte Financeira';
-$page_description = 'Utilize nossos canais oficiais para propor parcerias, sugerir pautas ou tirar dúvidas sobre nossos simuladores de dívidas e planilhas gratuitas.';
+$page_description = 'Utilize nossos canais oficiais para propor parcerias, sugerir pautas ou tirar dúvidas sobre nossos simuladores financeiros e planilhas gratuitas.';
 $page_url = SITE_URL . '/contato.php';
 $breadcrumb_json = breadcrumb_schema([
     ['Início', SITE_URL . '/'],
@@ -47,7 +47,7 @@ include __DIR__ . '/includes/header.php';
     <div class="container">
         <span class="eyebrow">Canais de comunicação</span>
         <h1>Conectando você à clareza financeira</h1>
-        <p>Utilize nossos canais oficiais para propor parcerias comerciais, sugerir pautas de planejamento financeiro ou tirar dúvidas sobre nossos simuladores de dívidas e planilhas gratuitas.</p>
+        <p>Utilize nossos canais oficiais para propor parcerias comerciais, sugerir pautas de planejamento financeiro ou tirar dúvidas sobre nossos simuladores financeiros e planilhas gratuitas.</p>
     </div>
 </section>
 
@@ -77,7 +77,7 @@ include __DIR__ . '/includes/header.php';
                         <textarea id="mensagem" name="mensagem" required><?php echo htmlspecialchars($_POST['mensagem'] ?? ''); ?></textarea>
                     </div>
                     <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
-                    <p class="form-note">Valorizamos a transparência e a independência editorial. Nossa equipe analisa todas as mensagens e prioriza retornos comerciais e dúvidas técnicas sobre os simuladores.</p>
+                    <p class="form-note">Valorizamos a transparência e a independência editorial. Nossa equipe analisa todas as mensagens e prioriza retornos comerciais e dúvidas técnicas sobre os simuladores e as planilhas.</p>
                 </form>
             </div>
 
@@ -93,7 +93,7 @@ include __DIR__ . '/includes/header.php';
                     <div class="icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21C7 17 3 13.5 3 9.5A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9 3.5C21 13.5 17 17 12 21z"/></svg></div>
                     <div>
                         <h3>Independência</h3>
-                        <p>Não somos uma instituição financeira ou banco. Atuamos exclusivamente na educação, simulação e orientação para renegociação de débitos.</p>
+                        <p>Não somos uma instituição financeira ou banco. Atuamos exclusivamente com educação financeira, simuladores e orientação geral sobre renegociação de dívidas.</p>
                     </div>
                 </div>
                 <div class="contact-point">
@@ -107,7 +107,7 @@ include __DIR__ . '/includes/header.php';
                     <div class="icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
                     <div>
                         <h3>Apoio ao leitor</h3>
-                        <p>Nossos simuladores de juros e planilhas de orçamento mensal são totalmente gratuitos, livres de taxas ocultas e focados na sua autonomia.</p>
+                        <p>Nossos simuladores de juros e planilhas de orçamento e de priorização de dívidas são totalmente gratuitos, livres de taxas ocultas e focados na sua autonomia.</p>
                     </div>
                 </div>
             </div>

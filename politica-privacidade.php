@@ -24,7 +24,7 @@ include __DIR__ . '/includes/header.php';
 <section class="section">
     <div class="container">
         <div class="article-body">
-            <p><strong>Última atualização:</strong> <?php echo date('d/m/Y'); ?></p>
+            <p><strong>Última atualização:</strong> 28/12/2026</p>
 
             <p>Esta Política de Privacidade explica como a Ponte Financeira ("nós", "nosso portal") coleta, utiliza, armazena e protege as informações dos visitantes e usuários do site <?php echo SITE_URL; ?>. Ao navegar por este site, você concorda com as práticas descritas abaixo.</p>
 
@@ -32,7 +32,6 @@ include __DIR__ . '/includes/header.php';
             <p>Coletamos apenas os dados necessários para operar o site e melhorar sua experiência:</p>
             <ul>
                 <li><strong>Formulário de contato:</strong> nome, e-mail e o conteúdo da mensagem enviada voluntariamente através da página <a href="/contato.php">Contato</a>. Esses dados são usados exclusivamente para responder à sua solicitação.</li>
-                <li><strong>Newsletter:</strong> caso você se inscreva para receber nossos conteúdos por e-mail, armazenamos o endereço de e-mail informado para o envio das comunicações. Você pode cancelar a inscrição a qualquer momento através do link presente em cada e-mail enviado.</li>
                 <li><strong>Cookies e dados de navegação:</strong> como a maioria dos sites, utilizamos cookies e tecnologias semelhantes para entender como os visitantes usam o portal, lembrar preferências e exibir publicidade — detalhado na seção 2 abaixo.</li>
                 <li><strong>Dados de acesso:</strong> informações técnicas coletadas automaticamente pelo servidor, como endereço IP, tipo de navegador e páginas visitadas, usadas para fins de segurança e análise de tráfego.</li>
             </ul>
@@ -52,7 +51,6 @@ include __DIR__ . '/includes/header.php';
             <p>Utilizamos os dados coletados para:</p>
             <ul>
                 <li>Responder a mensagens enviadas pelo formulário de contato;</li>
-                <li>Enviar conteúdos e novidades para assinantes da newsletter, quando aplicável;</li>
                 <li>Entender como os visitantes utilizam o site, para melhorar a navegação e o conteúdo oferecido;</li>
                 <li>Exibir anúncios relevantes através do Google AdSense;</li>
                 <li>Cumprir obrigações legais e proteger a segurança do site contra abusos.</li>
@@ -67,7 +65,7 @@ include __DIR__ . '/includes/header.php';
                 <li>Corrigir dados incompletos, inexatos ou desatualizados;</li>
                 <li>Solicitar a anonimização, bloqueio ou eliminação de dados desnecessários ou tratados em desconformidade com a lei;</li>
                 <li>Solicitar a portabilidade dos seus dados a outro fornecedor de serviço;</li>
-                <li>Revogar o consentimento dado anteriormente, quando aplicável (por exemplo, cancelando a inscrição na newsletter);</li>
+                <li>Revogar o consentimento dado anteriormente, quando aplicável;</li>
                 <li>Obter informações sobre com quem compartilhamos seus dados.</li>
             </ul>
             <p>Para exercer qualquer um desses direitos, entre em contato conosco pelo e-mail <a href="mailto:<?php echo SITE_EMAIL; ?>"><?php echo SITE_EMAIL; ?></a>. Responderemos à sua solicitação dentro do prazo previsto em lei.</p>
@@ -82,7 +80,7 @@ include __DIR__ . '/includes/header.php';
             <p>Para dúvidas, solicitações relacionadas aos seus dados pessoais ou qualquer outra questão sobre esta Política de Privacidade, entre em contato pelo e-mail <a href="mailto:<?php echo SITE_EMAIL; ?>"><?php echo SITE_EMAIL; ?></a> ou através do nosso <a href="/contato.php">formulário de contato</a>.</p>
 
             <div class="callout">
-                <p><strong>Resumo rápido:</strong> coletamos apenas os dados que você nos fornece voluntariamente (contato e newsletter) e dados de navegação usados para anúncios via Google AdSense. Você pode desativar anúncios personalizados em <a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a> e exercer seus direitos LGPD escrevendo para <?php echo SITE_EMAIL; ?>.</p>
+                <p><strong>Resumo rápido:</strong> coletamos apenas os dados que você nos fornece voluntariamente (formulário de contato) e dados de navegação usados para anúncios via Google AdSense. Você pode desativar anúncios personalizados em <a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a> e exercer seus direitos LGPD escrevendo para <?php echo SITE_EMAIL; ?>.</p>
             </div>
         </div>
     </div>

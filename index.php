@@ -23,8 +23,13 @@ $schema_json = json_encode([
 
 include __DIR__ . '/includes/header.php';
 
-// Destaque + três recentes + três leituras adicionais, sem repetição.
-$continue_posts = array_slice($posts, 4, 3);
+// Destaque é um guia perene escolhido à mão; notícias datadas não sobem para a home.
+$featured = get_post_by_slug('metodo-bola-de-neve');
+$guides = array_values(array_filter($posts, function ($p) use ($featured) {
+    return !in_array('Notícias', $p['category'], true) && $p['slug'] !== $featured['slug'];
+}));
+// Destaque + três guias recentes + três leituras adicionais, sem repetição.
+$continue_posts = array_slice($guides, 3, 3);
 ?>
 
 <section class="editorial-hero">
@@ -36,7 +41,7 @@ $continue_posts = array_slice($posts, 4, 3);
             <div class="hero-actions"><a href="/financas-pessoais.php" class="btn btn-primary">Comece pelos artigos <span aria-hidden="true">↗</span></a><a href="/simuladores-financeiros.php" class="text-link">Explorar simuladores <span aria-hidden="true">→</span></a></div>
             <div class="hero-note"><span aria-hidden="true">◎</span> Conteúdo independente. Ferramentas gratuitas.</div>
         </div>
-        <?php if (!empty($posts)): $featured = $posts[0]; ?>
+        <?php if ($featured): ?>
         <article class="cover-story">
             <a href="/artigo/<?php echo htmlspecialchars($featured['slug']); ?>" class="cover-image" tabindex="-1" aria-hidden="true"><?php echo picture_tag($featured['image'], '', 640, 400, '', true); ?></a>
             <div class="cover-story-body"><span class="cover-label">EM DESTAQUE <span aria-hidden="true">↗</span></span>
@@ -49,8 +54,8 @@ $continue_posts = array_slice($posts, 4, 3);
 </section>
 <nav class="topic-strip" aria-label="Explorar por assunto"><div class="container topic-strip-inner"><span>O QUE VOCÊ QUER ENTENDER?</span><?php foreach (get_all_categories($posts) as $category): ?><a href="/categoria/<?php echo htmlspecialchars($category['slug']); ?>"><?php echo htmlspecialchars($category['name']); ?> <span aria-hidden="true">↗</span></a><?php endforeach; ?></div></nav>
 <section class="section latest-section"><div class="container">
-    <div class="editorial-section-head"><div><span class="eyebrow">Informação que faz diferença</span><h2>Novas leituras, melhores decisões.</h2></div><a href="/financas-pessoais.php" class="text-link">Todos os artigos <span aria-hidden="true">↗</span></a></div>
-    <div class="post-grid"><?php foreach (array_slice($posts, 1, 3) as $post): echo post_card_html($post); endforeach; ?></div>
+    <div class="editorial-section-head"><div><span class="eyebrow">Informação que faz diferença</span><h2>Guias para decidir melhor.</h2></div><a href="/financas-pessoais.php" class="text-link">Todos os artigos <span aria-hidden="true">↗</span></a></div>
+    <div class="post-grid"><?php foreach (array_slice($guides, 0, 3) as $post): echo post_card_html($post); endforeach; ?></div>
 </div></section>
 <section class="section tools-section"><div class="container"><div class="tools-panel">
     <div class="tools-intro"><span class="eyebrow">Do conhecimento à prática</span><h2>Menos achismo.<br>Mais clareza<br><em>nos números.</em></h2><p>Ferramentas gratuitas para colocar seus planos no papel e comparar possibilidades.</p><a href="/calculadoras.php" class="btn btn-lime">Ver calculadoras <span aria-hidden="true">↗</span></a></div>
