@@ -450,3 +450,8 @@ input { min-width: 0; }
     .cookie-banner-inner .btn { flex: 1; min-height: 40px; padding: 10px 12px; }
     .page-header { padding-block: 40px; }
 }
+@media (max-width: 640px) {
+    .newsletter-box { flex-direction: column; align-items: stretch; }
+    .newsletter-copy { flex: none; }
+    .topic-strip a, .post-card .post-cat a { min-height: 40px; display: inline-flex; align-items: center; }
+}
