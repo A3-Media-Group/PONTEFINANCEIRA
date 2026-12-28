@@ -12,11 +12,11 @@ $faq_json = json_encode([
     '@context' => 'https://schema.org',
     '@type' => 'FAQPage',
     'mainEntity' => [
-        ['@type' => 'Question', 'name' => 'Como acessar os arquivos?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Preencha o nome e e-mail no formulário para liberar o download.']],
+        ['@type' => 'Question', 'name' => 'Como acessar os arquivos?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Clique em Baixar ao lado da planilha. Não é preciso cadastro.']],
         ['@type' => 'Question', 'name' => 'Os arquivos são gratuitos?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Sim, todos os arquivos disponíveis aqui podem ser baixados sem custo algum.']],
         ['@type' => 'Question', 'name' => 'Posso compartilhar os arquivos com amigos?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Claro! Fique à vontade para enviar os arquivos para quem quiser — o importante é que eles sejam úteis.']],
-        ['@type' => 'Question', 'name' => 'É seguro fornecer meus dados?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Sim, seus dados são usados apenas para liberar o acesso e não serão compartilhados com terceiros.']],
-        ['@type' => 'Question', 'name' => 'O que fazer se não recebi o download?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Verifique sua caixa de spam ou entre em contato pelo site para que possamos ajudar.']],
+        ['@type' => 'Question', 'name' => 'As planilhas funcionam no celular?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Sim, com um aplicativo de planilhas como Excel ou Google Planilhas. Para preencher, o computador é mais confortável.']],
+        ['@type' => 'Question', 'name' => 'O que fazer se o arquivo não abrir?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Confira se há um aplicativo de planilhas instalado ou entre em contato pelo site.']],
     ],
 ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
 
@@ -24,9 +24,9 @@ include __DIR__ . '/includes/header.php';
 
 $downloads = [
     ['Planilha de Orçamento Pessoal', 'Organize receitas e despesas mensais em um único lugar.', '/assets/downloads/planilha-orcamento-pessoal.xlsx'],
-    ['Planilha de Priorização de Dívidas', 'Descubra qual dívida quitar primeiro para economizar mais em juros.', null],
-    ['Planilha de Controle de Dividendos', 'Acompanhe os proventos recebidos por seus investimentos ao longo do ano.', null],
-    ['Planilha de Carteira de Investimentos', 'Visualize a composição e o desempenho da sua carteira em um só painel.', null],
+    ['Planilha de Priorização de Dívidas', 'Descubra qual dívida quitar primeiro para economizar mais em juros.', '/assets/downloads/planilha-priorizacao-dividas.xlsx'],
+    ['Planilha de Controle de Dividendos', 'Acompanhe os proventos recebidos por seus investimentos ao longo do ano.', '/assets/downloads/planilha-controle-dividendos.xlsx'],
+    ['Planilha de Carteira de Investimentos', 'Visualize a composição e o desempenho da sua carteira em um só painel.', '/assets/downloads/planilha-carteira-investimentos.xlsx'],
 ];
 ?>
 
@@ -50,32 +50,17 @@ $downloads = [
                     <h3><?php echo htmlspecialchars($d[0]); ?></h3>
                     <p><?php echo htmlspecialchars($d[1]); ?></p>
                 </div>
-                <?php if (!empty($d[2])): ?>
                 <a href="<?php echo htmlspecialchars($d[2]); ?>" class="btn btn-ghost" style="margin-left:auto;flex-shrink:0" download>Baixar</a>
-                <?php else: ?>
-                <a href="#form-download" class="btn btn-ghost" style="margin-left:auto;flex-shrink:0">Baixar</a>
-                <?php endif; ?>
             </div>
             <?php endforeach; ?>
         </div>
 
-        <div class="feature" id="form-download" style="margin-bottom:64px">
+        <div class="feature" style="margin-bottom:64px">
             <div>
-                <span class="eyebrow">Liberar acesso</span>
-                <h2>Receba os arquivos por e-mail</h2>
-                <p>Preencha seus dados para desbloquear o download imediato de todas as planilhas gratuitas.</p>
-                <form class="contact-form" style="padding:0;border:none;background:none" method="post" action="#">
-                    <div class="form-group">
-                        <label for="dl-nome">Nome</label>
-                        <input type="text" id="dl-nome" name="nome" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="dl-email">E-mail</label>
-                        <input type="email" id="dl-email" name="email" required>
-                    </div>
-                    <button type="submit" class="btn btn-primary">Quero baixar grátis</button>
-                    <p class="form-note">Seus dados são usados apenas para liberar o acesso e não serão compartilhados.</p>
-                </form>
+                <span class="eyebrow">Como usar</span>
+                <h2>Baixe, abra e preencha</h2>
+                <p>Os arquivos são .xlsx e abrem no Excel, no Google Planilhas ou no LibreOffice. Preencha só as células amarelas; os totais são calculados sozinhos. Cada arquivo tem uma aba "Como usar" e linhas de exemplo para apagar.</p>
+                <p>Não pedimos cadastro nem e-mail para baixar.</p>
             </div>
             <?php echo picture_tag('/assets/img/downloads.jpg', 'Ilustração representando planilhas e arquivos financeiros gratuitos para download', 560, 420); ?>
         </div>
@@ -87,7 +72,7 @@ $downloads = [
         <div class="faq">
             <details class="faq-item" open>
                 <summary>Como acessar os arquivos?</summary>
-                <p>Preencha o nome e e-mail no formulário acima para liberar o download.</p>
+                <p>Clique em Baixar ao lado da planilha. Não é preciso cadastro.</p>
             </details>
             <details class="faq-item">
                 <summary>Os arquivos são gratuitos?</summary>
@@ -98,12 +83,12 @@ $downloads = [
                 <p>Claro! Fique à vontade para enviar os arquivos para quem quiser — o importante é que eles sejam úteis.</p>
             </details>
             <details class="faq-item">
-                <summary>É seguro fornecer meus dados?</summary>
-                <p>Sim, seus dados são usados apenas para liberar o acesso e não serão compartilhados com terceiros.</p>
+                <summary>As planilhas funcionam no celular?</summary>
+                <p>Sim, com um aplicativo de planilhas como Excel ou Google Planilhas. Para preencher, o computador é mais confortável.</p>
             </details>
             <details class="faq-item">
-                <summary>O que fazer se não recebi o download?</summary>
-                <p>Verifique sua caixa de spam ou <a href="/contato.php">entre em contato</a> para que possamos ajudar.</p>
+                <summary>O que fazer se o arquivo não abrir?</summary>
+                <p>Confira se há um aplicativo de planilhas instalado ou <a href="/contato.php">entre em contato</a>.</p>
             </details>
         </div>
     </div>
