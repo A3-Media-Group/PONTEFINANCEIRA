@@ -144,16 +144,16 @@ function contextual_cta($categories)
             'label' => 'Baixar Planilha Grátis',
         ],
         'Renegociação' => [
-            'title' => 'Simule sua renegociação antes de fechar acordo',
-            'text' => 'Compare propostas de acordo e veja qual parcela realmente cabe no seu orçamento mensal.',
+            'title' => 'Veja a parcela antes de fechar acordo',
+            'text' => 'Calcule a parcela e o total de juros de uma proposta e veja se cabe no seu orçamento.',
             'href' => '/simuladores-financeiros.php',
-            'label' => 'Simular Renegociação',
+            'label' => 'Simular Parcelas',
         ],
         'Score de Crédito' => [
             'title' => 'Organize suas dívidas para recuperar o score',
-            'text' => 'Calcule o impacto de quitar cada pendência e priorize o que mais pesa na sua pontuação.',
-            'href' => '/calculadoras.php',
-            'label' => 'Ver Calculadoras',
+            'text' => 'Baixe a planilha de priorização e veja qual dívida atacar primeiro.',
+            'href' => '/arquivos-gratuitos.php',
+            'label' => 'Ver Planilhas',
         ],
         'Cartão de Crédito' => [
             'title' => 'Compare o custo real antes de parcelar',
@@ -179,7 +179,7 @@ function contextual_cta($categories)
     }
     return [
         'title' => 'Simule sua dívida agora',
-        'text' => 'Calcule juros, parcelas e o real impacto de uma renegociação — de graça.',
+        'text' => 'Calcule juros compostos e parcelas de financiamento, de graça.',
         'href' => '/calculadoras.php',
         'label' => 'Acessar Calculadoras',
     ];

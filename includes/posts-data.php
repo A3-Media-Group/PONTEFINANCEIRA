@@ -5944,7 +5944,7 @@ $posts = [
         'date' => '2026-08-31',
         'read_time' => '7 min',
         'excerpt' => 'Entenda como recuperar o score de crédito: os fatores que compõem a nota, o Cadastro Positivo e o passo a passo para subir sua pontuação.',
-        'image' => '/assets/img/post-default.jpg',
+        'image' => '/assets/img/post-recuperar-score-credito.jpg',
         'full' => true,
         'content' => '
 <p>Saber como recuperar o score de crédito é uma dúvida comum entre quem já esteve com o nome sujo, atrasou contas ou simplesmente nunca entendeu bem como essa nota é calculada. O score de crédito é uma pontuação de 0 a 1.000, calculada por birôs como a Serasa a partir de informações sobre seu comportamento financeiro, e reflete a probabilidade de você pagar suas contas em dia nos próximos meses. Quanto mais alto, mais fácil — e mais barato — tende a ser conseguir crédito.</p>
@@ -6199,7 +6199,7 @@ $posts = [
         'date' => '2026-09-01',
         'read_time' => '7 min',
         'excerpt' => 'Entenda como funciona o Tesouro Direto: tipos de título, valor mínimo, impostos e o passo a passo para investir com segurança.',
-        'image' => '/assets/img/post-default.jpg',
+        'image' => '/assets/img/post-tesouro-direto-como-funciona-como-investir.jpg',
         'full' => true,
         'content' => '
 <p>Entender como funciona o Tesouro Direto é o ponto de partida de quem quer investir em renda fixa com segurança e pouco dinheiro. Criado em 2002, o programa permite comprar títulos públicos federais a partir de aproximadamente R$ 30 — valor que democratizou o acesso a um tipo de investimento antes restrito, na prática, a fundos com taxas de administração relativamente altas.</p>
@@ -6356,7 +6356,7 @@ $posts = [
         'date' => '2026-09-01',
         'read_time' => '6 min',
         'excerpt' => 'INSS volta a permitir consignado sem biometria facial. Entenda o risco de fraude e como se proteger de empréstimo não autorizado.',
-        'image' => '/assets/img/post-default.jpg',
+        'image' => '/assets/img/post-inss-consignado-sem-biometria-alerta-fraude.jpg',
         'full' => true,
         'content' => '
 <p>O INSS publicou a Instrução Normativa nº 213, permitindo que beneficiários sem cadastro de biometria facial voltem a contratar empréstimo consignado. A mudança reverte uma exigência que estava em vigor desde maio de 2025 e já gera alerta entre especialistas em direito do consumidor sobre o risco de fraude na modalidade.</p>
@@ -6550,7 +6550,7 @@ $posts = [
         'date' => '2026-09-01',
         'read_time' => '7 min',
         'excerpt' => 'Entenda como funciona o cheque especial, por que os juros são tão altos e o passo a passo para sair dessa dívida sem perder o controle.',
-        'image' => '/assets/img/post-default.jpg',
+        'image' => '/assets/img/post-cheque-especial-como-funciona-como-sair.jpg',
         'full' => true,
         'content' => '
 <p>O cheque especial é, ao lado do rotativo do cartão de crédito, uma das formas mais caras de crédito disponíveis no Brasil — e também uma das mais fáceis de cair sem perceber, já que costuma ser usado automaticamente, sem exigir nenhuma solicitação prévia. Segundo dados do Banco Central acompanhados ao longo de 2026, a taxa média anual dessa modalidade tem oscilado em uma faixa muito acima da maioria dos outros tipos de crédito, ultrapassando com frequência os 130% ao ano.</p>
@@ -6601,7 +6601,7 @@ $posts = [
         'date' => '2026-09-03',
         'read_time' => '6 min',
         'excerpt' => 'O Banco Central alertou que o endividamento das famílias está no maior nível da série histórica. Entenda o que isso significa e como se proteger.',
-        'image' => '/assets/img/post-default.jpg',
+        'image' => '/assets/img/post-endividamento-familias-nivel-recorde-banco-central.jpg',
         'full' => true,
         'content' => '
 <p>O Comitê de Estabilidade Financeira (Comef) do Banco Central alertou que o endividamento das famílias brasileiras permanece em patamar historicamente alto, com o comprometimento de renda atingindo o maior nível da série histórica. O comunicado, divulgado em 2 de setembro, reforça um sinal de alerta que já vinha aparecendo em outros indicadores de crédito ao longo do ano.</p>
@@ -6804,7 +6804,7 @@ $posts = [
         'date' => '2026-09-03',
         'read_time' => '7 min',
         'excerpt' => 'Entenda a diferença entre SPC e Serasa, por que seu nome pode estar sujo em um e não no outro, e como consultar e negociar em cada um.',
-        'image' => '/assets/img/post-default.jpg',
+        'image' => '/assets/img/post-spc-serasa-qual-diferenca.jpg',
         'full' => true,
         'content' => '
 <p>SPC e Serasa costumam aparecer juntos em qualquer conversa sobre nome sujo, mas não são a mesma coisa — e entender a diferença ajuda a saber onde consultar e negociar quando o assunto é uma dívida em atraso.</p>
@@ -6895,7 +6895,7 @@ $posts = [
         'date' => '2026-09-03',
         'read_time' => '6 min',
         'excerpt' => 'O teto de financiamento do Move Brasil para taxistas e motoristas de app subiu de R$ 150 mil para R$ 200 mil. Veja as taxas e como funciona.',
-        'image' => '/assets/img/post-default.jpg',
+        'image' => '/assets/img/post-move-brasil-financiamento-taxista-motorista-app.jpg',
         'full' => true,
         'content' => '
 <p>O teto de financiamento do programa Move Brasil para taxistas e motoristas de aplicativo subiu de R$ 150 mil para R$ 200 mil, segundo autorização do Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) em conjunto com o Ministério da Fazenda. A mudança amplia o alcance de um programa que já vinha oferecendo crédito mais barato para quem trabalha dirigindo.</p>
@@ -6993,7 +6993,7 @@ $posts = [
         'date' => '2026-09-03',
         'read_time' => '7 min',
         'excerpt' => 'Entenda quem tem direito ao seguro-desemprego, quantas parcelas você pode receber e o passo a passo para solicitar o benefício.',
-        'image' => '/assets/img/post-default.jpg',
+        'image' => '/assets/img/post-seguro-desemprego-quem-tem-direito-como-solicitar.jpg',
         'full' => true,
         'content' => '
 <p>O seguro-desemprego é um benefício temporário pensado para dar um fôlego financeiro a quem perde o emprego sem ter culpa disso — mas as regras de quem tem direito, e por quanto tempo, ainda confundem muita gente na hora de precisar.</p>
@@ -7049,7 +7049,7 @@ $posts = [
         'date' => '2026-09-03',
         'read_time' => '7 min',
         'excerpt' => 'Entenda o que acontece se você não pagar a fatura do cartão de crédito, o cronograma de cobrança e como negociar antes que a dívida cresça.',
-        'image' => '/assets/img/post-default.jpg',
+        'image' => '/assets/img/post-nao-pagar-fatura-cartao-credito-o-que-acontece.jpg',
         'full' => true,
         'content' => '
 <p>Deixar de pagar a fatura do cartão de crédito, mesmo que pareça uma solução temporária para um mês difícil, tem um cronograma de consequências que vale conhecer antes de chegar lá. Entender o que acontece em cada etapa ajuda a agir a tempo, antes que a dívida saia do controle e se torne muito mais difícil de resolver do que seria no início do processo.</p>
@@ -7191,7 +7191,7 @@ $posts = [
         'date' => '2026-09-04',
         'read_time' => '7 min',
         'excerpt' => 'Entenda o que é marcação a mercado, por que seu Tesouro IPCA+ ou CDB pode aparecer no vermelho no app, e quando isso realmente importa.',
-        'image' => '/assets/img/post-default.jpg',
+        'image' => '/assets/img/post-o-que-e-marcacao-a-mercado.jpg',
         'full' => true,
         'content' => '
 <p>Abrir o aplicativo do banco ou da corretora e ver o Tesouro IPCA+ ou um CDB prefixado "no vermelho" — mesmo sem ter vendido nada — costuma assustar quem está começando a investir em renda fixa. Entender o que é marcação a mercado explica exatamente por que isso acontece, e por que, na maioria das vezes, não significa perda real de dinheiro.</p>

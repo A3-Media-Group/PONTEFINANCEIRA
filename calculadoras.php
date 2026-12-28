@@ -29,7 +29,7 @@ include __DIR__ . '/includes/header.php';
                     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v5M16 4v5"/></svg>
                 </div>
                 <h3>Calculadora FGTS</h3>
-                <p>Calcule seu saldo e saques do FGTS com facilidade, incluindo saque-aniversário e rescisão.</p>
+                <p>Calcule seu saldo e saques do FGTS com facilidade, incluindo multa rescisória.</p>
                 <a href="/calculadoras/fgts.php" class="btn btn-ghost">Calcular FGTS</a>
             </div>
             <div class="tool-card">
@@ -68,9 +68,9 @@ include __DIR__ . '/includes/header.php';
                 <div class="icon" aria-hidden="true">
                     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21C7 17 3 13.5 3 9.5A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9 3.5C21 13.5 17 17 12 21z"/></svg>
                 </div>
-                <h3>Simulador de Renegociação</h3>
-                <p>Compare propostas de acordo e veja qual realmente cabe no seu orçamento mensal.</p>
-                <a href="/simuladores-financeiros.php" class="btn btn-ghost">Simular Acordo</a>
+                <h3>Simulador de Financiamento</h3>
+                <p>Calcule a parcela mensal e o total de juros de um empréstimo ou financiamento.</p>
+                <a href="/simuladores-financeiros.php" class="btn btn-ghost">Simular Parcelas</a>
             </div>
         </div>
 

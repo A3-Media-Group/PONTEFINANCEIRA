@@ -53,7 +53,7 @@ include __DIR__ . '/includes/header.php';
                     <h3>Pronto para dar o primeiro passo?</h3>
                     <p>Simule sua dívida gratuitamente e veja o quanto pode economizar.</p>
                 </div>
-                <a href="/calculadoras.php" class="btn btn-light">Simular Dívida Grátis</a>
+                <a href="/calculadoras.php" class="btn btn-light">Ver Calculadoras</a>
             </div>
         </div>
     </div>

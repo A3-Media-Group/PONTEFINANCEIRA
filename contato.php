@@ -100,7 +100,7 @@ include __DIR__ . '/includes/header.php';
                     <div class="icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></div>
                     <div>
                         <h3>Publicidade ética</h3>
-                        <p>Apenas recomendamos parceiros de renegociação e fintechs de crédito devidamente regulamentados e autorizados pelo Banco Central do Brasil.</p>
+                        <p>Não indicamos empresas de crédito ou de renegociação. Antes de contratar, confira no Banco Central se a instituição é autorizada.</p>
                     </div>
                 </div>
                 <div class="contact-point">
