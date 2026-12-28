@@ -546,12 +546,12 @@
   //    divulgadas pelo Governo Federal / Receita Federal a cada ano.
   // ==========================================================
 
-  // --- Tabela progressiva do INSS (referência 2025) ---
+  // --- Tabela progressiva do INSS (referência 2026) ---
   const FAIXAS_INSS = [
-    { limite: 1518.00, aliquota: 0.075 },
-    { limite: 2793.88, aliquota: 0.09 },
-    { limite: 4190.83, aliquota: 0.12 },
-    { limite: 8157.41, aliquota: 0.14 }
+    { limite: 1621.00, aliquota: 0.075 },
+    { limite: 2902.84, aliquota: 0.09 },
+    { limite: 4354.27, aliquota: 0.12 },
+    { limite: 8475.55, aliquota: 0.14 }
   ];
 
   function calcularINSS(baseCalculo) {
@@ -572,24 +572,28 @@
     return arredondar(inss);
   }
 
-  // --- Tabela progressiva do IRRF (referência 2024/2025) ---
+  // --- Tabela progressiva do IRRF (referência 2026, com a redução da Lei 15.270/2025) ---
   const DEDUCAO_POR_DEPENDENTE = 189.59;
   const FAIXAS_IRRF = [
-    { limite: 2259.20, aliquota: 0,     deducao: 0 },
-    { limite: 2826.65, aliquota: 0.075, deducao: 169.44 },
-    { limite: 3751.05, aliquota: 0.15,  deducao: 381.44 },
-    { limite: 4664.68, aliquota: 0.225, deducao: 662.77 },
-    { limite: Infinity, aliquota: 0.275, deducao: 896.00 }
+    { limite: 2428.80, aliquota: 0,     deducao: 0 },
+    { limite: 2826.65, aliquota: 0.075, deducao: 182.16 },
+    { limite: 3751.05, aliquota: 0.15,  deducao: 394.16 },
+    { limite: 4664.68, aliquota: 0.225, deducao: 675.49 },
+    { limite: Infinity, aliquota: 0.275, deducao: 908.73 }
   ];
 
   function calcularIRRF(rendimentoBruto, inssDoRendimento, dependentes) {
-    const baseCalculo = rendimentoBruto - inssDoRendimento - (DEDUCAO_POR_DEPENDENTE * dependentes);
+    // Vale o maior entre as deduções legais e o desconto simplificado (R$ 607,20)
+    const baseCalculo = rendimentoBruto - Math.max(inssDoRendimento + (DEDUCAO_POR_DEPENDENTE * dependentes), 607.20);
     if (baseCalculo <= 0) return 0;
     for (let i = 0; i < FAIXAS_IRRF.length; i++) {
       const faixa = FAIXAS_IRRF[i];
       if (baseCalculo <= faixa.limite) {
-        const imposto = (baseCalculo * faixa.aliquota) - faixa.deducao;
-        return arredondar(Math.max(imposto, 0));
+        let imposto = Math.max((baseCalculo * faixa.aliquota) - faixa.deducao, 0);
+        // Redução da Lei 15.270/2025: zera até R$ 5.000 e diminui até R$ 7.350
+        if (rendimentoBruto <= 5000) imposto = 0;
+        else if (rendimentoBruto <= 7350) imposto = Math.max(imposto - (978.62 - 0.133145 * rendimentoBruto), 0);
+        return arredondar(imposto);
       }
     }
     return 0;

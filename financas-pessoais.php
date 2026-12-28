@@ -6,9 +6,10 @@ $busca = isset($_GET['busca']) ? trim(strip_tags($_GET['busca'])) : '';
 $busca = mb_substr($busca, 0, 80);
 
 if ($busca !== '') {
-    $needle = mb_strtolower($busca);
-    $filtered_posts = array_values(array_filter($posts, function ($p) use ($needle) {
-        $haystack = mb_strtolower($p['title'] . ' ' . $p['excerpt'] . ' ' . implode(' ', $p['category']) . ' ' . $p['tags']);
+    $semAcento = function ($t) { return strtr(mb_strtolower($t), ['á'=>'a','à'=>'a','â'=>'a','ã'=>'a','é'=>'e','ê'=>'e','í'=>'i','ó'=>'o','ô'=>'o','õ'=>'o','ú'=>'u','ç'=>'c']); };
+    $needle = $semAcento($busca);
+    $filtered_posts = array_values(array_filter($posts, function ($p) use ($needle, $semAcento) {
+        $haystack = $semAcento($p['title'] . ' ' . $p['excerpt'] . ' ' . implode(' ', $p['category']) . ' ' . $p['tags']);
         return mb_strpos($haystack, $needle) !== false;
     }));
 } else {

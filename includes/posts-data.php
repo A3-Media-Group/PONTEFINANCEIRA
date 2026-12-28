@@ -142,14 +142,15 @@ $posts = [
 
     [
         'slug' => 'tesouro-selic-ou-poupanca-2026',
-        'title' => 'Poupança ou Tesouro Selic: Qual Rende Mais com a Selic em 14%?',
+        'title' => 'Poupança ou Tesouro Selic: Qual Rende Mais com a Selic em 13,75%?',
         'category' => ['Educação', 'Finanças'],
         'date' => '2026-08-16',
         'read_time' => '5 min',
-        'excerpt' => 'Com a Selic em 14% ao ano, veja se poupança ou Tesouro Selic rende mais e qual escolher para sua reserva de emergência em 2026.',
+        'excerpt' => 'Com a Selic em 13,75% ao ano, veja se poupança ou Tesouro Selic rende mais e qual escolher para sua reserva de emergência em 2026.',
         'image' => '/assets/img/post-tesouro-selic-poupanca.jpg',
         'full' => true,
         'content' => '
+<div class="callout"><p><strong>Atualização em 28/12/2026:</strong> A Selic está em <strong>13,75% ao ano</strong> (decisão do Copom de 9/12/2026). A comparação abaixo foi escrita em agosto, com a taxa em 14%, e a lógica continua valendo.</p></div>
 <p>Com o Copom reduzindo a Selic para 14% ao ano em agosto de 2026, quem tem dinheiro parado começou a se perguntar: poupança ou Tesouro Selic, o que rende mais agora? A resposta impacta diretamente sua reserva de emergência e o planejamento financeiro do restante do ano.</p>
 
 <h2>O Que Mudou com o Corte da Selic para 14%</h2>
@@ -157,11 +158,11 @@ $posts = [
 <p>De acordo com o boletim Focus de 10 de agosto de 2026, o mercado financeiro projeta a Selic encerrando o ano em 13,75%, com a próxima decisão do Copom marcada para 15 e 16 de setembro.</p>
 
 <h2>Como Funciona o Rendimento da Poupança</h2>
-<p>A regra da poupança não muda com pequenas oscilações da Selic, mas o patamar da taxa básica define o cálculo. Sempre que a Selic está acima de 8,5% ao ano — como é o caso agora, a 14% — a poupança rende 0,5% ao mês mais a Taxa Referencial (TR), o que equivale a cerca de 6,17% ao ano sem contar a TR.</p>
+<p>A regra da poupança não muda com pequenas oscilações da Selic, mas o patamar da taxa básica define o cálculo. Sempre que a Selic está acima de 8,5% ao ano — como é o caso agora — a poupança rende 0,5% ao mês mais a Taxa Referencial (TR), o que equivale a cerca de 6,17% ao ano sem contar a TR.</p>
 <p>Ou seja, mesmo com a Selic em dois dígitos, a poupança segue travada nesse teto. É justamente essa trava que abre espaço de vantagem para o Tesouro Selic.</p>
 
 <h2>Como Funciona o Tesouro Selic</h2>
-<p>O Tesouro Selic é um título público pós-fixado que acompanha de perto a variação da taxa básica de juros. Diferentemente da poupança, ele não tem teto: quanto maior a Selic, maior a rentabilidade bruta do título, hoje próxima dos 14% ao ano.</p>
+<p>O Tesouro Selic é um título público pós-fixado que acompanha de perto a variação da taxa básica de juros. Diferentemente da poupança, ele não tem teto: quanto maior a Selic, maior a rentabilidade bruta do título, hoje próxima dos 13,75% ao ano.</p>
 <p>O investimento é considerado um dos mais seguros do país, garantido pelo Tesouro Nacional, e pode ser resgatado a qualquer momento — o que o torna, ao lado da poupança, uma das opções mais usadas para reserva de emergência.</p>
 
 <h3>Impostos e Taxas: A Diferença Que Pesa no Bolso</h3>
@@ -182,7 +183,7 @@ $posts = [
 <p>O processo é simples: abra conta em uma corretora habilitada, transfira os recursos e compre o título diretamente pelo Tesouro Direto, com aplicações a partir de valores baixos. Quem está começando agora também pode conferir nosso guia completo sobre <a href="/artigo/como-comecar-a-investir">como começar a investir</a> para entender os passos anteriores, como montar a reserva de emergência e definir objetivos financeiros.</p>
 
 <h2>Conclusão</h2>
-<p>Com a Selic em 14% ao ano, o Tesouro Selic leva vantagem sobre a poupança na maioria dos cenários, principalmente para quem pode manter o dinheiro aplicado por alguns meses. A poupança ainda tem seu espaço — simplicidade e isenção de IR —, mas migrar parte da reserva para o título público costuma exigir bem menos esforço do que parece.</p>
+<p>Com a Selic em 13,75% ao ano, o Tesouro Selic leva vantagem sobre a poupança na maioria dos cenários, principalmente para quem pode manter o dinheiro aplicado por alguns meses. A poupança ainda tem seu espaço — simplicidade e isenção de IR —, mas migrar parte da reserva para o título público costuma exigir bem menos esforço do que parece.</p>
 
 <div class="callout">
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Rentabilidades passadas não garantem resultados futuros, e a escolha entre poupança, Tesouro Selic e CDB deve considerar seu perfil, prazo e objetivos financeiros.</p>
@@ -559,23 +560,15 @@ $posts = [
 
     [
         'slug' => 'salario-minimo-2027',
-        'title' => 'Salário Mínimo 2027: Governo Projeta Valor de R$ 1.741',
+        'title' => 'Salário Mínimo 2027: Decreto Fixa R$ 1.743',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-08-17',
         'read_time' => '4 min',
-        'excerpt' => 'Governo revisou a projeção do salário mínimo 2027 para R$ 1.741. Entenda o cálculo, o que ainda pode mudar e o impacto em benefícios.',
+        'excerpt' => 'O salário mínimo de 2027 foi fixado em R$ 1.743 a partir de 1º de janeiro. Entenda o cálculo e o impacto em benefícios.',
         'image' => '/assets/img/post-salario-minimo-2027.jpg',
         'full' => true,
         'content' => '
-<p>O salário mínimo 2027 teve sua projeção revisada pelo governo federal para R$ 1.741, valor R$ 24 acima da estimativa anterior de R$ 1.717, divulgada em abril. A mudança consta do projeto de Orçamento que precisa ser enviado ao Congresso até 31 de agosto de 2026, e já movimenta quem depende do piso nacional para planejar o próximo ano.</p>
-
-<h2>Por Que o Valor Mudou</h2>
-<p>Segundo o Infomoney, a revisão para cima decorre principalmente da expectativa de inflação mais alta até o fim de 2026. Como a política de valorização do salário mínimo considera a inflação acumulada até novembro somada ao crescimento do PIB de dois anos antes, qualquer variação nesses indicadores altera a projeção — e é exatamente isso que aconteceu entre abril e agosto.</p>
-<p>Se confirmado, o valor de R$ 1.741 representa um aumento de 7,4% frente aos atuais R$ 1.621 pagos em 2026.</p>
-
-<h2>O Valor Ainda Pode Mudar</h2>
-<p>É importante entender que R$ 1.741 é uma projeção, não um valor fechado. A cifra definitiva só é confirmada depois da divulgação do Índice Nacional de Preços ao Consumidor (INPC) de novembro de 2026, que entra na fórmula de cálculo do reajuste. Até lá, tanto o INPC quanto o crescimento do PIB usado na conta podem sofrer ajustes, elevando ou reduzindo ligeiramente o valor final.</p>
-<p>O novo salário mínimo, seja qual for o número final, começa a valer em 1º de janeiro de 2027.</p>
+<p>O salário mínimo de 2027 é de <strong>R$ 1.743</strong> por mês, a partir de 1º de janeiro, conforme o <a href="https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm" target="_blank" rel="noopener">Decreto nº 13.219/2026</a>. São R$ 122 a mais que os R$ 1.621 de 2026, um reajuste de 7,53%.</p>
 
 <h2>Como Funciona a Fórmula de Reajuste</h2>
 <p>Desde a retomada da política de valorização do salário mínimo, o cálculo soma dois componentes:</p>
@@ -594,20 +587,18 @@ $posts = [
     <li>Piso de contribuição do INSS para autônomos e MEIs;</li>
     <li>Diversas categorias que usam o mínimo como referência em convenções coletivas.</li>
 </ul>
-<p>Ou seja, o impacto de um aumento de 7,4% se espalha por boa parte do orçamento público e por milhões de famílias que dependem de algum desses benefícios.</p>
+<p>Ou seja, o impacto de um aumento de 7,53% se espalha por boa parte do orçamento público e por milhões de famílias que dependem de algum desses benefícios.</p>
 
 <h2>Como se Planejar Para o Novo Valor</h2>
-<p>Enquanto o número definitivo não sai, já dá para começar a organizar o orçamento considerando a faixa projetada. Quem vive próximo do salário mínimo costuma sentir mais o impacto da inflação no dia a dia — nosso guia sobre <a href="/artigo/dinheiro-durar-ate-fim-do-mes">como fazer o dinheiro durar até o fim do mês</a> traz estratégias práticas para equilibrar as contas mesmo com reajustes que demoram a chegar.</p>
-<p>Se você é aposentado, recebe BPC ou seguro-desemprego, vale simular como o novo piso pode afetar sua renda mensal e ajustar o planejamento com antecedência, em vez de esperar o valor sair definitivamente em dezembro.</p>
+<p>Com o valor definido, vale refazer o orçamento de janeiro. Nosso guia sobre <a href="/artigo/dinheiro-durar-ate-fim-do-mes">como fazer o dinheiro durar até o fim do mês</a> ajuda a equilibrar as contas.</p>
 
 <div class="callout">
-    <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. O valor de R$ 1.741 é uma projeção do governo e pode ser alterado até a confirmação oficial, prevista para depois da divulgação do INPC de novembro de 2026.</p>
+    <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional.</p>
 </div>
 
 <h2>Fontes</h2>
 <ul>
-    <li>InfoMoney — <a href="https://www.infomoney.com.br/politica/inflacao-maior-leva-governo-a-projetar-salario-minimo-de-r-1-741-em-2027/" target="_blank" rel="noopener">Inflação maior leva governo a projetar salário mínimo de R$ 1.741 em 2027</a></li>
-    <li>InfoMoney — <a href="https://www.infomoney.com.br/economia/governo-trabalha-com-salario-minimo-de-r-1-717-em-2027-entenda/" target="_blank" rel="noopener">Governo trabalha com salário mínimo de R$ 1.717 em 2027; entenda</a> (projeção anterior, para comparação)</li>
+    <li>Presidência da República — <a href="https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm" target="_blank" rel="noopener">Decreto nº 13.219/2026</a></li>
 </ul>
 
 <p>Quer organizar seu orçamento considerando os próximos reajustes? Use nossas <a href="/calculadoras.php">calculadoras gratuitas</a> para planejar suas contas com mais previsibilidade.</p>
@@ -1194,7 +1185,7 @@ $posts = [
 </ul>
 
 <h2>Por Que os Pequenos Negócios Devem Mais</h2>
-<p>O estudo aponta várias causas para esse cenário, além dos juros altos do país (com a Selic em 14% ao ano):</p>
+<p>O estudo aponta várias causas para esse cenário, além dos juros altos do país (com a Selic em 13,75% ao ano):</p>
 <ul>
     <li><strong>Mudança contábil regulatória:</strong> a Resolução CMN nº 4.966, que alterou o critério de "perda incorrida" para "perda esperada" no balanço dos bancos, é responsável por cerca de 70% do aumento registrado na inadimplência — ou seja, parte do salto é um efeito estatístico, não necessariamente um agravamento real da situação das empresas;</li>
     <li><strong>Falta de profissionalização:</strong> muitos pequenos negócios ainda não têm uma gestão financeira estruturada;</li>
@@ -3947,7 +3938,7 @@ $posts = [
 
 <h2>CDI x Selic: Qual a Diferença</h2>
 <p>É comum confundir CDI com <a href="/artigo/taxa-selic">taxa Selic</a>, já que as duas andam praticamente juntas. Mas são coisas diferentes: a Selic é a taxa básica de juros da economia, definida pelo Copom (Comitê de Política Monetária do Banco Central) a cada 45 dias, e serve de referência para toda a economia. Já o CDI é uma taxa de mercado, resultado das negociações reais entre bancos — mas como essas negociações são fortemente influenciadas pela Selic, o CDI costuma ficar bem próximo dela, geralmente um pouco abaixo.</p>
-<p>Na prática, quando o noticiário fala que a Selic está em 14% ao ano, o CDI tende a girar perto de 13,65% ao ano — a diferença é pequena, mas existe.</p>
+<p>Na prática, quando o noticiário fala que a Selic está em 13,75% ao ano, o CDI tende a girar um pouco abaixo disso, perto de 13,65% ao ano — a diferença é pequena, mas existe.</p>
 
 <h2>Por Que os Investimentos Usam "% do CDI"</h2>
 <p>Bancos e corretoras costumam anunciar a rentabilidade de CDBs e fundos como um percentual do CDI, porque essa taxa funciona como referência de mercado para renda fixa. Alguns exemplos práticos:</p>
@@ -6139,7 +6130,7 @@ $posts = [
 <p>Para quem organiza o orçamento doméstico, o efeito prático de um mês de deflação também costuma ser mais discreto do que a manchete sugere: ele ajuda a segurar o custo de vida, mas dificilmente reverte, sozinho, o efeito acumulado de meses anteriores de alta nos mesmos itens. O ganho real tende a aparecer de forma mais consistente quando vários meses seguidos confirmam a mesma tendência de queda, e não apenas em um resultado isolado.</p>
 
 <h2>O Que Isso Tem a Ver com os Seus Juros</h2>
-<p>A trajetória da inflação é um dos principais fatores que o Banco Central observa para decidir os próximos passos da Selic, hoje em 14% ao ano. Uma inflação surpreendendo para baixo, de forma consistente ao longo de vários meses, tende a abrir espaço para cortes futuros na taxa básica — mas o Copom costuma agir com cautela diante de um único resultado mensal, especialmente quando ele vem concentrado em itens mais voláteis como neste caso. Vale acompanhar como esse número se reflete nas próximas edições do <a href="/artigo/boletim-focus-pib-2026-cai-195-o-que-muda">Boletim Focus</a>, que reúne as projeções do mercado para a inflação e para os juros nos próximos meses.</p>
+<p>A trajetória da inflação é um dos principais fatores que o Banco Central observa para decidir os próximos passos da Selic, hoje em 13,75% ao ano. Uma inflação surpreendendo para baixo, de forma consistente ao longo de vários meses, tende a abrir espaço para cortes futuros na taxa básica — mas o Copom costuma agir com cautela diante de um único resultado mensal, especialmente quando ele vem concentrado em itens mais voláteis como neste caso. Vale acompanhar como esse número se reflete nas próximas edições do <a href="/artigo/boletim-focus-pib-2026-cai-195-o-que-muda">Boletim Focus</a>, que reúne as projeções do mercado para a inflação e para os juros nos próximos meses.</p>
 
 <h2>O Que Fazer Com Essa Informação</h2>
 <p>Se a inflação realmente estiver perdendo força de forma consistente, isso tende a favorecer, no médio prazo, quem tem títulos prefixados ou parte da carteira em renda fixa com taxa de juros travada — o retorno real dessas aplicações melhora quando a inflação futura vem menor do que o esperado na hora da compra. Já quem está começando a investir agora e ainda não decidiu entre os tipos de título disponíveis pode aproveitar para entender melhor as opções no nosso guia sobre <a href="/artigo/como-comecar-a-investir">como começar a investir</a>. Independentemente do cenário de inflação, o primeiro passo continua sendo o mesmo: manter uma <a href="/artigo/reserva-de-emergencia-quanto-guardar">reserva de emergência</a> bem definida antes de se preocupar com o restante da carteira.</p>
@@ -6169,6 +6160,7 @@ $posts = [
         'image' => '/assets/img/post-orcamento-2027-salario-minimo-1741-superavit-primario.jpg',
         'full' => true,
         'content' => '
+<div class="callout"><p><strong>Atualização em 28/12/2026:</strong> o valor deixou de ser projeção. O salário mínimo de 2027 foi fixado em <strong>R$ 1.743</strong> pelo <a href="https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm" target="_blank" rel="noopener">Decreto nº 13.219/2026</a>. O texto abaixo registra a proposta de orçamento enviada em agosto.</p></div>
 <p>O governo federal enviou ao Congresso o projeto de orçamento de 2027 projetando o salário mínimo em R$ 1.741 — um número que afeta diretamente milhões de trabalhadores, aposentados e beneficiários do INSS. A proposta também traz uma meta de superávit primário ajustado de R$ 18,6 bilhões, o primeiro resultado positivo em cinco anos nessa conta específica, segundo o InfoMoney.</p>
 
 <h2>O Que Muda no Salário Mínimo</h2>
@@ -7392,7 +7384,7 @@ $posts = [
 
     [
         'slug' => 'copom-setembro-2026-decisao-selic-o-que-esperar',
-        'title' => 'Copom se Reúne em Setembro Para Decidir a Selic: O Que Esperar Para Seu Bolso',
+        'title' => 'Copom de Setembro e a Selic: o Que Se Esperava Antes da Reunião',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-09-12',
         'read_time' => '5 min',
@@ -7400,6 +7392,7 @@ $posts = [
         'image' => '/assets/img/post-copom-setembro-2026-decisao-selic-o-que-esperar.jpg',
         'full' => true,
         'content' => '
+<div class="callout"><p><strong>Atualização em 28/12/2026:</strong> esta reunião já aconteceu. A Selic está em <strong>13,75% ao ano</strong> (decisão do Copom de 9/12/2026). O texto abaixo é o que se esperava antes dela.</p></div>
 <p>O Copom setembro 2026 é um dos eventos mais aguardados do mês pelo mercado financeiro: nos dias 15 e 16, o Comitê de Política Monetária do Banco Central se reúne para decidir se dá continuidade ao ciclo de corte da taxa Selic, hoje em 14% ao ano. A decisão é divulgada na noite do segundo dia e afeta diretamente o custo do crédito, o rendimento da poupança e do Tesouro Direto para milhões de brasileiros.</p>
 
 <h2>O Que o Mercado Espera Para Essa Reunião</h2>

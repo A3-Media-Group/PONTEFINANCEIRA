@@ -713,7 +713,7 @@
     var rendimentoBruto = montante - valor;
 
     // IR regressivo (tabela padrão de renda fixa no Brasil)
-    var dias = prazoMeses * 30;
+    var dias = Math.round(prazoMeses * 365 / 12);
     var aliquota;
     var faixaTexto;
     if (dias <= 180) { aliquota = 0.225; faixaTexto = '22,5% (até 180 dias)'; }
