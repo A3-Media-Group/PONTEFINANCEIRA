@@ -87,6 +87,9 @@ echo json_encode($organization_schema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_U
 <?php if (!empty($faq_json)): ?>
 <script type="application/ld+json"><?php echo $faq_json; ?></script>
 <?php endif; ?>
+<meta name="google-adsense-account" content="ca-pub-8324665263541302">
+<script>(window.adsbygoogle=window.adsbygoogle||[]).requestNonPersonalizedAds=1;try{if(localStorage.getItem('pf_cookie_consent')==='accepted')window.adsbygoogle.requestNonPersonalizedAds=0;}catch(e){}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8324665263541302" crossorigin="anonymous"></script>
 </head>
 <body class="<?php echo htmlspecialchars($body_class); ?>">
 

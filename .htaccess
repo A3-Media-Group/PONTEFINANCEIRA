@@ -46,3 +46,8 @@ ErrorDocument 404 /404.php
     ExpiresByType text/css "access plus 1 week"
     ExpiresByType application/javascript "access plus 1 week"
 </IfModule>
+
+# Documentos internos fora da web
+<FilesMatch "\.md$">
+    Require all denied
+</FilesMatch>

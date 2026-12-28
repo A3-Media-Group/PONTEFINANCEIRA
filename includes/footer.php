@@ -14,7 +14,7 @@
             <h3>Portal</h3>
             <ul>
                 <?php foreach ($GLOBALS['main_menu'] as $label => $href): ?>
-                    <li><a href="<?php echo $href; ?>"><?php echo strtoupper($label); ?></a></li>
+                    <li><a href="<?php echo $href; ?>"><?php echo mb_strtoupper($label, 'UTF-8'); ?></a></li>
                 <?php endforeach; ?>
             </ul>
         </div>
@@ -44,8 +44,9 @@
 
 <div id="cookieBanner" class="cookie-banner" hidden>
     <div class="cookie-banner-inner">
-        <p>Usamos cookies para melhorar sua experiência e exibir anúncios. Ao continuar navegando, você concorda com nossa <a href="/politica-privacidade.php">Política de Privacidade</a>.</p>
-        <button type="button" id="cookieBannerAccept" class="btn btn-primary">Entendi</button>
+        <p>Usamos cookies para melhorar sua experiência e exibir anúncios. Você escolhe: aceitar ou recusar anúncios personalizados. Saiba mais na <a href="/politica-privacidade.php">Política de Privacidade</a>.</p>
+        <button type="button" id="cookieBannerAccept" class="btn btn-primary">Aceitar</button>
+        <button type="button" id="cookieBannerReject" class="btn btn-primary">Recusar</button>
     </div>
 </div>
 
@@ -54,7 +55,8 @@
 (function () {
     var STORAGE_KEY = 'pf_cookie_consent';
     try {
-        if (localStorage.getItem(STORAGE_KEY) === 'accepted') return;
+        var choice = localStorage.getItem(STORAGE_KEY);
+        if (choice === 'accepted' || choice === 'rejected') return;
     } catch (e) {
         return; // localStorage indisponível (ex.: modo privado restrito) — não exibe o banner
     }
@@ -64,6 +66,11 @@
     banner.hidden = false;
     acceptBtn.addEventListener('click', function () {
         try { localStorage.setItem(STORAGE_KEY, 'accepted'); } catch (e) {}
+        banner.hidden = true;
+    });
+    var rejectBtn = document.getElementById('cookieBannerReject');
+    if (rejectBtn) rejectBtn.addEventListener('click', function () {
+        try { localStorage.setItem(STORAGE_KEY, 'rejected'); } catch (e) {}
         banner.hidden = true;
     });
 })();
