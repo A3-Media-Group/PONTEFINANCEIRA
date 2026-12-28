@@ -307,7 +307,7 @@ $posts = [
     <li>InfoMoney — <a href="https://www.infomoney.com.br/mercados/executivos-de-bancoes-brasileiros-nao-veem-fim-para-inadimplencia-recorde-em-2026/" target="_blank" rel="noopener">Executivos de bancões brasileiros não veem fim para inadimplência recorde em 2026</a></li>
 </ul>
 
-<p>Quer organizar suas dívidas e planejar a quitação? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar suas dívidas e planejar a quitação? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'como saber se meu nome está sujo, consultar nome sujo grátis, inadimplência no brasil 2026, negociar dívidas atrasadas, score de crédito',
         'faq' => [
@@ -523,7 +523,7 @@ $posts = [
     <li>InfoMoney — <a href="https://www.infomoney.com.br/minhas-financas/med-2-0-passa-a-ser-obrigatorio-em-todas-as-plataformas-que-oferecem-pix/" target="_blank" rel="noopener">MED 2.0 passa a ser obrigatório em todas as plataformas que oferecem Pix</a></li>
 </ul>
 
-<p>Quer organizar melhor suas finanças e reduzir a exposição a imprevistos? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar melhor suas finanças e reduzir a exposição a imprevistos? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'golpe do pix como recuperar dinheiro, med mecanismo especial de devolução, alerta de golpe pix banco central, pix mais seguro 2026',
     ],
@@ -571,7 +571,7 @@ $posts = [
     <li>Presidência da República — <a href="https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm" target="_blank" rel="noopener">Decreto nº 13.219/2026</a></li>
 </ul>
 
-<p>Quer organizar seu orçamento considerando os próximos reajustes? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar seu orçamento considerando os próximos reajustes? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'salário mínimo 2027, novo salário mínimo valor, aumento salário mínimo 2027, quanto vai ser o salário mínimo em 2027',
     ],
@@ -638,7 +638,7 @@ $posts = [
     <li>Serasa — <a href="https://www.serasa.com.br/blog/calendario-bolsa-familia-agosto/" target="_blank" rel="noopener">Calendário Bolsa Família de agosto: veja as datas de pagamento pelo NIS</a></li>
 </ul>
 
-<p>Quer organizar melhor o orçamento do mês com o valor do benefício? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar melhor o orçamento do mês com o valor do benefício? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'calendário bolsa família agosto 2026, bolsa família nis final, quando cai o bolsa família, valor bolsa família 2026',
     ],
@@ -706,7 +706,7 @@ $posts = [
     <li>Serasa — <a href="https://www.serasa.com.br/imprensa/10-anos-do-mapa-de-inadimplencia/" target="_blank" rel="noopener">Mapa da Inadimplência: 83,9 milhões de brasileiros negativados em julho de 2026</a></li>
 </ul>
 
-<p>Já sabe seu score e quer organizar as finanças para mantê-lo em alta? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Já sabe seu score e quer organizar as finanças para mantê-lo em alta? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'como aumentar o score de crédito, score de crédito serasa, score de 0 a 1000, consultar score grátis',
     ],
@@ -804,7 +804,7 @@ $posts = [
     <li>InfoMoney — <a href="https://www.infomoney.com.br/minhas-financas/seguro-de-carro-pode-ficar-r-900-mais-barato-para-motorista-de-menor-risco/" target="_blank" rel="noopener">Seguro de carro pode ficar R$ 900 mais barato para motorista de menor risco</a></li>
 </ul>
 
-<p>Quer organizar o orçamento para caber seguro, IPVA e outras despesas do carro sem sustos? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar o orçamento para caber seguro, IPVA e outras despesas do carro sem sustos? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'seguro de carro mais barato, desconto seguro auto motorista de menor risco, como reduzir o valor do seguro do carro, sinistralidade seguro auto',
     ],
@@ -904,7 +904,7 @@ $posts = [
     <li>InfoMoney — <a href="https://www.infomoney.com.br/minhas-financas/stf-proibe-prefeituras-de-cobrarem-aliquotas-maiores-de-iptu-por-tamanho-do-imovel/" target="_blank" rel="noopener">STF proíbe prefeituras de cobrarem alíquotas maiores de IPTU por tamanho do imóvel</a></li>
 </ul>
 
-<p>Quer organizar o orçamento considerando IPTU, financiamento e demais custos do seu imóvel? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar o orçamento considerando IPTU, financiamento e demais custos do seu imóvel? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'iptu por tamanho do imóvel, restituição de iptu pago a mais, stf decisão iptu 2026, alíquota de iptu por metro quadrado',
     ],
@@ -963,7 +963,7 @@ $posts = [
     <li>InfoMoney — <a href="https://www.infomoney.com.br/minhas-financas/mensalidade-escolar-pode-subir-entre-7-e-11-diz-pesquisa-veja-dicas-para-negociar/" target="_blank" rel="noopener">Mensalidade escolar pode subir entre 7% e 11%, diz pesquisa. Veja dicas para negociar</a></li>
 </ul>
 
-<p>Quer organizar o orçamento familiar antes do reajuste chegar? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar o orçamento familiar antes do reajuste chegar? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'como negociar mensalidade escolar, reajuste mensalidade escolar 2027, desconto mensalidade escolar, aumento mensalidade escola particular',
     ],
@@ -1190,7 +1190,7 @@ $posts = [
     <li>Safegold — estudo "Crédito estressado: quem compra, quem vende e quem deve" (2026)</li>
 </ul>
 
-<p>Quer organizar o fluxo de caixa do seu negócio e planejar o próximo crédito com mais segurança? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar o fluxo de caixa do seu negócio e planejar o próximo crédito com mais segurança? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'taxa de juros do crédito para pequenas empresas, inadimplência pmes 2026, cet custo efetivo total empresa, gestão financeira para microempreendedor',
     ],
@@ -1444,7 +1444,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Cada situação financeira é única — os passos aqui são um ponto de partida, não uma fórmula garantida para todos os casos.</p>
 </div>
 
-<p>Quer simular diferentes cenários de orçamento? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer simular diferentes cenários de orçamento? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'como fazer o dinheiro durar até o fim do mês, controle de gastos mensais, planilha de orçamento, dicas para economizar dinheiro',
     ],
@@ -1501,7 +1501,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Condições de negociação variam por instituição e por dívida — avalie sempre sua capacidade real de pagamento antes de fechar qualquer acordo.</p>
 </div>
 
-<p>Quer simular quanto cabe no seu orçamento antes de negociar? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer simular quanto cabe no seu orçamento antes de negociar? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'como negociar dívida com banco, negociação de dívidas bancárias, assessoria de cobrança, desconto para pagamento à vista',
     ],
@@ -1547,7 +1547,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. O método mais adequado depende do seu perfil financeiro e emocional — não existe uma fórmula única que funcione igualmente bem para todos.</p>
 </div>
 
-<p>Quer organizar suas dívidas antes de aplicar o método? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar suas dívidas antes de aplicar o método? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'método bola de neve dívidas, como quitar dívidas, método avalanche vs bola de neve, estratégia para sair das dívidas',
     ],
@@ -1715,7 +1715,7 @@ $posts = [
     <li><a href="https://investnews.com.br/financas/dinheiro-esquecido-desentola-resgate-fgts/amp/" target="_blank" rel="noopener">InvestNews: dinheiro esquecido e o Desenrola 2.0</a></li>
 </ul>
 
-<p>Quer organizar o que fazer com um dinheiro extra encontrado? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar o que fazer com um dinheiro extra encontrado? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'dinheiro esquecido no banco, valores a receber banco central, consultar recursos esquecidos, resgate de dinheiro esquecido',
     ],
@@ -1765,7 +1765,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Cada situação financeira é única — os passos aqui são um ponto de partida para organizar o essencial, não uma solução definitiva para problemas financeiros estruturais.</p>
 </div>
 
-<p>Quer organizar seu orçamento essencial com mais clareza? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar seu orçamento essencial com mais clareza? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'orçamento de sobrevivência, como cortar gastos em crise financeira, priorizar contas essenciais, orçamento apertado',
     ],
@@ -1814,7 +1814,7 @@ $posts = [
     <li><a href="https://exame.com/brasil/novas-regras-do-vale-alimentacao-e-refeicao-comecam-hoje-cartao-funcionara-em-qualquer-maquininha/" target="_blank" rel="noopener">Exame: novas regras do VA e VR começam a valer</a></li>
 </ul>
 
-<p>Quer organizar melhor seu orçamento mensal considerando os benefícios que você recebe? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar melhor seu orçamento mensal considerando os benefícios que você recebe? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'nova lei vale-alimentação, interoperabilidade vale-refeição, vale-refeição em qualquer estabelecimento, taxas vale-alimentação comércio',
     ],
@@ -1853,7 +1853,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Valores e regras de vale-refeição variam conforme a política de cada empresa — consulte o RH para informações específicas do seu benefício.</p>
 </div>
 
-<p>Quer organizar seu orçamento mensal considerando gastos com alimentação? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar seu orçamento mensal considerando gastos com alimentação? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'vale-refeição acabando antes do mês, como fazer o vr durar mais, saldo vale-refeição, orçamento alimentação',
     ],
@@ -1939,7 +1939,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional e não substitui acompanhamento psicológico profissional. Se o estresse financeiro estiver afetando significativamente sua saúde mental, considere buscar apoio especializado.</p>
 </div>
 
-<p>Quer dar o primeiro passo organizando suas dívidas? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer dar o primeiro passo organizando suas dívidas? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'estresse financeiro, ansiedade com dinheiro, saúde mental e finanças, como parar de se preocupar com dinheiro',
     ],
@@ -2073,7 +2073,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Ferramentas e práticas de gestão financeira devem ser avaliadas conforme a realidade específica de cada negócio.</p>
 </div>
 
-<p>Quer organizar o fluxo de caixa do seu negócio? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar o fluxo de caixa do seu negócio? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'gestão financeira corporativa, tecnologia em finanças empresariais, ia na gestão financeira, esg e crédito empresarial',
     ],
@@ -2170,7 +2170,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Condições de crédito para autônomos variam entre instituições — compare sempre propostas antes de contratar qualquer linha de crédito.</p>
 </div>
 
-<p>Quer simular quanto cabe no seu orçamento considerando renda variável? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer simular quanto cabe no seu orçamento considerando renda variável? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'crédito para motorista de aplicativo, comprovar renda autônomo, mei para motorista de app, crédito para autônomos',
     ],
@@ -2209,7 +2209,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Taxas de juros de crédito sem garantia variam entre instituições — evite recorrer a essas linhas como solução recorrente para o orçamento mensal.</p>
 </div>
 
-<p>Quer organizar suas dívidas e reduzir a exposição a juros altos? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar suas dívidas e reduzir a exposição a juros altos? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'perigo do rotativo do cartão, dívidas sem garantia, juros do cartão de crédito, banco central alerta endividamento',
     ],
@@ -2298,7 +2298,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. O uso do cartão de crédito exige disciplina — se você tem dificuldade de controlar gastos com cartão, considere usar débito até reorganizar o orçamento.</p>
 </div>
 
-<p>Quer organizar seus gastos mensais, incluindo os do cartão de crédito? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar seus gastos mensais, incluindo os do cartão de crédito? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'gestão de despesas cartão de crédito, controlar gastos no cartão, como usar cartão de crédito sem se endividar, fatura do cartão de crédito',
     ],
@@ -2438,7 +2438,7 @@ $posts = [
     <li><a href="https://www25.senado.leg.br/web/atividade/materias/-/materia/171326" target="_blank" rel="noopener">Senado: tramitação do PL 2.979/2023</a></li>
 </ul>
 
-<p>Quer reforçar a educação financeira da sua família com ferramentas práticas? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer reforçar a educação financeira da sua família com ferramentas práticas? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'educação financeira nas escolas, lei educação financeira obrigatória, ensinar finanças para crianças, projeto de lei 2979/2023',
     ],
@@ -2477,7 +2477,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Condições, prazos e disponibilidade de programas de renegociação como o Desenrola Brasil variam e podem não estar mais ativos — confirme sempre a situação atual em canais oficiais do governo ou da Serasa.</p>
 </div>
 
-<p>Quer organizar suas dívidas e planejar a quitação? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar suas dívidas e planejar a quitação? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'o que foi o desenrola brasil, programa de renegociação de dívidas, como limpar o nome com desconto, mutirão de negociação',
     ],
@@ -2521,7 +2521,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Regras de licença-maternidade e salário-maternidade podem variar conforme o vínculo empregatício — consulte o RH da sua empresa ou o INSS para informações específicas do seu caso.</p>
 </div>
 
-<p>Quer organizar o orçamento familiar para a chegada do bebê? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar o orçamento familiar para a chegada do bebê? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'desafio financeiro maternidade, orçamento para bebê, licença maternidade renda, como se preparar financeiramente para filho',
     ],
@@ -2605,7 +2605,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional e não substitui acompanhamento psicológico profissional. Se você está enfrentando sofrimento emocional significativo, procure ajuda especializada.</p>
 </div>
 
-<p>Quer dar o primeiro passo organizando suas finanças com mais clareza? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer dar o primeiro passo organizando suas finanças com mais clareza? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'saúde mental e dinheiro, ansiedade financeira, como cuidar das finanças e da mente, estresse com contas',
     ],
@@ -2702,7 +2702,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Critérios de elegibilidade para o cashback do Imposto de Renda são definidos pela Receita Federal e podem ser atualizados — confirme sempre pelos canais oficiais.</p>
 </div>
 
-<p>Quer planejar o melhor destino para um valor extra recebido? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer planejar o melhor destino para um valor extra recebido? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'cashback do imposto de renda, quem tem direito ao cashback do ir, restituição para quem não declara, receita federal devolução automática',
     ],
@@ -2748,7 +2748,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Adapte as atividades à idade e ao contexto familiar de cada criança.</p>
 </div>
 
-<p>Quer organizar o orçamento familiar considerando atividades e passeios das férias? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar o orçamento familiar considerando atividades e passeios das férias? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'educação financeira para crianças, ensinar filhos a lidar com dinheiro, atividades financeiras nas férias, mesada e responsabilidade financeira',
     ],
@@ -2794,7 +2794,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Percentuais de desconto e condições de negociação variam conforme o tipo de dívida e o momento — confirme sempre as condições atualizadas diretamente no Serasa.</p>
 </div>
 
-<p>Quer simular quanto cabe no seu orçamento antes de negociar? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer simular quanto cabe no seu orçamento antes de negociar? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'negociar dívida caixa serasa, desconto dívida caixa econômica, serasa limpa nome caixa, como negociar empréstimo caixa',
     ],
@@ -2892,7 +2892,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Metodologias de cálculo de score podem ser ajustadas pelas instituições — consulte sempre o birô ou banco específico para informações atualizadas sobre sua pontuação.</p>
 </div>
 
-<p>Quer organizar suas finanças para manter um bom histórico de crédito? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar suas finanças para manter um bom histórico de crédito? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'serasa score e nuscore diferença, por que meu score muda em cada app, nuscore o que é, score de crédito varia entre bancos',
     ],
@@ -2979,7 +2979,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Prazos e procedimentos para contestação de fraude variam entre instituições financeiras — confirme sempre as regras específicas do seu banco.</p>
 </div>
 
-<p>Quer organizar suas finanças e reduzir a exposição a fraudes financeiras? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar suas finanças e reduzir a exposição a fraudes financeiras? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'cartão por aproximação roubado, o que fazer cartão roubado, desativar pagamento por aproximação, contestar compra não reconhecida',
     ],
@@ -3024,7 +3024,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Cada relacionamento tem uma dinâmica única — o modelo de organização financeira deve ser definido em conjunto, considerando as necessidades específicas do casal.</p>
 </div>
 
-<p>Quer organizar o orçamento do casal com mais clareza? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar o orçamento do casal com mais clareza? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'dinheiro do casal junto ou separado, finanças de casal como organizar, conta conjunta vale a pena, dinheiro motivo de briga no relacionamento',
     ],
@@ -3070,7 +3070,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Regras específicas podem variar conforme acordo ou convenção coletiva da categoria — consulte o RH da sua empresa ou o sindicato para informações específicas do seu contrato.</p>
 </div>
 
-<p>Quer calcular o valor exato das suas férias? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer planejar o dinheiro das férias sem apertar o mês seguinte? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'férias coletivas e individuais diferenças, férias coletivas direitos do trabalhador, quantos dias tem férias coletivas, pagamento férias coletivas',
     ],
@@ -3112,7 +3112,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. A implementação da reforma tributária está em andamento e detalhes podem ser ajustados por regulamentação complementar — consulte sempre um contador para o enquadramento específico do seu negócio.</p>
 </div>
 
-<p>Quer organizar o fluxo de caixa do seu negócio durante essa transição tributária? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar o fluxo de caixa do seu negócio durante essa transição tributária? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'ibs e cbs o que é, reforma tributária o que muda no preço, ibs cbs nota fiscal, cesta básica isenta reforma tributária',
     ],
@@ -3169,7 +3169,7 @@ $posts = [
     <li><a href="https://planalto.gov.br/ccivil_03/leis/l8078compilado.htm" target="_blank" rel="noopener">Código de Defesa do Consumidor (art. 49)</a></li>
 </ul>
 
-<p>Quer organizar seu orçamento antes de fazer novas compras online? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar seu orçamento antes de fazer novas compras online? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'direito de arrependimento como funciona, posso devolver compra online, prazo para cancelar compra pela internet, direito de arrependimento cdc',
     ],
@@ -3212,7 +3212,7 @@ $posts = [
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Taxas de juros do rotativo variam entre instituições, respeitando sempre o teto legal — evite usar essa modalidade como parte recorrente do seu planejamento financeiro.</p>
 </div>
 
-<p>Quer organizar suas dívidas e sair do rotativo o quanto antes? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar suas dívidas e sair do rotativo o quanto antes? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'juros rotativo cartão de crédito, teto do rotativo cartão de crédito, quanto tempo posso ficar no rotativo, como sair do rotativo do cartão',
     ],
@@ -3310,7 +3310,7 @@ $posts = [
     <li>InfoMoney — <a href="https://www.infomoney.com.br/minhas-financas/depois-do-pix-o-comercio-agentico-e-a-nova-revolucao-para-consumidores-e-empresas/" target="_blank" rel="noopener">Depois do Pix, o comércio agêntico é a nova revolução para consumidores e empresas</a></li>
 </ul>
 
-<p>Quer organizar seu orçamento antes de testar novas formas de comprar? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar seu orçamento antes de testar novas formas de comprar? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'comércio agêntico, ia fazendo compras online, assistente de ia para comprar, cuidados com compras feitas por ia',
     ],
@@ -3360,7 +3360,7 @@ $posts = [
     <li>InfoMoney — <a href="https://www.infomoney.com.br/politica/governo-lanca-desenrola-adimplentes-para-renegociar-dividas-com-juros-menores/" target="_blank" rel="noopener">Governo lança Desenrola Adimplentes com taxa de juros máxima de 1,99% ao mês</a></li>
 </ul>
 
-<p>Quer simular se vale a pena trocar seu empréstimo atual por uma condição melhor? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer simular se vale a pena trocar seu empréstimo atual por uma condição melhor? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
         'tags' => 'desenrola adimplentes como funciona, renegociar empréstimo pessoal juros baixos, trocar contrato de empréstimo, desenrola para quem paga em dia',
     ],
@@ -3409,7 +3409,7 @@ $posts = [
     <li>Serasa — dados de Score por região, 2026</li>
 </ul>
 
-<p>Quer organizar suas finanças para manter um bom histórico de crédito? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar suas finanças para manter um bom histórico de crédito? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'por que meu score caiu, score de crédito no sudeste, score jovem menor que idoso, queda do score de crédito 2026',
     ],
@@ -3520,7 +3520,7 @@ $posts = [
     <li>InfoMoney — <a href="https://www.infomoney.com.br/minhas-financas/simples-nacional-prazo-para-solicitar-adesao-muda-e-comeca-em-setembro/" target="_blank" rel="noopener">Simples Nacional: prazo para solicitar adesão muda e começa em setembro</a></li>
 </ul>
 
-<p>Quer organizar o fluxo de caixa do seu negócio antes da mudança valer? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar o fluxo de caixa do seu negócio antes da mudança valer? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'simples nacional prazo de adesão 2026, como aderir ao simples nacional, ibs cbs simples nacional boleto único, quando abrir empresa simples nacional 2027',
     ],
@@ -3569,7 +3569,7 @@ $posts = [
     <li>InfoMoney — <a href="https://www.infomoney.com.br/minhas-financas/carro-eletrico-seguro-custa-mais-veja-7-cuidados-antes-de-contratar/" target="_blank" rel="noopener">Carro elétrico: seguro custa mais? Veja 7 cuidados antes de contratar</a></li>
 </ul>
 
-<p>Quer organizar o orçamento considerando seguro, financiamento e manutenção do seu veículo? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar o orçamento considerando seguro, financiamento e manutenção do seu veículo? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'seguro de carro elétrico, seguro carro elétrico custa mais, bateria carro elétrico seguro cobre, franquia seguro carro elétrico',
     ],
@@ -3628,7 +3628,7 @@ $posts = [
     <li>InfoMoney — <a href="https://www.infomoney.com.br/minhas-financas/uber-testa-modelo-de-assinatura-para-motorista-com-pagamento-fixo-entenda/" target="_blank" rel="noopener">Uber testa modelo de assinatura para motorista, com pagamento fixo; entenda</a></li>
 </ul>
 
-<p>Quer organizar seus ganhos e planejar o orçamento como motorista de aplicativo? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar seus ganhos e planejar o orçamento como motorista de aplicativo? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'uber passe assinatura motorista, uber sem taxa de serviço, passe por tempo uber, quanto custa o uber passe',
     ],
@@ -3744,7 +3744,7 @@ $posts = [
     <li>Serasa — <a href="https://www.serasa.com.br/blog/mercado-livre-entregador/" target="_blank" rel="noopener">Mercado Livre Entregador: como funciona e como se cadastrar</a></li>
 </ul>
 
-<p>Quer organizar sua renda extra e planejar o orçamento mensal? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer organizar sua renda extra e planejar o orçamento mensal? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'quanto ganha um entregador do mercado livre, como ser entregador mercado livre, mei para entregador, envios extra mercado livre',
     ],
@@ -3858,7 +3858,7 @@ $posts = [
     <li>Serasa Experian — <a href="https://www.serasaexperian.com.br/sala-de-imprensa/indicadores/recorde-inadimplencia-das-empresas-superou-9-milhoes-de-reais-em-junho-e-dividas-chegaram-a-232-bilhoes-de-reais-revela-serasa-experian/" target="_blank" rel="noopener">Recorde: inadimplência das empresas superou 9,1 milhões em junho e dívidas chegaram a R$ 232,9 bilhões</a></li>
 </ul>
 
-<p>Precisa organizar as contas do seu negócio ou da sua casa? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Precisa organizar as contas do seu negócio ou da sua casa? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'inadimplência das empresas, mei negativado, cnpj negativado o que fazer, dívida mei serasa',
     ],
@@ -5960,7 +5960,7 @@ $posts = [
     <li>InfoMoney (dados do Banco Central) — <a href="https://www.infomoney.com.br/economia/divida-bruta-do-governo-geral-fica-em-825-do-pib-em-julho-ante-819-em-junho/" target="_blank" rel="noopener">Dívida Bruta do Governo Geral fica em 82,5% do PIB em julho</a></li>
 </ul>
 
-<p>Quer planejar suas finanças considerando o cenário de juros? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer planejar suas finanças considerando o cenário de juros? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'dívida bruta do governo geral, dbgg 2026, dívida pública brasileira, juros e dívida pública',
     ],
@@ -7008,7 +7008,7 @@ $posts = [
     <li>Governo Federal (gov.br) — <a href="https://www.gov.br/pt-br/servicos/receber-o-abono-salarial" target="_blank" rel="noopener">Consultar e receber o Abono Salarial</a></li>
 </ul>
 
-<p>Quer simular o melhor destino para esse valor extra? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer simular o melhor destino para esse valor extra? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'abono salarial pis pasep 2026, quem tem direito ao abono salarial, calendário abono salarial 2026, quanto recebe abono salarial',
     ],
@@ -8166,7 +8166,7 @@ $posts = [
     <li>Ministério da Fazenda — <a href="https://www.gov.br/fazenda/pt-br/acesso-a-informacao/acoes-e-programas/medidas-de-fortalecimento-da-regra-fiscal/isencao-do-imposto-de-renda-de-pessoa-fisica" target="_blank" rel="noopener">Isenção do Imposto de Renda de Pessoa Física</a></li>
 </ul>
 
-<p>Quer conferir seus descontos na folha e o que sobra de fato no fim do mês? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a> para organizar suas contas.</p>
+<p>Quer conferir seus descontos na folha e o que sobra de fato no fim do mês? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
         'tags' => 'quem ganha até 5 mil paga imposto de renda, tabela imposto de renda 2026, redutor imposto de renda, isenção imposto de renda R$ 5.000',
     ],
