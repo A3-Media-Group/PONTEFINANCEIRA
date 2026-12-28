@@ -55,7 +55,6 @@
     }
 
     .sf-header h2 {
-    color: #fff;
       font-size: clamp(26px, 4vw, 38px);
       font-weight: 800;
       color: var(--sf-navy);
@@ -64,7 +63,6 @@
     }
 
     .sf-header p {
-    color: #dbe6f5;
       color: var(--sf-text-soft);
       font-size: 16px;
       max-width: 620px;
