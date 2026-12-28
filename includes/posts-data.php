@@ -120,22 +120,29 @@ $posts = [
         'title' => 'Segurança nas Compras Online: IA contra Fraudes Digitais',
         'category' => ['Notícias'],
         'date' => '2026-08-03',
+        'updated' => '2026-12-28',
         'read_time' => '1 min',
-        'excerpt' => 'Segurança nas compras online: veja como Visa e Mastercard usam inteligência artificial contra fraudes e para proteger os consumidores.',
+        'excerpt' => 'Segurança nas compras online: entenda o que muda quando a inteligência artificial passa a comprar pelo consumidor.',
         'image' => '/assets/img/post-compras-online.jpg',
         'full' => true,
         'content' => '
 <h2>O Papel da Inteligência Artificial</h2>
-<p>A IA vem revolucionando a forma como as empresas lidam com a segurança nas transações online. Através de análises avançadas de dados e algoritmos aprimorados, ela consegue identificar comportamentos suspeitos e padrões de compra que podem indicar fraudes. Isso permite que Visa e Mastercard, por exemplo, bloqueiem transações comprometidas antes mesmo que o consumidor tenha consciência do problema.</p>
+<p>As empresas de pagamento usam sistemas para identificar e bloquear rapidamente transações fraudulentas, observando desvios como compras feitas no meio da noite ou em um local distante da casa do cliente.</p>
 
 <h2>Protocolos de Segurança em Desenvolvimento</h2>
-<p>Recentemente, Visa e Mastercard anunciaram a criação de novos protocolos de segurança baseados em IA para fortalecer ainda mais a proteção contra golpes no comércio eletrônico. Esses protocolos utilizam técnicas de aprendizado de máquina para criar perfis detalhados de usuários e transações, permitindo uma verificação mais precisa e rápida das compras. Isso não apenas aumenta a confiança do consumidor, como também diminui as taxas de aprovação negadas por questões de segurança.</p>
+<p>No chamado comércio agêntico, um assistente de inteligência artificial compra e paga em nome do consumidor, o que traz novos desafios. Para a Mastercard, é preciso garantir que as pessoas controlem o que o agente pode comprar e que os participantes da transação saibam quando ele está em operação. Em setembro de 2026, Visa, Mastercard e Ant International anunciaram uma iniciativa de padrões comuns, chamada Know-Your-Agent, para identificar e verificar esses agentes.</p>
 
 <h2>Benefícios para o Consumidor</h2>
-<p>Os consumidores se beneficiam enormemente dessas inovações. Com sistemas de IA em vigor, as compras online se tornam consideravelmente mais seguras, reduzindo o risco de fraudes. Além disso, os protocolos avançados garantem que os usuários possam fazer suas compras com mais tranquilidade, sabendo que suas informações financeiras estão sendo protegidas por tecnologia de ponta.</p>
+<p>Esses padrões ainda estão em desenvolvimento e não eliminam o risco de golpe. Continue conferindo o endereço do site, desconfie de ofertas boas demais e acompanhe os lançamentos no aplicativo do seu banco ou cartão.</p>
 
 <h2>Conclusão</h2>
-<p>À medida que as compras online continuam a crescer, a segurança se torna uma preocupação cada vez mais importante. As iniciativas de Visa e Mastercard de adotar a IA em seus protocolos de segurança são passos cruciais para proteger os consumidores e garantir que suas experiências de compra sejam positivas e seguras. Com essas tecnologias em desenvolvimento, o futuro das compras online parece mais seguro do que nunca.</p>
+<p>A segurança nas compras online agora inclui também as compras feitas por agentes de IA. Enquanto os padrões não se consolidam, a atenção do consumidor continua sendo uma proteção importante.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://www.mastercard.com/br/pt/news-and-trends/stories/2026/agentic-commerce-standards.html" target="_blank" rel="noopener">Mastercard - Comércio agêntico</a></li>
+    <li><a href="https://www.cio.com/article/4220627/visa-mastercard-y-ant-international-crean-un-marco-de-confianza-para-agentes-de-ia-en-pagos-digitales.html" target="_blank" rel="noopener">CIO - Visa, Mastercard e Ant: confiança para agentes de IA (em espanhol)</a></li>
+</ul>
 ',
         'tags' => 'Golpes',
     ],
@@ -1190,6 +1197,7 @@ $posts = [
         'title' => 'Rescisão Contrato de Trabalho: Seus Direitos',
         'category' => ['Educação'],
         'date' => '2026-07-23',
+        'updated' => '2026-12-28',
         'read_time' => '6 min',
         'excerpt' => 'Entenda seus direitos na rescisão de contrato de trabalho: o que você recebe em cada tipo de desligamento e como calcular o valor exato.',
         'image' => '/assets/img/post-rescisao-contrato-de-trabalho.jpg',
@@ -1217,7 +1225,7 @@ $posts = [
     <li>Férias vencidas (se houver) acrescidas de 1/3 constitucional;</li>
     <li>Férias proporcionais acrescidas de 1/3;</li>
     <li>Multa de 40% sobre o saldo do FGTS;</li>
-    <li>Liberação do saque do FGTS;</li>
+    <li>Liberação do saque do FGTS (quem optou pelo saque-aniversário saca apenas a multa);</li>
     <li>Direito ao seguro-desemprego, se atendidos os requisitos.</li>
 </ul>
 <h3>Pedido de Demissão</h3>
@@ -1258,6 +1266,11 @@ $posts = [
 </div>
 
 <p>Quer saber exatamente quanto você tem a receber? Use nossa <a href="/calculadoras/rescisao.php">calculadora de rescisão gratuita</a> e simule seu caso em poucos minutos.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://www.caixa.gov.br/beneficios-trabalhador/fgts/saque-fgts/Paginas/default.aspx" target="_blank" rel="noopener">Caixa - Saques do FGTS</a></li>
+</ul>
 ',
         'tags' => 'Direitos trabalhistas',
     ],
@@ -1329,6 +1342,7 @@ $posts = [
         'title' => 'Como Escolher o Melhor Cartão de Crédito para Você',
         'category' => ['Cartão de Crédito'],
         'date' => '2026-07-18',
+        'updated' => '2026-12-28',
         'read_time' => '7 min',
         'excerpt' => 'Veja como escolher o melhor cartão de crédito considerando anuidade, CET, programa de pontos e benefícios — sem cair em armadilhas.',
         'image' => '/assets/img/post-escolher-melhor-cartao-credito.jpg',
@@ -1341,11 +1355,11 @@ $posts = [
 
 <h2>Anuidade: Vale a Pena Pagar?</h2>
 <p>Cartões sem anuidade são a opção mais segura para quem está começando ou usa o cartão para valores baixos. Já cartões com anuidade costumam compensar apenas quando os benefícios (pontos, milhas, salas VIP, seguros) superam claramente o custo anual — o que só acontece com um volume de gastos relativamente alto e um uso consistente dos benefícios oferecidos.</p>
-<p>Desde 2026, bancos e financeiras são obrigados a avisar com pelo menos um mês de antecedência antes de começar a cobrar anuidade em um cartão que era isento — vale ficar atento a essas notificações.</p>
+<p>Se o seu cartão é isento, acompanhe a fatura e os comunicados do banco para identificar uma eventual cobrança de anuidade.</p>
 
 <h2>CET é Mais Importante Que a Taxa de Juros Anunciada</h2>
 <p>Ao comparar cartões — principalmente linhas com parcelamento de fatura ou crédito consignado no cartão —, olhe sempre o Custo Efetivo Total (CET), não apenas a taxa de juros nominal. O CET inclui tarifas, seguros embutidos e outros encargos, mostrando o custo real da operação.</p>
-<p>Vale lembrar que, desde 2026, o rotativo do cartão de crédito tem um teto legal: os juros e encargos não podem fazer a dívida ultrapassar o dobro do valor original. Ainda assim, cair no rotativo continua sendo uma das formas mais caras de crédito disponíveis — o ideal é sempre pagar a fatura integral.</p>
+<p>Vale lembrar que, desde janeiro de 2024, o rotativo do cartão de crédito tem um teto legal: os juros e encargos não podem fazer a dívida ultrapassar o dobro do valor original. Ainda assim, cair no rotativo continua sendo uma das formas mais caras de crédito disponíveis — o ideal é sempre pagar a fatura integral.</p>
 
 <h2>Programas de Pontos, Milhas e Cashback</h2>
 <p>Cada modalidade de recompensa serve a um perfil diferente:</p>
@@ -1379,6 +1393,11 @@ $posts = [
 </div>
 
 <p>Quer comparar o custo de diferentes formas de parcelamento antes de decidir? Use nosso <a href="/simuladores-financeiros.php">simulador de juros e parcelas</a> gratuito.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://agenciabrasil.ebc.com.br/economia/noticia/2024-01/bc-diz-que-teto-para-o-rotativo-so-vale-partir-desta-quarta-feira" target="_blank" rel="noopener">Agência Brasil - Teto do rotativo vale a partir de 3/1/2024</a></li>
+</ul>
 ',
         'tags' => 'Controle de gastos, Juros',
     ],
@@ -1547,8 +1566,9 @@ $posts = [
         'title' => 'Financiamento ou Consórcio: Qual Escolher?',
         'category' => ['Educação'],
         'date' => '2026-07-14',
+        'updated' => '2026-12-28',
         'read_time' => '7 min',
-        'excerpt' => 'Financiamento ou consórcio: entenda a diferença entre taxa de administração e juros, o CET de cada modalidade e qual escolher para carro ou imóvel.',
+        'excerpt' => 'Financiamento ou consórcio: entenda a diferença entre taxa de administração e juros, o custo total de cada modalidade e qual escolher para carro ou imóvel.',
         'image' => '/assets/img/post-financiamento-ou-consorcio.jpg',
         'full' => true,
         'content' => '
@@ -1569,7 +1589,7 @@ $posts = [
 <p>Como as duas modalidades usam lógicas de cobrança diferentes, comparar "taxa de juros do financiamento" com "taxa de administração do consórcio" diretamente pode levar a uma conclusão errada.</p>
 
 <h2>CET: A Métrica Que Realmente Importa</h2>
-<p>Para comparar as duas opções de forma justa, o ideal é sempre pedir o Custo Efetivo Total (CET) de cada proposta — ele soma todos os custos envolvidos (juros ou taxa de administração, tarifas, seguros obrigatórios) em um único percentual anual, permitindo uma comparação direta entre financiamento e consórcio, e até entre diferentes instituições financeiras e administradoras.</p>
+<p>Para comparar as duas opções de forma justa, some tudo o que será pago em cada uma (parcelas, taxas, fundo de reserva, seguros e reajustes) e considere o tempo até receber o bem. No financiamento, peça o Custo Efetivo Total (CET) da proposta.</p>
 
 <h2>Vantagens e Desvantagens de Cada Modalidade</h2>
 <h3>Financiamento</h3>
@@ -1590,7 +1610,7 @@ $posts = [
 <p>É mais indicado para quem tem flexibilidade de tempo e planeja a compra com antecedência — por exemplo, alguém pensando em trocar de carro ou comprar um imóvel dentro de dois ou três anos, sem pressa. Como não há juros, o custo total tende a ser menor, desde que você consiga esperar a contemplação (ou tenha reserva para dar um lance).</p>
 
 <h2>Antes de Decidir</h2>
-<p>Peça simulações completas das duas opções, sempre com o CET explícito, e projete o valor total pago ao final do prazo em cada cenário. Se a compra envolve um imóvel, também vale considerar como as condições de crédito imobiliário têm mudado — nosso guia sobre o <a href="/artigo/financiamento-imobiliario-2026-novo-modelo">novo modelo de financiamento imobiliário do Banco Central</a> explica como as taxas variam conforme a faixa de valor do imóvel.</p>
+<p>Peça simulações completas das duas opções, com todos os custos discriminados, e projete o valor total pago ao final do prazo em cada cenário. Se a compra envolve um imóvel, também vale considerar como as condições de crédito imobiliário têm mudado — nosso guia sobre o <a href="/artigo/financiamento-imobiliario-2026-novo-modelo">novo modelo de financiamento imobiliário do Banco Central</a> explica como as taxas variam conforme a faixa de valor do imóvel.</p>
 
 <div class="callout">
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Taxas de juros, taxas de administração e condições variam entre instituições — compare sempre propostas reais e atualizadas antes de decidir.</p>
@@ -1853,6 +1873,7 @@ $posts = [
         'title' => 'FGTS: a Proteção do Fundo de Garantia ao Trabalhador',
         'category' => ['Educação'],
         'date' => '2026-07-28',
+        'updated' => '2026-12-28',
         'read_time' => '5 min',
         'excerpt' => 'Entenda o papel de proteção social do FGTS, criado em 1966, e em quais situações da vida ele funciona como rede de segurança para o trabalhador.',
         'image' => '/assets/img/post-fundo-de-garantia.jpg',
@@ -1866,7 +1887,7 @@ $posts = [
 <h2>As Situações em Que o FGTS Funciona Como Proteção</h2>
 <p>O desenho do fundo cobre momentos em que o trabalhador mais precisa de segurança financeira:</p>
 <ul>
-    <li><strong>Demissão sem justa causa:</strong> libera o saldo total, além da multa paga pelo empregador — o cenário mais comum de uso do fundo como rede de segurança;</li>
+    <li><strong>Demissão sem justa causa:</strong> libera o saldo, além da multa paga pelo empregador (quem optou pelo saque-aniversário saca só a multa) — o cenário mais comum de uso do fundo como rede de segurança;</li>
     <li><strong>Doenças graves:</strong> como câncer e HIV/AIDS, tanto para o titular quanto para dependentes, reconhecendo que emergências de saúde exigem acesso rápido a recursos;</li>
     <li><strong>Compra da casa própria:</strong> permite usar o fundo para financiar ou amortizar a moradia, um dos maiores objetivos financeiros da maioria das famílias;</li>
     <li><strong>Aposentadoria:</strong> libera o saldo total como reforço na transição para essa nova fase da vida;</li>
@@ -1885,6 +1906,11 @@ $posts = [
 </div>
 
 <p>Quer entender quanto você já tem acumulado no fundo? Use nossa <a href="/calculadoras/fgts.php">calculadora de FGTS</a> gratuita.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://www.caixa.gov.br/beneficios-trabalhador/fgts/saque-fgts/Paginas/default.aspx" target="_blank" rel="noopener">Caixa - Saques do FGTS</a></li>
+</ul>
 ',
         'tags' => 'FGTS, Direitos trabalhistas',
     ],
@@ -2353,6 +2379,7 @@ $posts = [
         'title' => 'Distribuição do Lucro do FGTS: Como Funciona',
         'category' => ['Finanças'],
         'date' => '2026-07-21',
+        'updated' => '2026-12-28',
         'read_time' => '4 min',
         'excerpt' => 'Entenda como funciona a distribuição anual do lucro do FGTS aos trabalhadores, como consultar o valor creditado e o que fazer com esse dinheiro extra.',
         'image' => '/assets/img/post-distribuicao-fgts-2026.jpg',
@@ -2364,7 +2391,7 @@ $posts = [
 <p>O FGTS não é apenas uma poupança parada — os recursos do fundo são usados pelo governo para financiar programas de habitação popular, saneamento básico e infraestrutura urbana. Os retornos financeiros dessas aplicações geram lucro, que por lei deve ser parcialmente distribuído aos próprios trabalhadores que têm saldo no fundo.</p>
 
 <h2>Como Funciona a Distribuição</h2>
-<p>A distribuição do lucro do FGTS acontece anualmente, geralmente no mês de agosto, e o valor creditado para cada trabalhador é proporcional ao saldo médio que ele manteve na conta vinculada ao longo do ano anterior. Ou seja, quem teve saldo maior e por mais tempo recebe uma fatia proporcionalmente maior da distribuição.</p>
+<p>A distribuição do lucro do FGTS acontece anualmente, geralmente no mês de agosto, e o valor creditado para cada trabalhador é proporcional ao saldo que ele tinha na conta vinculada em 31 de dezembro do ano anterior. Ou seja, quem tinha saldo maior nessa data recebe uma fatia proporcionalmente maior. O crédito é feito até 31 de agosto.</p>
 
 <h2>Como Consultar se Você Recebeu</h2>
 <p>A consulta pode ser feita da mesma forma que o saldo normal do FGTS: pelo aplicativo <strong>FGTS</strong>, disponível para Android e iOS, ou pelo Internet Banking da Caixa Econômica Federal. O valor distribuído aparece separadamente no extrato, geralmente identificado como "distribuição de resultado" ou termo semelhante.</p>
@@ -2381,6 +2408,12 @@ $posts = [
 </div>
 
 <p>Quer entender quanto você tem acumulado no FGTS, incluindo distribuições de lucro? Use nossa <a href="/calculadoras/fgts.php">calculadora de FGTS</a> gratuita.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13446.htm" target="_blank" rel="noopener">Planalto - Lei 13.446/2017</a></li>
+    <li><a href="https://www.caixa.gov.br/beneficios-trabalhador/fgts/saque-fgts/Paginas/default.aspx" target="_blank" rel="noopener">Caixa - Saques do FGTS</a></li>
+</ul>
 ',
         'tags' => 'FGTS',
     ],
@@ -2435,11 +2468,12 @@ $posts = [
 
     [
         'slug' => 'desenrola-brasil',
-        'title' => 'Desenrola Brasil: O Que Foi e Como Funcionava',
+        'title' => 'Desenrola Brasil: Como Funciona a Renegociação de Dívidas',
         'category' => ['Score de Crédito'],
         'date' => '2026-07-20',
+        'updated' => '2026-12-28',
         'read_time' => '5 min',
-        'excerpt' => 'Entenda o que foi o programa Desenrola Brasil, como funcionava a renegociação de dívidas com desconto e o que aprender com essa iniciativa.',
+        'excerpt' => 'Entenda o programa Desenrola Brasil, a renegociação de dívidas com desconto e o que mudou com a nova fase.',
         'image' => '/assets/img/post-desenrola-brasil.jpg',
         'full' => true,
         'content' => '
@@ -2460,7 +2494,7 @@ $posts = [
 </ul>
 
 <h2>Como Negociar Dívidas Mesmo Sem um Programa Especial Ativo</h2>
-<p>Se não há um programa de renegociação em massa disponível no momento, isso não significa que não existam opções. A maioria dos bancos e credores mantém canais próprios de negociação o ano todo, e o Serasa Limpa Nome funciona continuamente com parcerias de diversas empresas. Nosso guia sobre <a href="/artigo/negociar-dividas-bancos">como negociar dívidas com bancos sem aceitar a primeira proposta</a> traz estratégias que funcionam independentemente de haver um mutirão especial em andamento.</p>
+<p>Em 2026, a Medida Provisória 1.393 criou o Desenrola Brasil 3.0, com duração prevista até 30 de junho de 2028; confira nos canais oficiais quem pode participar. Se não há um programa de renegociação que atenda o seu caso, isso não significa que não existam opções. A maioria dos bancos e credores mantém canais próprios de negociação o ano todo, e o Serasa Limpa Nome funciona continuamente com parcerias de diversas empresas. Nosso guia sobre <a href="/artigo/negociar-dividas-bancos">como negociar dívidas com bancos sem aceitar a primeira proposta</a> traz estratégias que funcionam independentemente de haver um mutirão especial em andamento.</p>
 <p>Se você não sabe se ainda tem pendências em aberto, comece consultando seu CPF gratuitamente — veja como no nosso guia sobre <a href="/artigo/nome-sujo-como-consultar-2026">como saber se seu nome está sujo</a>.</p>
 
 <div class="callout">
@@ -2468,6 +2502,11 @@ $posts = [
 </div>
 
 <p>Quer organizar suas dívidas e planejar a quitação? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14690.htm" target="_blank" rel="noopener">Planalto - Lei 14.690/2023 (Desenrola)</a></li>
+</ul>
 ',
         'tags' => 'Dívidas, Nome negativado, Empréstimos',
     ],
@@ -2477,6 +2516,7 @@ $posts = [
         'title' => 'Desafio Financeiro na Maternidade: Como se Preparar',
         'category' => ['Educação'],
         'date' => '2026-07-18',
+        'updated' => '2026-12-28',
         'read_time' => '5 min',
         'excerpt' => 'Veja como se preparar financeiramente para a maternidade: gastos com o bebê, licença-maternidade e como planejar o orçamento com antecedência.',
         'image' => '/assets/img/post-desafio-financeiro-maternidade.jpg',
@@ -2492,7 +2532,7 @@ $posts = [
 </ul>
 
 <h2>Como Funciona a Licença-Maternidade no Orçamento</h2>
-<p>Durante a licença-maternidade, trabalhadoras com carteira assinada recebem o salário-maternidade, pago pelo INSS (através da empresa, no caso de empregadas) com valor equivalente à remuneração integral na maioria dos casos. Já para autônomas e microempreendedoras, o cálculo considera a média das contribuições, o que pode representar uma redução real de renda nesse período — algo que precisa ser considerado no planejamento com antecedência.</p>
+<p>Durante a licença-maternidade, trabalhadoras com carteira assinada recebem o salário-maternidade, pago pelo INSS (através da empresa, no caso de empregadas) com valor equivalente à remuneração integral na maioria dos casos. Já para autônomas e microempreendedoras, o cálculo segue regras próprias, ligadas às contribuições (confira o valor no INSS), o que pode representar uma redução real de renda nesse período — algo que precisa ser considerado no planejamento com antecedência.</p>
 
 <h2>Os Gastos Recorrentes Depois do Nascimento</h2>
 <p>Depois que o bebê chega, os gastos se tornam mensais e recorrentes: fraldas, itens de higiene, alimentação (fórmula ou acessórios de amamentação), consultas pediátricas de rotina e, eventualmente, creche. Diferente dos gastos pontuais do enxoval, esses custos entram no orçamento fixo da família por anos.</p>
@@ -2521,6 +2561,7 @@ $posts = [
         'title' => 'Pix e Taxas do Cartão de Crédito: o Que Mudou',
         'category' => ['Cartão de Crédito'],
         'date' => '2026-07-18',
+        'updated' => '2026-12-28',
         'read_time' => '4 min',
         'excerpt' => 'Entenda como o Pix mudou o cenário de pagamentos no Brasil e por que isso pressionou taxas e benefícios do cartão de crédito.',
         'image' => '/assets/img/post-pix-taxas-cartao.jpg',
@@ -2532,7 +2573,7 @@ $posts = [
 <p>Antes do Pix, muitas transações do dia a dia — de compras pequenas a pagamentos entre pessoas — passavam por cartões de débito ou dinheiro em espécie. Com o Pix, boa parte desses pagamentos migrou para transferências instantâneas, sem taxas para o consumidor final e com liquidação imediata para quem recebe.</p>
 
 <h2>Por Que Isso Afeta o Cartão de Crédito</h2>
-<p>Cartões de crédito têm um modelo de negócio baseado, em parte, nas taxas cobradas dos estabelecimentos comerciais a cada transação — a chamada taxa de intercâmbio. Com o Pix oferecendo uma alternativa sem essas taxas, muitos comércios passaram a incentivar o pagamento via Pix, oferecendo descontos para quem paga dessa forma em vez de usar o cartão.</p>
+<p>Cartões de crédito têm um modelo de negócio baseado, em parte, nas taxas cobradas dos estabelecimentos comerciais a cada transação — a chamada taxa de desconto (MDR), cobrada pela credenciadora da loja, que por sua vez paga a tarifa de intercâmbio ao emissor do cartão. Com o Pix oferecendo uma alternativa sem essas taxas, muitos comércios passaram a incentivar o pagamento via Pix, oferecendo descontos para quem paga dessa forma em vez de usar o cartão.</p>
 <p>Essa pressão competitiva levou o mercado de cartões a reagir de duas formas principais: de um lado, com o crédito parcelado no Pix, que tenta unir a praticidade do Pix com a possibilidade de parcelamento — algo que só o cartão oferecia antes. De outro, bancos e emissores de cartão passaram a investir mais em benefícios (pontos, milhas, cashback) para manter a atratividade do cartão frente à gratuidade do Pix.</p>
 
 <h2>O Que Isso Significa Para o Consumidor</h2>
@@ -2550,6 +2591,11 @@ $posts = [
 </div>
 
 <p>Quer comparar o custo de diferentes formas de pagamento? Use nosso <a href="/simuladores-financeiros.php">simulador de juros e parcelas</a> gratuito.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://www.mastercard.com/news/latin-america/pt-br/noticias/comunicados-de-imprensa/pr-pt/2021/novembro/entenda-as-taxas-de-intercambio-da-mastercard/" target="_blank" rel="noopener">Mastercard - Taxas de intercâmbio</a></li>
+</ul>
 ',
         'tags' => 'Pix, Controle de gastos',
     ],
@@ -2653,6 +2699,7 @@ $posts = [
         'title' => 'Cashback do Imposto de Renda: O Que É e Quem Tem Direito',
         'category' => ['Notícias'],
         'date' => '2026-07-17',
+        'updated' => '2026-12-28',
         'read_time' => '4 min',
         'excerpt' => 'Entenda como funciona o cashback do Imposto de Renda pago pela Receita Federal, quem tem direito e como consultar se você pode receber.',
         'image' => '/assets/img/post-cashback-imposto-renda.jpg',
@@ -2675,7 +2722,7 @@ $posts = [
 <p>A forma mais confiável de saber se você tem algum valor a receber é consultar diretamente pelo site ou aplicativo da Receita Federal, na seção de consulta à restituição, informando CPF e dados de identificação. Caso haja algum valor disponível através do mecanismo de cashback, ele aparecerá na consulta como parte do processo de devolução.</p>
 
 <h2>Como o Valor é Pago</h2>
-<p>Assim como a restituição tradicional do Imposto de Renda, o cashback costuma ser depositado diretamente na conta ou chave Pix (do tipo CPF) informada, sem necessidade de nenhuma solicitação adicional além de manter os dados cadastrais atualizados junto à Receita Federal.</p>
+<p>Assim como a restituição tradicional do Imposto de Renda, o cashback costuma ser depositado somente na chave Pix do tipo CPF do próprio contribuinte (o lote especial de 2026 teve limite de R$ 1.000 por contribuinte), sem necessidade de nenhuma solicitação adicional além de manter os dados cadastrais atualizados junto à Receita Federal.</p>
 
 <h2>Diferença Entre Cashback e Restituição Tradicional</h2>
 <table>
@@ -2693,6 +2740,11 @@ $posts = [
 </div>
 
 <p>Quer planejar o melhor destino para um valor extra recebido? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://agenciagov.ebc.com.br/noticias/202607/restituicao-automatica-do-ir-veja-se-voce-tem-ate-r-1-000-a-receber" target="_blank" rel="noopener">Agência Gov - Restituição automática de até R$ 1.000</a></li>
+</ul>
 ',
         'tags' => 'Impostos, Imposto de renda, Benefícios',
     ],
@@ -2702,6 +2754,7 @@ $posts = [
         'title' => 'Educação Financeira nas Férias: 5 Atividades Práticas',
         'category' => ['Educação'],
         'date' => '2026-07-14',
+        'updated' => '2026-12-28',
         'read_time' => '5 min',
         'excerpt' => 'Veja 5 atividades práticas para ensinar educação financeira aos filhos durante as férias, unindo diversão e aprendizado sobre dinheiro.',
         'image' => '/assets/img/post-educacao-financeira-nas-ferias.jpg',
@@ -2732,13 +2785,18 @@ $posts = [
 </ul>
 
 <h2>Continuando o Aprendizado Depois das Férias</h2>
-<p>O ideal é que essas práticas não fiquem restritas às férias — pequenos hábitos, como o cofrinho de metas ou a participação em decisões de compra, podem continuar ao longo do ano letivo, reforçando o que a escola ensina (o projeto que inclui o tema no currículo aguardava sanção em 28/12/2026).<a href="/artigo/educacao-financeira-lei-aprovada">a lei da educação financeira nas escolas</a>.</p>
+<p>O ideal é que essas práticas não fiquem restritas às férias — pequenos hábitos, como o cofrinho de metas ou a participação em decisões de compra, podem continuar ao longo do ano letivo, reforçando o que a escola ensina (veja o andamento do <a href="/artigo/educacao-financeira-lei-aprovada">projeto que inclui a educação financeira no currículo</a>, que aguardava sanção em 28/12/2026).</p>
 
 <div class="callout">
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional. Adapte as atividades à idade e ao contexto familiar de cada criança.</p>
 </div>
 
 <p>Quer organizar o orçamento familiar considerando atividades e passeios das férias? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://www.camara.leg.br/noticias/1327961-camara-aprova-projeto-que-inclui-educacao-financeira-nos-ensinos-fundamental-e-medio" target="_blank" rel="noopener">Agência Câmara - Educação financeira no currículo</a></li>
+</ul>
 ',
         'tags' => 'Finanças em família',
     ],
@@ -2794,6 +2852,7 @@ $posts = [
         'title' => 'Correção Monetária: O Que É e Como Calcular',
         'category' => ['Educação', 'Finanças'],
         'date' => '2026-08-19',
+        'updated' => '2026-12-28',
         'read_time' => '4 min',
         'excerpt' => 'Entenda o que é correção monetária, os principais índices usados no Brasil (IPCA, INPC, IGP-M) e como calcular na prática com um exemplo.',
         'image' => '/assets/img/post-correcao-monetaria-o-que-e-como-calcular.jpg',
@@ -2840,6 +2899,11 @@ $posts = [
 </div>
 
 <p>Quer simular o impacto da inflação sobre seus investimentos ao longo do tempo? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos</a> gratuito.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://www.ibge.gov.br/explica/inflacao.php" target="_blank" rel="noopener">IBGE - Inflação (IPCA e INPC)</a></li>
+</ul>
 ',
         'tags' => 'Inflação',
     ],
@@ -2849,6 +2913,7 @@ $posts = [
         'title' => 'Serasa Score x NuScore: Por Que a Pontuação é Diferente',
         'category' => ['Score de Crédito', 'Educação'],
         'date' => '2026-08-19',
+        'updated' => '2026-12-28',
         'read_time' => '4 min',
         'excerpt' => 'Entenda a diferença entre Serasa Score e NuScore, por que sua pontuação de crédito varia entre bancos e apps, e qual delas realmente importa.',
         'image' => '/assets/img/post-serasa-score-nuscore-diferenca.jpg',
@@ -2883,6 +2948,11 @@ $posts = [
 </div>
 
 <p>Quer organizar suas finanças para manter um bom histórico de crédito? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://www.serasa.com.br/score/blog/serasa-score-nuscore/" target="_blank" rel="noopener">Serasa - Serasa Score e NuScore</a></li>
+</ul>
 ',
         'tags' => 'Nome negativado',
     ],
@@ -2932,6 +3002,7 @@ $posts = [
         'title' => 'Cartão por Aproximação Roubado: O Que Fazer Agora',
         'category' => ['Notícias', 'Cartão de Crédito'],
         'date' => '2026-08-19',
+        'updated' => '2026-12-28',
         'read_time' => '4 min',
         'excerpt' => 'Veja o passo a passo do que fazer se seu cartão por aproximação for roubado: bloqueio, contestação de compras e como se proteger no futuro.',
         'image' => '/assets/img/post-cartao-aproximacao-roubado-o-que-fazer.jpg',
@@ -2970,6 +3041,11 @@ $posts = [
 </div>
 
 <p>Quer organizar suas finanças e reduzir a exposição a fraudes financeiras? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://www.tjsc.jus.br/web/imprensa/-/banco-deve-indenizar-cliente-por-furto-de-cartao-com-pagamento-por-aproximacao-" target="_blank" rel="noopener">TJSC - Banco indeniza furto de cartão por aproximação</a></li>
+</ul>
 ',
         'tags' => 'Golpes, Controle de gastos',
     ],
@@ -2979,12 +3055,13 @@ $posts = [
         'title' => 'Dinheiro do Casal: Junto ou Separado? Veja os Prós e Contras',
         'category' => ['Orçamento', 'Educação'],
         'date' => '2026-08-19',
+        'updated' => '2026-12-28',
         'read_time' => '5 min',
-        'excerpt' => 'Dinheiro é o motivo de briga em mais da metade dos relacionamentos no Brasil. Veja se vale a pena juntar as finanças do casal ou manter tudo separado.',
+        'excerpt' => 'Dinheiro é motivo de briga para muitos casais brasileiros. Veja se vale a pena juntar as finanças do casal ou manter tudo separado.',
         'image' => '/assets/img/post-dinheiro-do-casal-junto-ou-separado.jpg',
         'full' => true,
         'content' => '
-<p>A dúvida sobre o dinheiro do casal — juntar tudo ou manter separado — é mais do que uma questão prática de organização financeira. Segundo pesquisa da Serasa Experian, o dinheiro é apontado como o principal motivo de brigas em 53% dos relacionamentos no Brasil, à frente até de discussões sobre família e tarefas domésticas.</p>
+<p>A dúvida sobre o dinheiro do casal — juntar tudo ou manter separado — é mais do que uma questão prática de organização financeira. Segundo pesquisa da Serasa divulgada em junho de 2026, o dinheiro é motivo de briga para 45% dos casais.</p>
 
 <h2>Por Que o Dinheiro Gera Tanto Conflito no Relacionamento</h2>
 <p>Diferente de outras fontes de desentendimento, questões financeiras costumam envolver valores, hábitos e prioridades formadas muito antes do relacionamento começar — o que torna o alinhamento mais desafiador. Um parceiro mais poupador e outro mais gastador, por exemplo, podem discordar constantemente sobre decisões simples do dia a dia, mesmo com boas intenções dos dois lados.</p>
@@ -3015,6 +3092,11 @@ $posts = [
 </div>
 
 <p>Quer organizar o orçamento do casal com mais clareza? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://www.band.com.br/economia/dinheiro-e-motivo-de-briga-para-45-dos-casais-aponta-serasa" target="_blank" rel="noopener">Band - Dinheiro é motivo de briga para 45% dos casais (2026)</a></li>
+</ul>
 ',
         'tags' => 'Controle de gastos, Finanças em família',
     ],
@@ -3024,12 +3106,13 @@ $posts = [
         'title' => 'Férias Coletivas e Individuais: Quais São as Diferenças',
         'category' => ['Educação'],
         'date' => '2026-08-19',
+        'updated' => '2026-12-28',
         'read_time' => '4 min',
         'excerpt' => 'Entenda a diferença entre férias coletivas e individuais, quem decide cada uma, os prazos legais e como o pagamento funciona em cada modalidade.',
         'image' => '/assets/img/post-ferias-coletivas-e-individuais-diferencas.jpg',
         'full' => true,
         'content' => '
-<p>Saber a diferença entre férias coletivas e individuais ajuda o trabalhador a entender seus direitos em cada situação — especialmente porque uma é decidida pela empresa e a outra considera, ao menos em parte, a preferência do próprio empregado.</p>
+<p>Saber a diferença entre férias coletivas e individuais ajuda o trabalhador a entender seus direitos em cada situação — porque mudam o alcance, o fracionamento e as formalidades, mas nas duas a época é definida pelo empregador (CLT, art. 136).</p>
 
 <h2>O Que São Férias Individuais</h2>
 <p>As férias individuais são um direito garantido pela CLT a todo trabalhador que completa 12 meses de contrato (o chamado período aquisitivo). Somam 30 dias de descanso remunerado por ano, que podem ser gozados de uma só vez ou divididos em até três períodos — desde que um deles não seja inferior a 14 dias corridos, e os demais não sejam inferiores a cinco dias cada.</p>
@@ -3040,7 +3123,7 @@ $posts = [
 <h2>Principais Diferenças Entre as Duas Modalidades</h2>
 <table>
 <tr><th></th><th>Férias Individuais</th><th>Férias Coletivas</th></tr>
-<tr><td>Quem decide</td><td>Considera a preferência do trabalhador</td><td>Decisão exclusiva do empregador</td></tr>
+<tr><td>Quem decide</td><td>Empregador, conforme o interesse da empresa (art. 136 da CLT)</td><td>Decisão exclusiva do empregador</td></tr>
 <tr><td>Obrigatoriedade</td><td>Direito garantido anualmente</td><td>Não são obrigatórias</td></tr>
 <tr><td>Fracionamento</td><td>Até 3 períodos (mínimo de 14 e 5 dias)</td><td>Até 2 períodos (mínimo de 10 dias cada)</td></tr>
 <tr><td>Abrangência</td><td>Individual, conforme período aquisitivo</td><td>Todos os funcionários ou setor específico</td></tr>
@@ -3053,7 +3136,7 @@ $posts = [
 <p>O pagamento das férias coletivas segue a mesma lógica das individuais: o trabalhador recebe o salário correspondente ao período de descanso, acrescido do terço constitucional (1/3 a mais sobre o valor das férias), pago até dois dias antes do início do período de descanso.</p>
 
 <h2>O Que Fazer Se Você Discordar da Época das Férias Coletivas</h2>
-<p>Diferente das férias individuais, em que o trabalhador pode negociar o período com a empresa, nas férias coletivas a decisão de quando ocorrem é do empregador — o funcionário não tem margem de negociação sobre a data, apenas o direito de ser informado com antecedência e de receber corretamente pelo período.</p>
+<p>Nas férias individuais, a data também é definida pelo empregador, embora na prática possa ser combinada (há regras especiais para estudantes menores de 18 anos e membros da mesma família). Nas férias coletivas a decisão de quando ocorrem é do empregador — o funcionário não tem margem de negociação sobre a data, apenas o direito de ser informado com antecedência e de receber corretamente pelo período.</p>
 <p>Se você está se organizando financeiramente para um período de férias coletivas ou individuais, vale planejar com antecedência os gastos desse período — nosso guia sobre <a href="/artigo/dinheiro-durar-ate-fim-do-mes">como fazer o dinheiro durar até o fim do mês</a> ajuda a equilibrar o orçamento mesmo com despesas extras de viagem ou lazer.</p>
 
 <div class="callout">
@@ -3061,6 +3144,11 @@ $posts = [
 </div>
 
 <p>Quer planejar o dinheiro das férias sem apertar o mês seguinte? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://www2.camara.leg.br/legin/fed/declei/1970-1979/decreto-lei-1535-13-abril-1977-378249-publicacaooriginal-1-pe.html" target="_blank" rel="noopener">Câmara - Decreto-Lei 1.535/1977 (férias, texto original)</a></li>
+</ul>
 ',
         'tags' => 'Direitos trabalhistas',
     ],
@@ -3070,6 +3158,7 @@ $posts = [
         'title' => 'IBS e CBS: O Que Muda na Nota Fiscal e no Seu Bolso',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-08-19',
+        'updated' => '2026-12-28',
         'read_time' => '5 min',
         'excerpt' => 'Entenda o que são o IBS e a CBS, os novos tributos da reforma tributária, como eles aparecem na nota fiscal e o impacto esperado nos preços.',
         'image' => '/assets/img/post-ibs-e-cbs-o-que-muda.jpg',
@@ -3086,7 +3175,7 @@ $posts = [
 <p>Ambos seguem uma lógica não cumulativa, com direito a crédito ao longo da cadeia produtiva — o objetivo é eliminar o efeito de "imposto sobre imposto" que existia no sistema anterior.</p>
 
 <h2>O Que Muda na Nota Fiscal</h2>
-<p>Empresas de todos os portes e setores passam a exibir IBS e CBS de forma destacada nos documentos fiscais, com campos específicos para cada tributo. Para prestadores de serviço, a nota fiscal eletrônica de serviço (NFS-e) ganhou layout padronizado em todo o país, com códigos fiscais específicos para identificar como cada operação é tributada pelos novos impostos.</p>
+<p>As empresas passam a informar IBS e CBS nos documentos fiscais conforme o cronograma de cada regime: no Simples Nacional, a obrigação começa em janeiro ou março de 2027, conforme a operação, e o MEI fica dispensado de destacar os dois tributos. Para prestadores de serviço, a nota fiscal eletrônica de serviço (NFS-e) ganhou layout padronizado em todo o país, com códigos fiscais específicos para identificar como cada operação é tributada pelos novos impostos.</p>
 
 <h2>Cronograma de Implementação</h2>
 <p>A transição para o novo sistema é gradual, ocorrendo entre 2026 e 2033. A fase inicial de testes em 2026 usa alíquotas simbólicas (CBS de 0,9% e IBS de 0,1%), com aumento progressivo até as alíquotas plenas, estimadas entre 26,5% e 28% somando os dois tributos ao final da transição.</p>
@@ -3103,6 +3192,11 @@ $posts = [
 </div>
 
 <p>Quer organizar o fluxo de caixa do seu negócio durante essa transição tributária? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://www.contabeis.com.br/noticias/81660/simples-nacional-e-mei-em-2027-o-que-muda-com-a-reforma-tributaria/" target="_blank" rel="noopener">Portal Contábeis - Simples e MEI em 2027</a></li>
+</ul>
 ',
         'tags' => 'Impostos, Inflação',
     ],
@@ -3169,6 +3263,7 @@ $posts = [
         'title' => 'Juros do Rotativo do Cartão: Como Funciona o Teto de 100%',
         'category' => ['Cartão de Crédito'],
         'date' => '2026-08-19',
+        'updated' => '2026-12-28',
         'read_time' => '4 min',
         'excerpt' => 'Entenda como funciona o teto de 100% dos juros do rotativo do cartão de crédito, os 30 dias de prazo e como sair dessa dívida cara.',
         'image' => '/assets/img/post-juros-rotativo-cartao-teto-100.jpg',
@@ -3203,6 +3298,12 @@ $posts = [
 </div>
 
 <p>Quer organizar suas dívidas e sair do rotativo o quanto antes? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
+
+<h2>Fontes</h2>
+<ul>
+    <li><a href="https://agenciabrasil.ebc.com.br/economia/noticia/2024-01/bc-diz-que-teto-para-o-rotativo-so-vale-partir-desta-quarta-feira" target="_blank" rel="noopener">Agência Brasil - Teto do rotativo vale a partir de 3/1/2024</a></li>
+    <li><a href="https://agenciagov.ebc.com.br/noticias/202312/bc-regula-medidas-decorrentes-da-lei-14-690-2023-incluindo-a-portabilidade-do-credito-rotativo" target="_blank" rel="noopener">Agência Gov - BC regulamenta a Lei 14.690/2023</a></li>
+</ul>
 ',
         'tags' => 'Juros, Dívidas',
     ],
@@ -3212,8 +3313,9 @@ $posts = [
         'title' => 'Tesouro IPCA+: O Que É e Vale a Pena Investir',
         'category' => ['Finanças', 'Educação'],
         'date' => '2026-08-19',
+        'updated' => '2026-12-28',
         'read_time' => '5 min',
-        'excerpt' => 'Entenda o que é o Tesouro IPCA+, como funciona a proteção contra a inflação, o juro real atual e quando vale a pena investir nesse título.',
+        'excerpt' => 'Entenda o que é o Tesouro IPCA+, como funciona a proteção contra a inflação e quando vale a pena investir nesse título.',
         'image' => '/assets/img/post-tesouro-ipca-mais-vale-a-pena.jpg',
         'full' => true,
         'content' => '
@@ -3223,10 +3325,10 @@ $posts = [
 <p>O Tesouro IPCA+ é um título de renda fixa emitido pelo governo federal que paga ao investidor uma taxa de juro real (fixa) somada à variação do IPCA, o índice oficial de inflação do país. Isso significa que, independentemente de a inflação subir ou cair ao longo do tempo, o investidor tem garantido um ganho acima da inflação equivalente à taxa fixa contratada no momento da compra.</p>
 
 <h2>Como Funciona a Proteção Contra a Inflação</h2>
-<p>Imagine um Tesouro IPCA+ com taxa de 7% ao ano. Se a inflação medida pelo IPCA for de 4% em determinado ano, o rendimento total do título naquele período será de aproximadamente 11% (a soma da taxa fixa com a inflação do período) — garantindo que o dinheiro investido não apenas acompanhe a alta dos preços, mas também renda acima dela.</p>
+<p>Imagine um Tesouro IPCA+ com taxa de 7% ao ano. Se a inflação medida pelo IPCA for de 4% em determinado ano, o rendimento total do título naquele período será de cerca de 11,28% antes de impostos e taxas (1,07 × 1,04 − 1, pois as taxas se compõem) — garantindo que o dinheiro investido não apenas acompanhe a alta dos preços, mas também renda acima dela.</p>
 
-<h2>O Juro Real Atual</h2>
-<p>Segundo dados recentes do mercado, o Tesouro IPCA+ tem entregado rentabilidade real entre 7% e 7,68% ao ano — um patamar historicamente considerado elevado. A série histórica mostra que juro real acima de 7,5% no Tesouro IPCA+ é relativamente raro, o que leva analistas a considerar o momento atual como favorável para quem busca travar uma taxa alta por um período mais longo.</p>
+<h2>Taxas do Tesouro IPCA+</h2>
+<p>As taxas do Tesouro IPCA+ mudam com o tempo e variam conforme o vencimento. Antes de investir, consulte a taxa atual no site oficial do Tesouro Direto.</p>
 
 <h2>Tesouro IPCA+ x Tesouro Selic x Tesouro Prefixado</h2>
 <table>
@@ -3245,7 +3347,7 @@ $posts = [
 </ul>
 
 <h2>Vale a Pena Investir Agora?</h2>
-<p>Com o juro real atual em patamar historicamente elevado, especialistas apontam que manter títulos do Tesouro IPCA+ na carteira continua sendo uma forma sólida de garantir ganho real e proteger o poder de compra no longo prazo — especialmente para objetivos como aposentadoria, que se beneficiam de taxas travadas por períodos mais longos.</p>
+<p>Para quem pretende levar o título até o vencimento, manter títulos do Tesouro IPCA+ na carteira continua sendo uma forma sólida de garantir ganho real e proteger o poder de compra no longo prazo — especialmente para objetivos como aposentadoria, que se beneficiam de taxas travadas por períodos mais longos.</p>
 
 <div class="callout">
     <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional e não constitui recomendação de investimento. Rentabilidades passadas não garantem resultados futuros — avalie seu perfil de investidor antes de aplicar recursos.</p>
