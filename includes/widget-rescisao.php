@@ -182,12 +182,14 @@
   }
 
   #calc-rescisao-app .cr-header h2 {
+    color: #fff;
     margin: 0 0 6px;
     font-size: 1.6rem;
     font-weight: 700;
   }
 
   #calc-rescisao-app .cr-header p {
+    color: #dbe6f5;
     margin: 0;
     font-size: 0.95rem;
     opacity: 0.85;
