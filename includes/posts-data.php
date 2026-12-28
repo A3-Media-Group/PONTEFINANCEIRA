@@ -970,53 +970,43 @@ $posts = [
 
     [
         'slug' => 'fim-isencao-lci-lca-tributacao',
-        'title' => 'Isenção de LCI e LCA: O Que Continua Valendo Para Quem Investe',
+        'title' => 'LCI e LCA com IR de 5% em 2027: o Que Muda Para Quem Investe',
         'category' => ['Finanças', 'Notícias'],
         'date' => '2026-08-18',
-        'read_time' => '4 min',
-        'excerpt' => 'LCI e LCA seguem isentas de IR para pessoa física. Entenda o debate sobre o fim da isenção, o que dizem os bancos e o que acompanhar.',
+        'read_time' => '3 min',
+        'excerpt' => 'A Lei 15.588/2026 cria IR de 5% sobre LCI e LCA emitidas a partir de 2027. Veja o que continua isento e como comparar com o CDB.',
         'image' => '/assets/img/post-fim-isencao-lci-lca-tributacao.jpg',
         'full' => true,
         'content' => '
-<div class="callout"><p><strong>Atualização em 28/12/2026:</strong> LCI e LCA <strong>continuam isentas</strong> de Imposto de Renda para pessoa física. A MP 1.303/2025, que previa tributar novas emissões, perdeu a validade em outubro de 2025. O texto abaixo trata de uma sinalização feita em agosto de 2026.</p></div>
-<p>O fim da isenção de LCI e LCA voltou a ser discutido pelo governo federal, e a notícia já preocupa quem investe nesses papéis de renda fixa justamente pela ausência de Imposto de Renda. Segundo o InfoMoney, o ministro da Fazenda, Dario Durigan, sinalizou que a medida pode ser revisitada em um eventual segundo mandato, para corrigir o que classifica como "distorções do mercado".</p>
+<div class="callout"><p><strong>Atualizado em 28/12/2026:</strong> a Lei 15.588/2026, publicada em 16/12/2026, criou Imposto de Renda de 5% sobre os rendimentos de LCI e LCA <strong>emitidas e integralizadas a partir de 1º de janeiro de 2027</strong>. Os títulos emitidos e integralizados até 31/12/2026 continuam isentos.</p></div>
 
 <h2>O Que São LCI e LCA</h2>
-<p>LCI (Letra de Crédito Imobiliário) e LCA (Letra de Crédito do Agronegócio) são títulos de renda fixa emitidos por bancos para captar recursos destinados, respectivamente, ao financiamento imobiliário e ao agronegócio. Hoje, o principal atrativo desses papéis para o investidor pessoa física é a isenção total de Imposto de Renda sobre os rendimentos — diferente de CDBs e Tesouro Direto, que seguem a tabela regressiva do IR.</p>
+<p>LCI (Letra de Crédito Imobiliário) e LCA (Letra de Crédito do Agronegócio) são títulos de renda fixa emitidos por bancos para captar recursos destinados ao financiamento imobiliário e ao agronegócio.</p>
 
-<h2>A Proposta do Governo</h2>
-<p>O artigo do InfoMoney não especifica uma alíquota exata de tributação proposta, mas confirma que a ideia central é acabar com a isenção fiscal desses títulos. A justificativa da equipe econômica é que a isenção hoje beneficia desproporcionalmente investidores de maior renda, que concentram parte relevante das aplicações em LCI e LCA para reduzir a carga tributária sobre os ganhos.</p>
-<p>Segundo o levantamento, as LCIs representam hoje cerca de 20% do funding do setor de crédito imobiliário no Brasil — um volume relevante que ajuda a explicar a reação dos bancos à proposta.</p>
-
-<h2>O Que os Bancos Estão Dizendo</h2>
-<p>Executivos de grandes bancos já se posicionaram publicamente contra a mudança:</p>
+<h2>O Que Muda</h2>
 <ul>
-    <li><strong>Romero Albuquerque (Bradesco):</strong> "Com a tributação, é inevitável que tenhamos um incremento do custo do crédito imobiliário";</li>
-    <li><strong>Paulo Duailibi (Santander):</strong> "É fundamental manter a isenção. Este é o meu maior ponto de preocupação".</li>
+    <li><strong>Título emitido até 31/12/2026:</strong> segue sem Imposto de Renda para pessoa física;</li>
+    <li><strong>Título emitido a partir de 01/01/2027:</strong> 5% de Imposto de Renda, retido na fonte, sobre o rendimento;</li>
+    <li><strong>Outros papéis:</strong> a mesma regra vale para CRI, CRA e LIG.</li>
 </ul>
-<p>O argumento dos bancos é que, se as LCIs deixarem de ser isentas, os investidores vão exigir uma remuneração maior para compensar o imposto — encarecendo o custo de captação dos bancos e, no fim da cadeia, repassando esse custo extra para quem financia um imóvel.</p>
+<p>Atenção à renovação automática: se o dinheiro de um título antigo for reaplicado em um título emitido em 2027, o novo já entra com os 5%.</p>
 
-<h2>A Proposta Ainda Não Saiu do Papel</h2>
-<p>É importante deixar claro: por enquanto, a mudança é apenas uma sinalização do governo, condicionada a cenários políticos futuros — inclusive à reeleição do presidente. Não há projeto de lei formal em tramitação nem data definida para qualquer mudança na tributação de LCI e LCA. A isenção continua valendo normalmente para quem já tem ou pretende investir nesses papéis hoje.</p>
-
-<h2>O Que Fazer Enquanto a Discussão Não Avança</h2>
-<p>Para quem já investe ou pensa em investir em LCI e LCA, a recomendação de especialistas costuma ser aproveitar a isenção atual enquanto ela existir, sem tomar decisões precipitadas baseadas em uma proposta que ainda não virou lei. Vale continuar comparando a rentabilidade líquida desses papéis com outras opções de renda fixa — nosso guia sobre <a href="/artigo/tesouro-selic-ou-poupanca-2026">Tesouro Selic ou poupança</a> ajuda a entender a lógica de comparar rendimento líquido considerando impostos, o mesmo raciocínio que vale para LCI, LCA e CDB.</p>
-<p>Quem ainda não começou a investir e quer entender melhor como esses produtos se encaixam numa carteira também pode conferir nosso guia completo sobre <a href="/artigo/como-comecar-a-investir">como começar a investir</a>.</p>
+<h2>Como Comparar com o CDB</h2>
+<p>O CDB continua pagando a tabela regressiva (de 22,5% a 15%). Por isso, compare sempre o rendimento líquido: com prazo acima de 720 dias, uma LCA nova que paga 90% do CDI equivale a um CDB de cerca de 100,6% do CDI (90 × 0,95 ÷ 0,85). Veja também o guia <a href="/artigo/cdb-lci-lca-diferenca-qual-escolher">CDB, LCI ou LCA</a>.</p>
 
 <div class="callout">
-    <p><strong>Aviso importante:</strong> este conteúdo tem caráter exclusivamente educacional e não constitui recomendação de investimento. A proposta de tributação de LCI e LCA ainda está em discussão e pode não se concretizar — acompanhe fontes oficiais antes de tomar decisões financeiras baseadas nela.</p>
+    <p><strong>Aviso importante:</strong> conteúdo educacional, não é recomendação de investimento.</p>
 </div>
 
 <h2>Fontes</h2>
 <ul>
-    <li>InfoMoney — <a href="https://www.infomoney.com.br/minhas-financas/na-mira-do-governo-fim-da-isencao-de-lci-travaria-credito-imobiliario-dizem-bancos/" target="_blank" rel="noopener">Na mira do governo, fim da isenção de LCI travaria crédito imobiliário, dizem bancos</a></li>
-
-    <li><a href="https://borainvestir.b3.com.br/tipos-de-investimentos/renda-fixa/lci-lca-e-lc/investimentos-isentos-como-declarar-lci-e-lca-corretamente-no-imposto-de-renda-2026/" target="_blank" rel="noopener">B3 Bora Investir: como declarar LCI e LCA em 2026</a></li>
+    <li><a href="https://www.itau.com.br/investimentos/noticias/tributacao-lci-lca-cri-cra-lig/" target="_blank" rel="noopener">Itaú: nova lei institui IR de 5% sobre LCI, LCA, CRI, CRA e LIG</a></li>
+    <li><a href="https://blog.meuir.com.br/lci-lca-imposto-de-renda-5-por-cento-lei-15588/" target="_blank" rel="noopener">MeuIR: Lei 15.588 e o IR sobre LCI e LCA</a></li>
 </ul>
 
-<p>Quer comparar o rendimento líquido de diferentes investimentos de renda fixa? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos e investimentos</a> gratuito.</p>
+<p>Quer comparar o rendimento de diferentes aplicações? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos e investimentos</a> gratuito.</p>
 ',
-        'tags' => 'fim da isenção de lci, lci vai pagar imposto de renda, tributação lci lca 2027, vale a pena investir em lci 2026',
+        'tags' => 'lci vai pagar imposto de renda, ir 5% lci lca 2027, lei 15.588, tributação lci lca',
     ],
 
     [
@@ -3962,7 +3952,7 @@ $posts = [
 <h2>Onde o CDI Aparece</h2>
 <p>Além dos CDBs, o CDI serve de referência para:</p>
 <ul>
-    <li>LCI e LCA (Letras de Crédito Imobiliário e do Agronegócio) — continuam isentas de IR para pessoa física; veja o <a href="/artigo/fim-isencao-lci-lca-tributacao">debate sobre a isenção de LCI e LCA</a>;</li>
+    <li>LCI e LCA (Letras de Crédito Imobiliário e do Agronegócio) — isentas de IR para pessoa física se emitidas até 31/12/2026; as emitidas a partir de 2027 pagam 5% (veja <a href="/artigo/fim-isencao-lci-lca-tributacao">o que muda na LCI e LCA</a>);</li>
     <li>Fundos DI e fundos de renda fixa referenciados;</li>
     <li>Fundos multimercado, que costumam usar o CDI como meta mínima de rentabilidade (benchmark);</li>
     <li>Operações de crédito entre instituições financeiras, o que indiretamente influencia o custo do crédito para o consumidor final.</li>
@@ -4262,27 +4252,27 @@ $posts = [
     <li>De 361 a 720 dias: 17,5%;</li>
     <li>Acima de 720 dias: 15%.</li>
 </ul>
-<p>Essa tabela vale para os CDBs. LCIs e LCAs continuam isentas de Imposto de Renda para pessoa física: a Medida Provisória 1.303/2025, que previa tributá-las, perdeu a validade em outubro de 2025 sem virar lei. Como o imposto do CDB é maior nos prazos curtos, vale olhar sempre o rendimento líquido.</p>
+<p>Essa tabela vale para os CDBs. LCIs e LCAs emitidas até 31/12/2026 são isentas de Imposto de Renda para pessoa física; as emitidas a partir de 2027 pagam 5% (Lei 15.588/2026). Como o imposto do CDB é maior nos prazos curtos, vale olhar sempre o rendimento líquido.</p>
 
 <h2>O Que é LCI e LCA</h2>
-<p>LCI (Letra de Crédito Imobiliário) e LCA (Letra de Crédito do Agronegócio) funcionam de forma parecida ao CDB — também são títulos emitidos por bancos —, mas o dinheiro captado é direcionado obrigatoriamente para financiar os setores imobiliário ou do agronegócio, respectivamente. Para pessoa física, os rendimentos são isentos de Imposto de Renda, e por isso podem superar um CDB mesmo com um percentual do CDI menor. O debate sobre tributá-las está no artigo sobre <a href="/artigo/fim-isencao-lci-lca-tributacao">a isenção de LCI e LCA</a>.</p>
+<p>LCI (Letra de Crédito Imobiliário) e LCA (Letra de Crédito do Agronegócio) funcionam de forma parecida ao CDB — também são títulos emitidos por bancos —, mas o dinheiro captado é direcionado obrigatoriamente para financiar os setores imobiliário ou do agronegócio, respectivamente. Para pessoa física, a tributação é zero nos títulos emitidos até 31/12/2026 e de 5% nos emitidos a partir de 2027 — menor que a do CDB, por isso podem superá-lo mesmo com um percentual do CDI menor. Veja <a href="/artigo/fim-isencao-lci-lca-tributacao">o que muda na LCI e LCA</a>.</p>
 
 <h2>Principais Diferenças Entre os Três</h2>
 <ul>
     <li><strong>Emissor:</strong> os três são emitidos por bancos, mas CDB não tem restrição de destinação do recurso, enquanto LCI e LCA precisam financiar imóveis ou agronegócio;</li>
-    <li><strong>Tributação:</strong> o CDB paga Imposto de Renda pela tabela regressiva; LCI e LCA são isentas para pessoa física;</li>
+    <li><strong>Tributação:</strong> o CDB paga Imposto de Renda pela tabela regressiva; LCI e LCA são isentas para pessoa física nos títulos emitidos até 2026 e pagam 5% nos emitidos a partir de 2027;</li>
     <li><strong>Valor mínimo de aplicação:</strong> LCI e LCA costumam exigir aportes iniciais mais altos que muitos CDBs disponíveis no mercado;</li>
     <li><strong>Liquidez:</strong> CDBs com liquidez diária são mais comuns; LCI e LCA costumam ter prazos de carência mais longos, geralmente de 90 dias ou mais;</li>
     <li><strong>Garantia do FGC:</strong> os três contam com a proteção do Fundo Garantidor de Créditos até o limite de R$ 250 mil por CPF e instituição, o que os torna investimentos de baixo risco.</li>
 </ul>
 
 <h3>Exemplo Prático de Comparação</h3>
-<p>Imagine R$ 10.000 aplicados por 24 meses, com o CDI em torno de 13,65% ao ano (mantido constante só para o exemplo). Um CDB a 100% do CDI renderia cerca de R$ 2.916; descontado o IR de 15%, sobram cerca de R$ 2.479. Uma LCA a 90% do CDI renderia cerca de R$ 2.608, sem IR. Nesse cenário a LCA leva vantagem: para empatar com ela, o CDB precisaria pagar perto de 105% do CDI. A conta muda conforme o percentual oferecido e o prazo, por isso vale simular antes de decidir.</p>
+<p>Imagine R$ 10.000 aplicados por 24 meses, com o CDI em torno de 13,65% ao ano (mantido constante só para o exemplo). Um CDB a 100% do CDI renderia cerca de R$ 2.916; descontado o IR de 15%, sobram cerca de R$ 2.479. Uma LCA a 90% do CDI renderia cerca de R$ 2.608. Se emitida até 31/12/2026, não há IR e a LCA leva vantagem (o CDB precisaria pagar perto de 105% do CDI). Se emitida a partir de 2027, o IR de 5% reduz o ganho para cerca de R$ 2.478: praticamente um empate com o CDB. A conta muda conforme o percentual oferecido e o prazo, por isso vale simular antes de decidir.</p>
 
 <h2>Qual Escolher de Acordo com o Objetivo</h2>
 <ul>
     <li><strong>Para a reserva de emergência:</strong> prefira um CDB com liquidez diária e rentabilidade de pelo menos 100% do CDI — veja nosso guia sobre <a href="/artigo/reserva-de-emergencia-quanto-guardar">quanto guardar e onde investir a reserva de emergência</a>;</li>
-    <li><strong>Para objetivos de médio prazo, sem necessidade de resgate imediato:</strong> compare a rentabilidade líquida (CDB já descontado o imposto) com a de uma LCI ou LCA de prazo parecido; a isenção costuma pesar a favor delas, desde que você possa esperar a carência;</li>
+    <li><strong>Para objetivos de médio prazo, sem necessidade de resgate imediato:</strong> compare a rentabilidade líquida (CDB já descontado o imposto) com a de uma LCI ou LCA de prazo parecido; o imposto menor costuma pesar a favor delas, desde que você possa esperar a carência;</li>
     <li><strong>Para quem busca prazos mais longos e consegue deixar o dinheiro parado:</strong> LCI e LCA com boas taxas podem valer a pena, principalmente quando emitidas por bancos menores, que costumam pagar mais para atrair recursos.</li>
 </ul>
 <p>Na dúvida, o cálculo mais confiável é sempre comparar a rentabilidade líquida final de cada opção para o mesmo prazo — não basta olhar o percentual do CDI anunciado, é preciso considerar também o imposto e a liquidez de cada produto.</p>
@@ -6242,7 +6232,7 @@ $posts = [
 </ul>
 
 <h2>Como Funciona o Imposto de Renda</h2>
-<p>Os rendimentos do Tesouro Direto seguem a tabela regressiva do Imposto de Renda, a mesma que vale para CDBs — a alíquota começa em 22,5% para resgates em até 180 dias e cai progressivamente até 15% para aplicações mantidas por mais de 720 dias. Quem resgata antes de 30 dias da aplicação também paga IOF regressivo sobre o rendimento. Para quem está comparando esse tipo de investimento com outras opções de renda fixa, vale conferir nosso guia sobre a <a href="/artigo/cdb-lci-lca-diferenca-qual-escolher">diferença entre CDB, LCI e LCA</a> — diferente do Tesouro Direto, LCI e LCA costumam ser isentas de Imposto de Renda para pessoa física.</p>
+<p>Os rendimentos do Tesouro Direto seguem a tabela regressiva do Imposto de Renda, a mesma que vale para CDBs — a alíquota começa em 22,5% para resgates em até 180 dias e cai progressivamente até 15% para aplicações mantidas por mais de 720 dias. Quem resgata antes de 30 dias da aplicação também paga IOF regressivo sobre o rendimento. Para quem está comparando esse tipo de investimento com outras opções de renda fixa, vale conferir nosso guia sobre a <a href="/artigo/cdb-lci-lca-diferenca-qual-escolher">diferença entre CDB, LCI e LCA</a> — diferente do Tesouro Direto, a LCI e a LCA pagam menos imposto: zero nos títulos emitidos até 2026 e 5% nos emitidos a partir de 2027.</p>
 
 <h2>Passo a Passo Para Investir</h2>
 <ol>
