@@ -28,11 +28,11 @@ $posts = [
 
     [
         'slug' => 'como-comecar-a-investir',
-        'title' => 'Como Começar a Investir: Guia Completo para Iniciantes em 2026',
+        'title' => 'Como Começar a Investir: Guia para Iniciantes em 2026',
         'category' => ['Educação'],
         'date' => '2026-08-03',
         'read_time' => '4 min',
-        'excerpt' => 'Descubra como começar a investir do zero, criar sua reserva de emergência, conhecer os principais tipos de investimentos e dar os primeiros passos rumo à independência financeira.',
+        'excerpt' => 'Como começar a investir do zero: monte sua reserva de emergência, conheça os principais investimentos e dê os primeiros passos.',
         'image' => '/assets/img/post-investir.jpg',
         'full' => true,
         'content' => '
@@ -112,7 +112,7 @@ $posts = [
 <h2>Simule Seus Investimentos</h2>
 <p>Quer descobrir quanto seu dinheiro pode render ao longo do tempo? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'investimentos, como investir, investimentos para iniciantes, tesouro direto, renda fixa, ações, juros compostos, educação financeira, independência financeira, planejamento financeiro, reserva de emergência, finanças pessoais',
+        'tags' => 'Investimentos, Reserva de emergência',
     ],
 
     [
@@ -121,7 +121,7 @@ $posts = [
         'category' => ['Notícias'],
         'date' => '2026-08-03',
         'read_time' => '1 min',
-        'excerpt' => 'Nos últimos anos, as compras online se tornaram essenciais, mas o aumento das fraudes digitais levanta preocupações sobre a segurança nas transações. Descubra como Visa e Mastercard estão utilizando inteligência artificial para proteger os consumidores.',
+        'excerpt' => 'Segurança nas compras online: veja como Visa e Mastercard usam inteligência artificial contra fraudes e para proteger os consumidores.',
         'image' => '/assets/img/post-compras-online.jpg',
         'full' => true,
         'content' => '
@@ -137,12 +137,12 @@ $posts = [
 <h2>Conclusão</h2>
 <p>À medida que as compras online continuam a crescer, a segurança se torna uma preocupação cada vez mais importante. As iniciativas de Visa e Mastercard de adotar a IA em seus protocolos de segurança são passos cruciais para proteger os consumidores e garantir que suas experiências de compra sejam positivas e seguras. Com essas tecnologias em desenvolvimento, o futuro das compras online parece mais seguro do que nunca.</p>
 ',
-        'tags' => 'segurança digital, fraudes online, inteligência artificial, visa, mastercard, compras online, cartão de crédito',
+        'tags' => 'Golpes',
     ],
 
     [
         'slug' => 'tesouro-selic-ou-poupanca-2026',
-        'title' => 'Poupança ou Tesouro Selic: Qual Rende Mais com a Selic em 13,75%?',
+        'title' => 'Poupança ou Tesouro Selic: Qual Rende Mais com 13,75%?',
         'category' => ['Educação', 'Finanças'],
         'date' => '2026-08-16',
         'read_time' => '5 min',
@@ -198,7 +198,7 @@ $posts = [
 
 <p>Quer simular quanto seu dinheiro pode render com a Selic atual? Acesse nosso <a href="/simuladores-financeiros.php">simulador de juros compostos e investimentos</a> e compare cenários gratuitamente.</p>
 ',
-        'tags' => 'poupança ou tesouro selic, rendimento da poupança 2026, tesouro selic como funciona, selic 14% investimentos, reserva de emergência',
+        'tags' => 'Reserva de emergência, Renda fixa, Selic, Investimentos',
         'faq' => [
             ['Vale a pena trocar a poupança pelo Tesouro Selic?', 'Para quem já tem reserva de emergência guardada na poupança, migrar para o Tesouro Selic costuma valer a pena no cenário atual, especialmente para valores que ficarão parados por mais de alguns meses, já que a rentabilidade líquida tende a ser superior no título público.'],
             ['O CDB também vale a pena comparar com a poupança e o Tesouro Selic?', 'Sim. CDBs com liquidez diária também acompanham a Selic e, em alguns casos, oferecem mais de 100% do CDI. Vale comparar a rentabilidade líquida (já descontado o IR) e verificar a cobertura do Fundo Garantidor de Créditos (FGC).'],
@@ -207,11 +207,11 @@ $posts = [
 
     [
         'slug' => 'pix-parcelado-como-funciona',
-        'title' => 'Pix Parcelado: O Banco Central Desistiu de Regular. O Que Isso Muda Para Você',
+        'title' => 'Pix Parcelado: BC Desistiu de Regular. O Que Muda?',
         'category' => ['Notícias', 'Cartão de Crédito'],
         'date' => '2026-08-16',
         'read_time' => '4 min',
-        'excerpt' => 'Em dezembro de 2025, o BC desistiu de criar regras para o Pix Parcelado. O crédito no Pix segue sendo oferecido pelos bancos: compare o custo antes de usar.',
+        'excerpt' => 'Em dezembro de 2025, o BC desistiu de criar regras para o Pix Parcelado. Os bancos seguem oferecendo crédito no Pix: compare o custo antes de usar.',
         'image' => '/assets/img/post-pix-parcelado.jpg',
         'full' => true,
         'content' => '
@@ -240,12 +240,12 @@ $posts = [
     <li><a href="https://www.opovo.com.br/noticias/economia/2025/12/04/apos-adiamentos-banco-central-desiste-de-regular-pix-parcelado.html" target="_blank" rel="noopener">O Povo: após adiamentos, Banco Central desiste de regular Pix Parcelado</a></li>
 </ul>
 ',
-        'tags' => 'pix parcelado como funciona, pix parcelado banco central, crédito pelo pix, cet pix parcelado, cartão de crédito',
+        'tags' => 'Pix, Juros',
     ],
 
     [
         'slug' => 'nome-sujo-como-consultar-2026',
-        'title' => 'Nome Sujo em 2026: Como Consultar Grátis e Sair da Inadimplência',
+        'title' => 'Nome Sujo 2026: Como Consultar Grátis e Negociar',
         'category' => ['Score de Crédito', 'Renegociação'],
         'date' => '2026-08-16',
         'read_time' => '5 min',
@@ -309,7 +309,7 @@ $posts = [
 
 <p>Quer organizar suas dívidas e planejar a quitação? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'como saber se meu nome está sujo, consultar nome sujo grátis, inadimplência no brasil 2026, negociar dívidas atrasadas, score de crédito',
+        'tags' => 'Nome negativado, Dívidas',
         'faq' => [
             ['Consultar o CPF pelo Serasa ou SPC deixa meu nome mais sujo?', 'Não. A consulta é apenas informativa e não gera nenhum registro de dívida nem altera o score.'],
             ['Depois de pagar, o nome sai da lista de negativados na hora?', 'Normalmente a baixa é feita em até cinco dias úteis após o pagamento ser confirmado ao credor, mas o prazo pode variar conforme a instituição.'],
@@ -318,7 +318,7 @@ $posts = [
 
     [
         'slug' => 'consignado-clt-fgts-garantia',
-        'title' => 'Consignado CLT com Garantia do FGTS: Como Funciona e Vale a Pena em 2026?',
+        'title' => 'Consignado CLT com Garantia do FGTS: Vale a Pena?',
         'category' => ['Notícias', 'Educação'],
         'date' => '2026-08-17',
         'read_time' => '5 min',
@@ -390,12 +390,12 @@ $posts = [
 
 <p>Quer simular quanto do seu FGTS está disponível antes de decidir? Acesse nossa <a href="/calculadoras/fgts.php">calculadora de FGTS gratuita</a> e planeje com números reais.</p>
 ',
-        'tags' => 'consignado clt com garantia do fgts, juros consignado clt, crédito do trabalhador fgts, vale a pena consignado clt, empréstimo consignado 2026',
+        'tags' => 'Consignado, FGTS, Empréstimos, Direitos trabalhistas',
     ],
 
     [
         'slug' => 'restituicao-imposto-renda-2026-quarto-lote',
-        'title' => 'Restituição do Imposto de Renda 2026: o 4º Lote e Como Consultar',
+        'title' => 'Restituição do IR 2026: 4º Lote e Como Consultar',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-08-17',
         'read_time' => '4 min',
@@ -459,7 +459,7 @@ $posts = [
 
 <p>Quer planejar o melhor destino para a sua restituição? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos e investimentos</a> e compare os cenários antes de decidir.</p>
 ',
-        'tags' => 'restituição do imposto de renda 2026, quarto lote imposto de renda 2026, consultar restituição imposto de renda, prioridade restituição imposto de renda',
+        'tags' => 'Imposto de renda, Impostos',
     ],
 
     [
@@ -525,7 +525,7 @@ $posts = [
 
 <p>Quer organizar melhor suas finanças e reduzir a exposição a imprevistos? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'golpe do pix como recuperar dinheiro, med mecanismo especial de devolução, alerta de golpe pix banco central, pix mais seguro 2026',
+        'tags' => 'Pix, Golpes',
     ],
 
     [
@@ -573,7 +573,7 @@ $posts = [
 
 <p>Quer organizar seu orçamento considerando os próximos reajustes? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'salário mínimo 2027, novo salário mínimo valor, aumento salário mínimo 2027, quanto vai ser o salário mínimo em 2027',
+        'tags' => 'Benefícios, INSS',
     ],
 
     [
@@ -640,12 +640,12 @@ $posts = [
 
 <p>Quer organizar melhor o orçamento do mês com o valor do benefício? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'calendário bolsa família agosto 2026, bolsa família nis final, quando cai o bolsa família, valor bolsa família 2026',
+        'tags' => 'Benefícios',
     ],
 
     [
         'slug' => 'como-aumentar-score-credito',
-        'title' => 'Como Aumentar o Score de Crédito: Guia Completo com os 6 Fatores da Serasa',
+        'title' => 'Como Aumentar o Score de Crédito: os 6 Fatores da Serasa',
         'category' => ['Score de Crédito', 'Educação'],
         'date' => '2026-08-17',
         'read_time' => '5 min',
@@ -708,7 +708,7 @@ $posts = [
 
 <p>Já sabe seu score e quer organizar as finanças para mantê-lo em alta? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'como aumentar o score de crédito, score de crédito serasa, score de 0 a 1000, consultar score grátis',
+        'tags' => 'Nome negativado, Juros',
     ],
 
     [
@@ -749,12 +749,12 @@ $posts = [
     <li><a href="https://planalto.gov.br/ccivil_03/leis/lcp/lcp238.htm" target="_blank" rel="noopener">Lei Complementar nº 238/2026</a></li>
 </ul>
 ',
-        'tags' => 'novo limite do mei, limite de faturamento mei 2026, mei pode contratar 2 funcionários, quando muda o limite do mei',
+        'tags' => 'MEI, Pequenas empresas, Impostos',
     ],
 
     [
         'slug' => 'seguro-carro-mais-barato-motorista-menor-risco',
-        'title' => 'Seguro de Carro Mais Barato: Como Motoristas de Menor Risco Podem Pagar Até R$ 900 a Menos',
+        'title' => 'Seguro de Carro Mais Barato: Até R$ 900 a Menos',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-08-18',
         'read_time' => '4 min',
@@ -806,12 +806,12 @@ $posts = [
 
 <p>Quer organizar o orçamento para caber seguro, IPVA e outras despesas do carro sem sustos? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'seguro de carro mais barato, desconto seguro auto motorista de menor risco, como reduzir o valor do seguro do carro, sinistralidade seguro auto',
+        'tags' => 'Carros',
     ],
 
     [
         'slug' => 'financiamento-imobiliario-2026-novo-modelo',
-        'title' => 'Financiamento Imobiliário 2026: Banco Central Testa Novo Modelo e Muda Taxas',
+        'title' => 'Financiamento Imobiliário 2026: BC Testa Novo Modelo',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-08-18',
         'read_time' => '4 min',
@@ -857,12 +857,12 @@ $posts = [
 
 <p>Quer simular diferentes cenários de financiamento antes de decidir? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos</a> e compare o custo total em cada prazo.</p>
 ',
-        'tags' => 'financiamento imobiliário 2026, taxa de juros financiamento imobiliário, novo modelo de crédito imobiliário banco central, financiar imóvel acima de 1 milhão',
+        'tags' => 'Financiamento, Imóveis, Juros, Selic',
     ],
 
     [
         'slug' => 'iptu-tamanho-imovel-stf-inconstitucional',
-        'title' => 'IPTU por Tamanho do Imóvel é Inconstitucional, Decide STF; Veja se Você Pode Ter Restituição',
+        'title' => 'IPTU por Tamanho do Imóvel é Inconstitucional, Decide STF',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-08-18',
         'read_time' => '4 min',
@@ -906,12 +906,12 @@ $posts = [
 
 <p>Quer organizar o orçamento considerando IPTU, financiamento e demais custos do seu imóvel? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'iptu por tamanho do imóvel, restituição de iptu pago a mais, stf decisão iptu 2026, alíquota de iptu por metro quadrado',
+        'tags' => 'Imóveis, Impostos',
     ],
 
     [
         'slug' => 'como-negociar-mensalidade-escolar-2027',
-        'title' => 'Mensalidade Escolar Pode Subir Até 11% em 2027: Como Negociar Desconto',
+        'title' => 'Mensalidade Escolar 2027: Como Negociar Desconto',
         'category' => ['Orçamento', 'Notícias'],
         'date' => '2026-08-18',
         'read_time' => '4 min',
@@ -965,7 +965,7 @@ $posts = [
 
 <p>Quer organizar o orçamento familiar antes do reajuste chegar? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'como negociar mensalidade escolar, reajuste mensalidade escolar 2027, desconto mensalidade escolar, aumento mensalidade escola particular',
+        'tags' => 'Finanças em família, Controle de gastos',
     ],
 
     [
@@ -1006,12 +1006,12 @@ $posts = [
 
 <p>Quer comparar o rendimento de diferentes aplicações? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos e investimentos</a> gratuito.</p>
 ',
-        'tags' => 'lci vai pagar imposto de renda, ir 5% lci lca 2027, lei 15.588, tributação lci lca',
+        'tags' => 'Renda fixa, Investimentos, Impostos',
     ],
 
     [
         'slug' => 'mulheres-previdencia-privada-menos-investem',
-        'title' => 'Mulheres na Previdência Privada: Por Que o Aporte Delas é 23% Menor e Como Mudar Isso',
+        'title' => 'Mulheres na Previdência Privada: Aporte 23% Menor',
         'category' => ['Educação', 'Finanças'],
         'date' => '2026-08-19',
         'read_time' => '4 min',
@@ -1067,16 +1067,16 @@ $posts = [
 
 <p>Quer simular quanto seus aportes mensais podem render até a aposentadoria? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos</a> gratuito.</p>
 ',
-        'tags' => 'mulheres na previdência privada, diferença salarial mulheres aposentadoria, seguro para mulheres desconto, como começar a investir na previdência privada',
+        'tags' => 'Aposentadoria, Investimentos, Finanças em família',
     ],
 
     [
         'slug' => 'direitos-trabalhistas-empresa-recuperacao-judicial',
-        'title' => 'Empresa em Recuperação Judicial: O Que Acontece com Seus Direitos Trabalhistas',
+        'title' => 'Recuperação Judicial: Como Ficam os Direitos Trabalhistas',
         'category' => ['Notícias', 'Educação'],
         'date' => '2026-08-19',
         'read_time' => '4 min',
-        'excerpt' => 'Entenda o que muda nos direitos trabalhistas quando a empresa entra em recuperação judicial, quais verbas ficam protegidas e o que fazer se você for demitido.',
+        'excerpt' => 'Recuperação judicial e direitos trabalhistas: o que muda, quais verbas ficam protegidas e o que fazer se você for demitido.',
         'image' => '/assets/img/post-direitos-trabalhistas-empresa-recuperacao-judicial.jpg',
         'full' => true,
         'content' => '
@@ -1122,16 +1122,16 @@ $posts = [
 
 <p>Quer calcular o que você tem direito a receber numa rescisão? Use nossa <a href="/calculadoras/rescisao.php">calculadora de rescisão trabalhista</a> gratuita.</p>
 ',
-        'tags' => 'direitos trabalhistas recuperação judicial, demitido empresa recuperação judicial direitos, fgts recuperação judicial, seguro desemprego demissão recuperação judicial',
+        'tags' => 'Direitos trabalhistas, FGTS',
     ],
 
     [
         'slug' => 'taxa-juros-credito-pequenas-empresas',
-        'title' => 'Taxa de Juros do Crédito para Pequenas Empresas: 63% dos Donos Não Sabem Quanto Pagam',
+        'title' => 'Juros para Pequenas Empresas: 63% Não Sabem Quanto Pagam',
         'category' => ['Finanças', 'Educação'],
         'date' => '2026-08-19',
         'read_time' => '4 min',
-        'excerpt' => 'Estudo mostra que 63% dos empresários não sabem a taxa de juros que pagam no crédito. Veja como calcular o CET e evitar a inadimplência nas pequenas empresas.',
+        'excerpt' => 'Estudo mostra que 63% dos empresários não sabem os juros que pagam no crédito. Veja como calcular o CET e evitar a inadimplência na pequena empresa.',
         'image' => '/assets/img/post-taxa-juros-credito-pequenas-empresas.jpg',
         'full' => true,
         'content' => '
@@ -1182,7 +1182,7 @@ $posts = [
 
 <p>Quer organizar o fluxo de caixa do seu negócio e planejar o próximo crédito com mais segurança? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'taxa de juros do crédito para pequenas empresas, inadimplência pmes 2026, cet custo efetivo total empresa, gestão financeira para microempreendedor',
+        'tags' => 'Pequenas empresas, Empréstimos, Juros',
     ],
 
     [
@@ -1259,12 +1259,12 @@ $posts = [
 
 <p>Quer saber exatamente quanto você tem a receber? Use nossa <a href="/calculadoras/rescisao.php">calculadora de rescisão gratuita</a> e simule seu caso em poucos minutos.</p>
 ',
-        'tags' => 'rescisão contrato de trabalho, cálculo rescisão trabalhista, aviso prévio proporcional, direitos demissão sem justa causa, calculadora de rescisão',
+        'tags' => 'Direitos trabalhistas',
     ],
 
     [
         'slug' => 'fgts-calculadora',
-        'title' => 'Tudo o Que Você Precisa Saber Sobre FGTS e uma Super Calculadora Para Gerenciar Seu Fundo de Garantia',
+        'title' => 'FGTS: Saque, Consulta de Saldo e Calculadora',
         'category' => ['Educação'],
         'date' => '2026-07-23',
         'read_time' => '6 min',
@@ -1321,7 +1321,7 @@ $posts = [
 
 <p>Quer saber exatamente quanto você tem disponível no FGTS? Use nossa <a href="/calculadoras/fgts.php">calculadora gratuita</a> e simule seu saldo agora.</p>
 ',
-        'tags' => 'fgts o que é, calculadora fgts, saque aniversário fgts, quando posso sacar o fgts, multa rescisória fgts',
+        'tags' => 'FGTS, Direitos trabalhistas',
     ],
 
     [
@@ -1380,7 +1380,7 @@ $posts = [
 
 <p>Quer comparar o custo de diferentes formas de parcelamento antes de decidir? Use nosso <a href="/simuladores-financeiros.php">simulador de juros e parcelas</a> gratuito.</p>
 ',
-        'tags' => 'melhor cartão de crédito, como escolher cartão de crédito, cet cartão de crédito, cartão sem anuidade, programa de pontos cartão',
+        'tags' => 'Controle de gastos, Juros',
     ],
 
     [
@@ -1436,12 +1436,12 @@ $posts = [
 
 <p>Quer simular diferentes cenários de orçamento? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'como fazer o dinheiro durar até o fim do mês, controle de gastos mensais, planilha de orçamento, dicas para economizar dinheiro',
+        'tags' => 'Controle de gastos',
     ],
 
     [
         'slug' => 'negociar-dividas-bancos',
-        'title' => 'Como Negociar Dívidas com Bancos Sem Aceitar a Primeira Proposta',
+        'title' => 'Como Negociar Dívidas com Bancos sem Aceitar a 1ª Proposta',
         'category' => ['Renegociação'],
         'date' => '2026-07-12',
         'read_time' => '5 min',
@@ -1493,12 +1493,12 @@ $posts = [
 
 <p>Quer simular quanto cabe no seu orçamento antes de negociar? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'como negociar dívida com banco, negociação de dívidas bancárias, assessoria de cobrança, desconto para pagamento à vista',
+        'tags' => 'Dívidas, Nome negativado, Empréstimos',
     ],
 
     [
         'slug' => 'metodo-bola-de-neve',
-        'title' => 'O Método Bola de Neve para Quitar Dívidas',
+        'title' => 'Método Bola de Neve para Quitar Dívidas',
         'category' => ['Educação'],
         'date' => '2026-07-28',
         'read_time' => '5 min',
@@ -1539,7 +1539,7 @@ $posts = [
 
 <p>Quer organizar suas dívidas antes de aplicar o método? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'método bola de neve dívidas, como quitar dívidas, método avalanche vs bola de neve, estratégia para sair das dívidas',
+        'tags' => 'Dívidas',
     ],
 
     [
@@ -1598,7 +1598,7 @@ $posts = [
 
 <p>Quer simular o custo total de cada opção no seu caso? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos</a> gratuito.</p>
 ',
-        'tags' => 'financiamento ou consórcio, taxa de administração consórcio, cet financiamento, consórcio de carro ou imóvel',
+        'tags' => 'Financiamento, Carros, Imóveis, Juros',
     ],
 
     [
@@ -1652,12 +1652,12 @@ $posts = [
 
 <p>Quer simular quanto seus investimentos podem render com a Selic atual? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos</a> gratuito.</p>
 ',
-        'tags' => 'taxa selic o que é, como a selic afeta investimentos, copom taxa de juros, selic alta ou baixa',
+        'tags' => 'Selic, Juros, Investimentos',
     ],
 
     [
         'slug' => 'recursos-esquecidos-banco-central',
-        'title' => 'Dinheiro Esquecido no Banco: Como Consultar e Resgatar Valores a Receber',
+        'title' => 'Dinheiro Esquecido no Banco: Como Consultar e Resgatar',
         'category' => ['Finanças'],
         'date' => '2026-07-21',
         'read_time' => '4 min',
@@ -1707,12 +1707,12 @@ $posts = [
 
 <p>Quer organizar o que fazer com um dinheiro extra encontrado? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'dinheiro esquecido no banco, valores a receber banco central, consultar recursos esquecidos, resgate de dinheiro esquecido',
+        'tags' => 'Benefícios, Controle de gastos',
     ],
 
     [
         'slug' => 'orcamento-de-sobrevivencia',
-        'title' => 'Orçamento de Sobrevivência: Como Organizar Gastos Sob Pressão',
+        'title' => 'Orçamento de Sobrevivência: Como Cortar Gastos na Crise',
         'category' => ['Orçamento'],
         'date' => '2026-07-12',
         'read_time' => '5 min',
@@ -1757,7 +1757,7 @@ $posts = [
 
 <p>Quer organizar seu orçamento essencial com mais clareza? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'orçamento de sobrevivência, como cortar gastos em crise financeira, priorizar contas essenciais, orçamento apertado',
+        'tags' => 'Controle de gastos, Dívidas',
     ],
 
     [
@@ -1806,12 +1806,12 @@ $posts = [
 
 <p>Quer organizar melhor seu orçamento mensal considerando os benefícios que você recebe? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'nova lei vale-alimentação, interoperabilidade vale-refeição, vale-refeição em qualquer estabelecimento, taxas vale-alimentação comércio',
+        'tags' => 'Direitos trabalhistas, Benefícios, Controle de gastos',
     ],
 
     [
         'slug' => 'vale-refeicao',
-        'title' => 'Vale-Refeição Acabando Antes do Dia 15? Entenda a Crise do Benefício em 2026',
+        'title' => 'Vale-Refeição Acaba Antes do Fim do Mês? Entenda',
         'category' => ['Notícias'],
         'date' => '2026-07-29',
         'read_time' => '4 min',
@@ -1845,12 +1845,12 @@ $posts = [
 
 <p>Quer organizar seu orçamento mensal considerando gastos com alimentação? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'vale-refeição acabando antes do mês, como fazer o vr durar mais, saldo vale-refeição, orçamento alimentação',
+        'tags' => 'Direitos trabalhistas, Controle de gastos, Benefícios',
     ],
 
     [
         'slug' => 'fundo-de-garantia',
-        'title' => 'Fundo de Garantia: Proteção ao Trabalhador Brasileiro',
+        'title' => 'FGTS: a Proteção do Fundo de Garantia ao Trabalhador',
         'category' => ['Educação'],
         'date' => '2026-07-28',
         'read_time' => '5 min',
@@ -1886,12 +1886,12 @@ $posts = [
 
 <p>Quer entender quanto você já tem acumulado no fundo? Use nossa <a href="/calculadoras/fgts.php">calculadora de FGTS</a> gratuita.</p>
 ',
-        'tags' => 'fgts proteção ao trabalhador, história do fgts, quando usar o fgts, fundo de garantia do tempo de serviço',
+        'tags' => 'FGTS, Direitos trabalhistas',
     ],
 
     [
         'slug' => 'estresse-financeiro',
-        'title' => 'Dinheiro Lidera Preocupações no Brasil: Como Quebrar o Ciclo do Estresse Financeiro',
+        'title' => 'Estresse Financeiro: Como Quebrar o Ciclo',
         'category' => ['Score de Crédito', 'Finanças'],
         'date' => '2026-07-27',
         'read_time' => '5 min',
@@ -1931,12 +1931,12 @@ $posts = [
 
 <p>Quer dar o primeiro passo organizando suas dívidas? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'estresse financeiro, ansiedade com dinheiro, saúde mental e finanças, como parar de se preocupar com dinheiro',
+        'tags' => 'Controle de gastos, Dívidas, Finanças em família',
     ],
 
     [
         'slug' => 'melhores-cartoes-credito-2026',
-        'title' => 'Cartões de Crédito para Alta Renda em 2026: Como Escolher entre Black, Infinite e Ultra',
+        'title' => 'Cartões de Crédito para Alta Renda 2026: Como Escolher',
         'category' => ['Cartão de Crédito'],
         'date' => '2026-07-26',
         'read_time' => '6 min',
@@ -1982,7 +1982,7 @@ $posts = [
 
 <p>Quer simular o custo-benefício de diferentes cartões e formas de pagamento? Use nosso <a href="/simuladores-financeiros.php">simulador de juros e parcelas</a> gratuito.</p>
 ',
-        'tags' => 'melhores cartões de crédito 2026, cartão black infinite, cartão de crédito alta renda, sala vip cartão de crédito',
+        'tags' => 'Juros, Controle de gastos',
     ],
 
     [
@@ -2024,12 +2024,12 @@ $posts = [
 
 <p>Quer simular diferentes cenários de investimento antes de decidir? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos</a> gratuito.</p>
 ',
-        'tags' => 'vale a pena investir na bolsa, assimetria de risco investimentos, ações baratas 2026, como avaliar recomendação de investimento',
+        'tags' => 'Bolsa de valores, Investimentos',
     ],
 
     [
         'slug' => 'transformacao-financas-gestao-corporativa',
-        'title' => 'Como a Tecnologia Está Transformando a Gestão Financeira das Empresas',
+        'title' => 'Tecnologia na Gestão Financeira das Empresas',
         'category' => ['Educação'],
         'date' => '2026-07-25',
         'read_time' => '4 min',
@@ -2065,7 +2065,7 @@ $posts = [
 
 <p>Quer organizar o fluxo de caixa do seu negócio? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'gestão financeira corporativa, tecnologia em finanças empresariais, ia na gestão financeira, esg e crédito empresarial',
+        'tags' => 'Pequenas empresas, Economia brasileira',
     ],
 
     [
@@ -2116,12 +2116,12 @@ $posts = [
 
 <p>Quer simular cenários de investimento em renda variável e renda fixa? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos</a> gratuito.</p>
 ',
-        'tags' => 'o que é ibovespa, índice bovespa como funciona, investir em etf bova11, ibovespa sobe e desce',
+        'tags' => 'Bolsa de valores, Investimentos, Economia brasileira',
     ],
 
     [
         'slug' => 'motorista-de-aplicativo',
-        'title' => 'Crédito para Motorista de Aplicativo: Como Funciona e Como Aproveitar',
+        'title' => 'Crédito para Motorista de Aplicativo: Como Funciona',
         'category' => ['Score de Crédito'],
         'date' => '2026-07-24',
         'read_time' => '5 min',
@@ -2162,12 +2162,12 @@ $posts = [
 
 <p>Quer simular quanto cabe no seu orçamento considerando renda variável? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'crédito para motorista de aplicativo, comprovar renda autônomo, mei para motorista de app, crédito para autônomos',
+        'tags' => 'Motoristas de app, Empréstimos, MEI',
     ],
 
     [
         'slug' => 'perigo-cartao-credito-banco-central',
-        'title' => 'O Perigo Invisível do Cartão de Crédito: Por Que as Dívidas sem Garantia Preocupam',
+        'title' => 'Dívidas sem Garantia no Cartão: Por Que Preocupam o BC',
         'category' => ['Notícias'],
         'date' => '2026-07-24',
         'read_time' => '4 min',
@@ -2201,12 +2201,12 @@ $posts = [
 
 <p>Quer organizar suas dívidas e reduzir a exposição a juros altos? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'perigo do rotativo do cartão, dívidas sem garantia, juros do cartão de crédito, banco central alerta endividamento',
+        'tags' => 'Juros, Dívidas, Economia brasileira',
     ],
 
     [
         'slug' => 'cursos-gratuitos-b3',
-        'title' => 'Cursos Gratuitos da B3: Educação Financeira e Bolsa de Valores',
+        'title' => 'Cursos Gratuitos da B3 sobre Investimentos',
         'category' => ['Educação'],
         'date' => '2026-07-22',
         'read_time' => '4 min',
@@ -2247,12 +2247,12 @@ $posts = [
 
 <p>Quer simular seus primeiros investimentos depois de aprender os fundamentos? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos</a> gratuito.</p>
 ',
-        'tags' => 'cursos gratuitos b3, aprender a investir de graça, educação financeira b3, cursos de investimentos online',
+        'tags' => 'Investimentos, Bolsa de valores',
     ],
 
     [
         'slug' => 'cartao-credito-gestao-despesas',
-        'title' => 'Cartão de Crédito: Como Usar Para Gestão de Despesas no Dia a Dia',
+        'title' => 'Cartão de Crédito para Controlar as Despesas do Dia a Dia',
         'category' => ['Cartão de Crédito'],
         'date' => '2026-07-22',
         'read_time' => '6 min',
@@ -2290,7 +2290,7 @@ $posts = [
 
 <p>Quer organizar seus gastos mensais, incluindo os do cartão de crédito? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'gestão de despesas cartão de crédito, controlar gastos no cartão, como usar cartão de crédito sem se endividar, fatura do cartão de crédito',
+        'tags' => 'Controle de gastos',
     ],
 
     [
@@ -2345,12 +2345,12 @@ $posts = [
 
 <p>Quer simular quanto seus investimentos podem render ao longo do tempo? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos</a> gratuito.</p>
 ',
-        'tags' => 'o que são fundos imobiliários, como investir em fii, rendimento mensal fii, fundos imobiliários isentos de imposto de renda',
+        'tags' => 'Investimentos, Impostos',
     ],
 
     [
         'slug' => 'distribuicao-fgts-2026',
-        'title' => 'Distribuição do Lucro do FGTS: Como Funciona e O Que Fazer Com o Valor',
+        'title' => 'Distribuição do Lucro do FGTS: Como Funciona',
         'category' => ['Finanças'],
         'date' => '2026-07-21',
         'read_time' => '4 min',
@@ -2382,12 +2382,12 @@ $posts = [
 
 <p>Quer entender quanto você tem acumulado no FGTS, incluindo distribuições de lucro? Use nossa <a href="/calculadoras/fgts.php">calculadora de FGTS</a> gratuita.</p>
 ',
-        'tags' => 'distribuição do lucro do fgts, como consultar distribuição fgts, fgts rendimento extra, quando cai a distribuição do fgts',
+        'tags' => 'FGTS',
     ],
 
     [
         'slug' => 'educacao-financeira-lei-aprovada',
-        'title' => 'Educação Financeira nas Escolas: Projeto Aprovado Aguarda Sanção',
+        'title' => 'Educação Financeira nas Escolas: Projeto Aguarda Sanção',
         'category' => ['Educação'],
         'date' => '2026-07-20',
         'read_time' => '4 min',
@@ -2430,12 +2430,12 @@ $posts = [
 
 <p>Quer reforçar a educação financeira da sua família com ferramentas práticas? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'educação financeira nas escolas, lei educação financeira obrigatória, ensinar finanças para crianças, projeto de lei 2979/2023',
+        'tags' => 'Finanças em família',
     ],
 
     [
         'slug' => 'desenrola-brasil',
-        'title' => 'O Que Foi o Desenrola Brasil e Como Funcionava a Renegociação de Dívidas',
+        'title' => 'Desenrola Brasil: O Que Foi e Como Funcionava',
         'category' => ['Score de Crédito'],
         'date' => '2026-07-20',
         'read_time' => '5 min',
@@ -2469,7 +2469,7 @@ $posts = [
 
 <p>Quer organizar suas dívidas e planejar a quitação? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'o que foi o desenrola brasil, programa de renegociação de dívidas, como limpar o nome com desconto, mutirão de negociação',
+        'tags' => 'Dívidas, Nome negativado, Empréstimos',
     ],
 
     [
@@ -2513,12 +2513,12 @@ $posts = [
 
 <p>Quer organizar o orçamento familiar para a chegada do bebê? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'desafio financeiro maternidade, orçamento para bebê, licença maternidade renda, como se preparar financeiramente para filho',
+        'tags' => 'Finanças em família, Controle de gastos',
     ],
 
     [
         'slug' => 'pix-taxas-cartao',
-        'title' => 'Impacto da Criação do Pix nas Taxas de Cartão de Crédito',
+        'title' => 'Pix e Taxas do Cartão de Crédito: o Que Mudou',
         'category' => ['Cartão de Crédito'],
         'date' => '2026-07-18',
         'read_time' => '4 min',
@@ -2551,12 +2551,12 @@ $posts = [
 
 <p>Quer comparar o custo de diferentes formas de pagamento? Use nosso <a href="/simuladores-financeiros.php">simulador de juros e parcelas</a> gratuito.</p>
 ',
-        'tags' => 'pix e cartão de crédito, taxas de cartão pix, pix parcelado x cartão, como o pix mudou os pagamentos',
+        'tags' => 'Pix, Controle de gastos',
     ],
 
     [
         'slug' => 'saude-mental-financeira',
-        'title' => 'Saúde Mental e Saúde Financeira: A Conexão Que Poucos Percebem',
+        'title' => 'Saúde Mental e Financeira: a Conexão Entre Elas',
         'category' => ['Finanças'],
         'date' => '2026-07-17',
         'read_time' => '5 min',
@@ -2597,7 +2597,7 @@ $posts = [
 
 <p>Quer dar o primeiro passo organizando suas finanças com mais clareza? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'saúde mental e dinheiro, ansiedade financeira, como cuidar das finanças e da mente, estresse com contas',
+        'tags' => 'Finanças em família, Controle de gastos',
     ],
 
     [
@@ -2645,7 +2645,7 @@ $posts = [
 
 <p>Quer simular cenários de investimento com números reais? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos</a> gratuito.</p>
 ',
-        'tags' => 'ia para aprender a investir, inteligência artificial e finanças, ferramentas de ia para investimentos, simular investimentos com ia',
+        'tags' => 'Investimentos',
     ],
 
     [
@@ -2694,12 +2694,12 @@ $posts = [
 
 <p>Quer planejar o melhor destino para um valor extra recebido? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'cashback do imposto de renda, quem tem direito ao cashback do ir, restituição para quem não declara, receita federal devolução automática',
+        'tags' => 'Impostos, Imposto de renda, Benefícios',
     ],
 
     [
         'slug' => 'educacao-financeira-nas-ferias',
-        'title' => 'Como Ensinar Educação Financeira nas Férias: 5 Atividades Práticas',
+        'title' => 'Educação Financeira nas Férias: 5 Atividades Práticas',
         'category' => ['Educação'],
         'date' => '2026-07-14',
         'read_time' => '5 min',
@@ -2740,7 +2740,7 @@ $posts = [
 
 <p>Quer organizar o orçamento familiar considerando atividades e passeios das férias? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'educação financeira para crianças, ensinar filhos a lidar com dinheiro, atividades financeiras nas férias, mesada e responsabilidade financeira',
+        'tags' => 'Finanças em família',
     ],
 
     [
@@ -2786,7 +2786,7 @@ $posts = [
 
 <p>Quer simular quanto cabe no seu orçamento antes de negociar? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'negociar dívida caixa serasa, desconto dívida caixa econômica, serasa limpa nome caixa, como negociar empréstimo caixa',
+        'tags' => 'Nome negativado, Dívidas, Empréstimos',
     ],
 
     [
@@ -2841,12 +2841,12 @@ $posts = [
 
 <p>Quer simular o impacto da inflação sobre seus investimentos ao longo do tempo? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos</a> gratuito.</p>
 ',
-        'tags' => 'correção monetária o que é, como calcular correção monetária, ipca igp-m inpc diferença, correção monetária de dívida',
+        'tags' => 'Inflação',
     ],
 
     [
         'slug' => 'serasa-score-nuscore-diferenca',
-        'title' => 'Serasa Score x NuScore: Por Que Sua Pontuação é Diferente em Cada App',
+        'title' => 'Serasa Score x NuScore: Por Que a Pontuação é Diferente',
         'category' => ['Score de Crédito', 'Educação'],
         'date' => '2026-08-19',
         'read_time' => '4 min',
@@ -2884,12 +2884,12 @@ $posts = [
 
 <p>Quer organizar suas finanças para manter um bom histórico de crédito? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'serasa score e nuscore diferença, por que meu score muda em cada app, nuscore o que é, score de crédito varia entre bancos',
+        'tags' => 'Nome negativado',
     ],
 
     [
         'slug' => 'existe-cartao-credito-sem-limite',
-        'title' => 'Existe Cartão de Crédito Sem Limite? A Verdade Por Trás do Mito',
+        'title' => 'Existe Cartão de Crédito Sem Limite? Mito ou Verdade',
         'category' => ['Cartão de Crédito'],
         'date' => '2026-08-19',
         'read_time' => '4 min',
@@ -2924,7 +2924,7 @@ $posts = [
 
 <p>Quer simular o impacto de diferentes limites e formas de parcelamento no seu orçamento? Use nosso <a href="/simuladores-financeiros.php">simulador de juros e parcelas</a> gratuito.</p>
 ',
-        'tags' => 'existe cartão de crédito sem limite, cartão black tem limite, cartão de limite garantido, cartão pré-pago sem limite',
+        'tags' => 'Juros',
     ],
 
     [
@@ -2971,7 +2971,7 @@ $posts = [
 
 <p>Quer organizar suas finanças e reduzir a exposição a fraudes financeiras? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'cartão por aproximação roubado, o que fazer cartão roubado, desativar pagamento por aproximação, contestar compra não reconhecida',
+        'tags' => 'Golpes, Controle de gastos',
     ],
 
     [
@@ -3016,7 +3016,7 @@ $posts = [
 
 <p>Quer organizar o orçamento do casal com mais clareza? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'dinheiro do casal junto ou separado, finanças de casal como organizar, conta conjunta vale a pena, dinheiro motivo de briga no relacionamento',
+        'tags' => 'Controle de gastos, Finanças em família',
     ],
 
     [
@@ -3062,7 +3062,7 @@ $posts = [
 
 <p>Quer planejar o dinheiro das férias sem apertar o mês seguinte? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'férias coletivas e individuais diferenças, férias coletivas direitos do trabalhador, quantos dias tem férias coletivas, pagamento férias coletivas',
+        'tags' => 'Direitos trabalhistas',
     ],
 
     [
@@ -3104,7 +3104,7 @@ $posts = [
 
 <p>Quer organizar o fluxo de caixa do seu negócio durante essa transição tributária? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'ibs e cbs o que é, reforma tributária o que muda no preço, ibs cbs nota fiscal, cesta básica isenta reforma tributária',
+        'tags' => 'Impostos, Inflação',
     ],
 
     [
@@ -3161,7 +3161,7 @@ $posts = [
 
 <p>Quer organizar seu orçamento antes de fazer novas compras online? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'direito de arrependimento como funciona, posso devolver compra online, prazo para cancelar compra pela internet, direito de arrependimento cdc',
+        'tags' => 'Controle de gastos',
     ],
 
     [
@@ -3204,7 +3204,7 @@ $posts = [
 
 <p>Quer organizar suas dívidas e sair do rotativo o quanto antes? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'juros rotativo cartão de crédito, teto do rotativo cartão de crédito, quanto tempo posso ficar no rotativo, como sair do rotativo do cartão',
+        'tags' => 'Juros, Dívidas',
     ],
 
     [
@@ -3253,12 +3253,12 @@ $posts = [
 
 <p>Quer simular quanto seu investimento pode render até o vencimento? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos</a> gratuito.</p>
 ',
-        'tags' => 'tesouro ipca+ vale a pena, tesouro ipca+ o que é, juro real tesouro ipca, tesouro ipca+ ou prefixado',
+        'tags' => 'Renda fixa, Investimentos, Inflação',
     ],
 
     [
         'slug' => 'comercio-agentico-ia-fazendo-compras',
-        'title' => 'Comércio Agêntico: O Que É Quando a IA Faz Compras no Seu Lugar',
+        'title' => 'Comércio Agêntico: O Que É a IA que Compra por Você',
         'category' => ['Notícias', 'Educação'],
         'date' => '2026-08-20',
         'read_time' => '5 min',
@@ -3302,12 +3302,12 @@ $posts = [
 
 <p>Quer organizar seu orçamento antes de testar novas formas de comprar? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'comércio agêntico, ia fazendo compras online, assistente de ia para comprar, cuidados com compras feitas por ia',
+        'tags' => 'Economia brasileira, Controle de gastos',
     ],
 
     [
         'slug' => 'desenrola-adimplentes-como-funciona',
-        'title' => 'Desenrola Adimplentes: Como Renegociar Empréstimo com Juros de 1,99%',
+        'title' => 'Desenrola Adimplentes: Renegociar com Juros de 1,99%',
         'category' => ['Renegociação', 'Notícias'],
         'date' => '2026-08-20',
         'read_time' => '5 min',
@@ -3352,12 +3352,12 @@ $posts = [
 
 <p>Quer simular se vale a pena trocar seu empréstimo atual por uma condição melhor? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'desenrola adimplentes como funciona, renegociar empréstimo pessoal juros baixos, trocar contrato de empréstimo, desenrola para quem paga em dia',
+        'tags' => 'Empréstimos, Juros, Dívidas',
     ],
 
     [
         'slug' => 'score-credito-caiu-sudeste-2026',
-        'title' => 'Por Que Seu Score de Crédito Caiu? Entenda a Queda Registrada no Sudeste',
+        'title' => 'Score de Crédito Caiu? Entenda a Queda no Sudeste',
         'category' => ['Score de Crédito', 'Notícias'],
         'date' => '2026-08-20',
         'read_time' => '4 min',
@@ -3401,12 +3401,12 @@ $posts = [
 
 <p>Quer organizar suas finanças para manter um bom histórico de crédito? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'por que meu score caiu, score de crédito no sudeste, score jovem menor que idoso, queda do score de crédito 2026',
+        'tags' => 'Nome negativado, Economia brasileira',
     ],
 
     [
         'slug' => 'renda-de-app-financiamento-caixa',
-        'title' => 'Caixa Aceita Renda de App como Formal para Financiamento; Veja Como Comprovar',
+        'title' => 'Renda de App no Financiamento da Caixa: Como Comprovar',
         'category' => ['Notícias', 'Score de Crédito'],
         'date' => '2026-08-20',
         'read_time' => '4 min',
@@ -3461,7 +3461,7 @@ $posts = [
 
 <p>Quer simular as condições do seu financiamento antes de solicitar? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos</a> gratuito.</p>
 ',
-        'tags' => 'renda de aplicativo para financiamento, financiamento para motorista de aplicativo caixa, minha casa minha vida motorista de app, comprovar renda uber ifood',
+        'tags' => 'Motoristas de app, Financiamento, Imóveis',
     ],
 
     [
@@ -3512,7 +3512,7 @@ $posts = [
 
 <p>Quer organizar o fluxo de caixa do seu negócio antes da mudança valer? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'simples nacional prazo de adesão 2026, como aderir ao simples nacional, ibs cbs simples nacional boleto único, quando abrir empresa simples nacional 2027',
+        'tags' => 'Pequenas empresas, Impostos, MEI',
     ],
 
     [
@@ -3561,12 +3561,12 @@ $posts = [
 
 <p>Quer organizar o orçamento considerando seguro, financiamento e manutenção do seu veículo? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'seguro de carro elétrico, seguro carro elétrico custa mais, bateria carro elétrico seguro cobre, franquia seguro carro elétrico',
+        'tags' => 'Carros, Golpes',
     ],
 
     [
         'slug' => 'uber-passe-assinatura-motorista',
-        'title' => 'Uber Passe: Como Funciona o Novo Modelo de Assinatura para Motoristas',
+        'title' => 'Uber Passe: Como Funciona a Assinatura para Motoristas',
         'category' => ['Notícias'],
         'date' => '2026-08-21',
         'read_time' => '4 min',
@@ -3620,7 +3620,7 @@ $posts = [
 
 <p>Quer organizar seus ganhos e planejar o orçamento como motorista de aplicativo? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'uber passe assinatura motorista, uber sem taxa de serviço, passe por tempo uber, quanto custa o uber passe',
+        'tags' => 'Motoristas de app',
     ],
 
     [
@@ -3673,12 +3673,12 @@ $posts = [
 
 <p>Quer simular o crescimento de um patrimônio a ser deixado para a família? Use nosso <a href="/simuladores-financeiros.php">simulador de juros compostos</a> gratuito.</p>
 ',
-        'tags' => 'como organizar herança, itcmd alíquota por estado, holding familiar o que é, como evitar brigas por herança',
+        'tags' => 'Impostos, Finanças em família',
     ],
 
     [
         'slug' => 'quanto-ganha-entregador-mercado-livre',
-        'title' => 'Quanto Ganha um Entregador do Mercado Livre: Requisitos e Ganhos Reais',
+        'title' => 'Quanto Ganha um Entregador do Mercado Livre',
         'category' => ['Notícias', 'Educação'],
         'date' => '2026-08-21',
         'read_time' => '4 min',
@@ -3736,12 +3736,12 @@ $posts = [
 
 <p>Quer organizar sua renda extra e planejar o orçamento mensal? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'quanto ganha um entregador do mercado livre, como ser entregador mercado livre, mei para entregador, envios extra mercado livre',
+        'tags' => 'Motoristas de app, MEI',
     ],
 
     [
         'slug' => 'dolar-alta-agosto-2026-impacto-bolso',
-        'title' => 'Dólar em Alta: o Que a Disparada da Moeda em Agosto de 2026 Muda no Seu Bolso',
+        'title' => 'Dólar em Alta em Agosto de 2026: o Que Muda no Seu Bolso',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-08-21',
         'read_time' => '4 min',
@@ -3795,12 +3795,12 @@ $posts = [
 
 <p>Quer simular o impacto de juros e planejar melhor seu orçamento mesmo com o câmbio variando? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'dólar em alta 2026, cotação do dólar hoje, dólar e juros americanos, impacto do dólar no bolso',
+        'tags' => 'Dólar, Economia brasileira',
     ],
 
     [
         'slug' => 'inadimplencia-empresas-recorde-mei-negativado',
-        'title' => 'Inadimplência das Empresas Bate Recorde: o Que Fazer se Seu MEI Está Negativado',
+        'title' => 'MEI Negativado: o Que Fazer com a Inadimplência Recorde',
         'category' => ['Notícias', 'Renegociação'],
         'date' => '2026-08-21',
         'read_time' => '5 min',
@@ -3850,12 +3850,12 @@ $posts = [
 
 <p>Precisa organizar as contas do seu negócio ou da sua casa? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'inadimplência das empresas, mei negativado, cnpj negativado o que fazer, dívida mei serasa',
+        'tags' => 'MEI, Pequenas empresas, Nome negativado, Dívidas',
     ],
 
     [
         'slug' => 'reserva-de-emergencia-quanto-guardar',
-        'title' => 'Reserva de Emergência: Quanto Guardar e Onde Investir em 2026',
+        'title' => 'Reserva de Emergência: Quanto Guardar e Onde Investir',
         'category' => ['Educação', 'Finanças'],
         'date' => '2026-08-21',
         'read_time' => '5 min',
@@ -3915,7 +3915,7 @@ $posts = [
 
 <p>Quer simular quanto sua reserva pode render em diferentes aplicações? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'reserva de emergência quanto guardar, onde investir reserva de emergência, quantos meses de reserva de emergência, reserva de emergência 2026',
+        'tags' => 'Reserva de emergência, Investimentos, Renda fixa',
     ],
 
     [
@@ -3976,12 +3976,12 @@ $posts = [
 
 <p>Quer comparar quanto seus investimentos podem render em diferentes cenários de CDI? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'o que é cdi, cdi hoje, cdi x selic, 100% do cdi o que significa',
+        'tags' => 'Renda fixa, Investimentos, Selic',
     ],
 
     [
         'slug' => 'brasileiros-negativados-como-sair-ciclo-inadimplencia',
-        'title' => '81,7 Milhões de Brasileiros Negativados: Como Sair do Ciclo da Inadimplência',
+        'title' => 'Como Sair da Inadimplência: 81,7 Milhões Negativados',
         'category' => ['Score de Crédito', 'Renegociação'],
         'date' => '2026-08-21',
         'read_time' => '5 min',
@@ -4028,12 +4028,12 @@ $posts = [
 
 <p>Pronto para organizar suas dívidas de vez? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a> e comece o planejamento hoje mesmo.</p>
 ',
-        'tags' => 'como sair da inadimplência, nome negativado o que fazer, ciclo de dívidas, quantos brasileiros estão negativados',
+        'tags' => 'Nome negativado, Dívidas',
     ],
 
     [
         'slug' => 'emprestimo-pessoal-juros-abusivos-senacon-investiga',
-        'title' => 'Empréstimo Pessoal com Juros de Até 957% ao Ano: Senacon Investiga Financeiras',
+        'title' => 'Juros Abusivos de Até 957% ao Ano: Senacon Investiga',
         'category' => ['Notícias', 'Renegociação'],
         'date' => '2026-08-21',
         'read_time' => '5 min',
@@ -4084,12 +4084,12 @@ $posts = [
 
 <p>Antes de contratar qualquer crédito, simule o custo real da operação com nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'empréstimo pessoal juros abusivos, crefisa juros altos, senacon crédito pessoal, como identificar juros abusivos',
+        'tags' => 'Empréstimos, Juros',
     ],
 
     [
         'slug' => 'credito-consumidor-piora-inadimplencia-recorde-2026',
-        'title' => 'Crédito ao Consumidor Piora no Brasil: Bancos Não Veem Fim Para a Inadimplência Recorde',
+        'title' => 'Inadimplência no Crédito ao Consumidor Bate Recorde',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-08-21',
         'read_time' => '5 min',
@@ -4145,7 +4145,7 @@ $posts = [
 
 <p>Quer saber exatamente quanto sua dívida está custando e como organizá-la? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'inadimplência crédito ao consumidor 2026, bancos inadimplência recorde, crédito ao consumidor piora, quantos cartões de crédito ter',
+        'tags' => 'Juros, Empréstimos, Economia brasileira',
     ],
 
     [
@@ -4226,7 +4226,7 @@ $posts = [
 
 <p>Quer ver esse cálculo aplicado ao seu caso? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'como calcular juros compostos, fórmula juros compostos, juros compostos exemplo, juros simples x juros compostos',
+        'tags' => 'Investimentos, Juros',
     ],
 
     [
@@ -4291,12 +4291,12 @@ $posts = [
 
 <p>Quer simular quanto cada opção pode render no seu caso? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'cdb lci lca diferença, qual investimento escolher, cdb ou lci, tributação lci lca',
+        'tags' => 'Renda fixa, Investimentos, Impostos',
     ],
 
     [
         'slug' => 'inss-consignado-desconto-indevido-devolucao',
-        'title' => 'INSS Consignado: Como Identificar Descontos Indevidos e Pedir a Devolução',
+        'title' => 'Desconto Indevido no INSS: Como Identificar e Reaver',
         'category' => ['Score de Crédito', 'Renegociação'],
         'date' => '2026-08-21',
         'read_time' => '5 min',
@@ -4353,12 +4353,12 @@ $posts = [
 
 <p>Quer organizar o orçamento enquanto aguarda a devolução? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'inss consignado desconto indevido, devolução inss aposentados, como contestar desconto inss, meu inss descontos associativos',
+        'tags' => 'Consignado, INSS, Golpes',
     ],
 
     [
         'slug' => 'ibovespa-dolar-lula-trump-agosto-2026',
-        'title' => 'Ibovespa Dispara e Dólar Cai a R$ 5,14 Após Conversa Entre Lula e Trump: O Que Isso Muda no Seu Bolso',
+        'title' => 'Dólar Cai a R$ 5,14 e Ibovespa Dispara: o Que Muda',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-08-22',
         'read_time' => '5 min',
@@ -4408,12 +4408,12 @@ $posts = [
 
 <p>Quer entender como as variações do câmbio e da Selic afetam seus investimentos? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'dólar hoje, ibovespa hoje, lula trump acordo comercial, dólar caiu agosto 2026',
+        'tags' => 'Dólar, Bolsa de valores, Economia brasileira',
     ],
 
     [
         'slug' => 'bolsa-familia-bloqueado-como-regularizar',
-        'title' => 'Bolsa Família Bloqueado: Como Regularizar e Não Perder o Benefício',
+        'title' => 'Bolsa Família Bloqueado: Como Regularizar o Benefício',
         'category' => ['Notícias', 'Orçamento'],
         'date' => '2026-08-22',
         'read_time' => '5 min',
@@ -4475,12 +4475,12 @@ $posts = [
 
 <p>Quer organizar melhor o orçamento da família? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'bolsa família bloqueado, como desbloquear bolsa família, cadastro único atualizar, condicionalidades bolsa família',
+        'tags' => 'Benefícios',
     ],
 
     [
         'slug' => 'simples-nacional-como-calcular-aliquota-das',
-        'title' => 'Simples Nacional: Como Calcular a Alíquota Efetiva e o Valor do DAS',
+        'title' => 'Simples Nacional: Como Calcular Alíquota Efetiva e DAS',
         'category' => ['Educação', 'Finanças'],
         'date' => '2026-08-22',
         'read_time' => '5 min',
@@ -4534,7 +4534,7 @@ $posts = [
 
 <p>Quer organizar as finanças da sua empresa e planejar melhor os próximos meses? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'como calcular simples nacional, alíquota efetiva simples nacional, tabela simples nacional anexo 1, como calcular das',
+        'tags' => 'Impostos, MEI, Pequenas empresas',
     ],
 
     [
@@ -4598,7 +4598,7 @@ $posts = [
 
 <p>Quer simular como aplicar o método 50-30-20 na sua renda? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'método 50 30 20, como organizar orçamento, regra 50 30 20 planilha, dividir renda gastos',
+        'tags' => 'Controle de gastos',
     ],
 
     [
@@ -4670,12 +4670,12 @@ $posts = [
 
 <p>Quer negociar suas dívidas com segurança? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a> para planejar antes de qualquer acordo.</p>
 ',
-        'tags' => 'golpe desenrola brasil, desenrola brasil é golpe, como identificar golpe de empréstimo, novo desenrola brasil taxa',
+        'tags' => 'Golpes, Dívidas',
     ],
 
     [
         'slug' => 'ibc-br-recua-junho-2026-desaceleracao-economia',
-        'title' => 'IBC-Br Recua 0,6% em Junho: O Que a Desaceleração da Economia Significa Para Você',
+        'title' => 'IBC-Br Recua 0,6% em Junho: o Que Significa para Você',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-08-23',
         'read_time' => '5 min',
@@ -4731,12 +4731,12 @@ $posts = [
 
 <p>Quer se preparar financeiramente para cenários de instabilidade? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'ibc-br o que é, desaceleração economia brasil 2026, prévia do pib, como se proteger crise econômica',
+        'tags' => 'Economia brasileira, Selic',
     ],
 
     [
         'slug' => 'busca-credito-cresce-baixa-renda-serasa-2026',
-        'title' => 'Busca por Crédito Cresce 35% Entre Quem Ganha de 1 a 2 Salários Mínimos, Mostra Serasa',
+        'title' => 'Busca por Crédito Sobe 35% Entre 1 e 2 Salários Mínimos',
         'category' => ['Notícias', 'Educação'],
         'date' => '2026-08-23',
         'read_time' => '5 min',
@@ -4795,12 +4795,12 @@ $posts = [
 
 <p>Quer organizar o orçamento antes de recorrer a crédito? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'busca por crédito brasil 2026, demanda por crédito baixa renda, serasa experian indicador, crédito para pagar contas básicas',
+        'tags' => 'Empréstimos, Economia brasileira, Controle de gastos',
     ],
 
     [
         'slug' => 'o-que-e-piramide-financeira-como-identificar',
-        'title' => 'O Que é Pirâmide Financeira e Como Identificar Antes de Perder Dinheiro',
+        'title' => 'Pirâmide Financeira: Como Identificar Antes de Perder',
         'category' => ['Educação', 'Finanças'],
         'date' => '2026-08-23',
         'read_time' => '5 min',
@@ -4854,12 +4854,12 @@ $posts = [
 
 <p>Quer simular o retorno real de investimentos legítimos antes de decidir onde aplicar seu dinheiro? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'o que é pirâmide financeira, como identificar pirâmide financeira, golpe de investimento, sinais de golpe financeiro',
+        'tags' => 'Golpes, Investimentos',
     ],
 
     [
         'slug' => 'iof-o-que-e-como-funciona-emprestimos-cartao',
-        'title' => 'IOF: O Que É e Como Ele Afeta Seus Empréstimos e Compras no Cartão',
+        'title' => 'IOF: O Que É e Como Afeta Empréstimos e Cartão',
         'category' => ['Educação', 'Finanças'],
         'date' => '2026-08-23',
         'read_time' => '5 min',
@@ -4912,12 +4912,12 @@ $posts = [
 
 <p>Quer calcular o custo real de um empréstimo antes de contratar? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'o que é iof, iof cartão de crédito internacional, iof empréstimo pessoal, como calcular iof',
+        'tags' => 'Impostos, Empréstimos, Juros',
     ],
 
     [
         'slug' => 'divida-prescrita-quanto-tempo-sai-nome',
-        'title' => 'Dívida Prescrita: Depois de Quanto Tempo Ela Sai do Serasa e do SPC',
+        'title' => 'Dívida Prescrita: Quando Sai do Serasa e do SPC',
         'category' => ['Score de Crédito', 'Renegociação'],
         'date' => '2026-08-23',
         'read_time' => '5 min',
@@ -4975,12 +4975,12 @@ $posts = [
 
 <p>Quer organizar suas dívidas antes que elas deixem seu nome negativado por anos? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'dívida prescrita, depois de quantos anos a dívida sai do nome, dívida com mais de 5 anos, prescrição de dívida serasa',
+        'tags' => 'Dívidas, Nome negativado',
     ],
 
     [
         'slug' => 'desenrola-2-0-inadimplencia-dividas-renegociadas-10',
-        'title' => 'Desenrola 2.0: Inadimplência das Dívidas Renegociadas Chega a 10% — o Que Isso Significa',
+        'title' => 'Desenrola 2.0: Inadimplência das Renegociações Chega a 10%',
         'category' => ['Notícias', 'Renegociação'],
         'date' => '2026-08-23',
         'read_time' => '5 min',
@@ -5034,12 +5034,12 @@ $posts = [
 
 <p>Quer negociar uma dívida com segurança e planejar o orçamento antes de fechar o acordo? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'desenrola 2.0 inadimplência, desenrola brasil renegociação 2026, inadimplência dívidas renegociadas, desenrola por banco',
+        'tags' => 'Dívidas, Juros, Nome negativado',
     ],
 
     [
         'slug' => 'reincidencia-inadimplencia-pior-julho-historia-spc',
-        'title' => 'Reincidência na Inadimplência Atinge 86,54% em Julho, o Pior da História, Mostra SPC Brasil',
+        'title' => 'Reincidência na Inadimplência Atinge 86,54% em Julho',
         'category' => ['Score de Crédito', 'Notícias'],
         'date' => '2026-08-23',
         'read_time' => '5 min',
@@ -5091,12 +5091,12 @@ $posts = [
 
 <p>Quer organizar o orçamento para não reincidir na inadimplência? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'reincidência inadimplência 2026, spc brasil indicador inadimplência, como não reincidir em dívida, ciclo de negativação',
+        'tags' => 'Nome negativado, Dívidas, Economia brasileira',
     ],
 
     [
         'slug' => 'o-que-e-cet-custo-efetivo-total-emprestimos',
-        'title' => 'O Que é CET (Custo Efetivo Total) e Como Usar Para Comparar Empréstimos',
+        'title' => 'CET (Custo Efetivo Total): Como Comparar Empréstimos',
         'category' => ['Educação', 'Finanças'],
         'date' => '2026-08-23',
         'read_time' => '5 min',
@@ -5150,12 +5150,12 @@ $posts = [
 
 <p>Quer simular o custo real de um empréstimo antes de contratar? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'o que é cet, custo efetivo total, como comparar empréstimos, cet banco central',
+        'tags' => 'Juros, Empréstimos',
     ],
 
     [
         'slug' => 'decimo-terceiro-salario-como-calcular-quando-pago',
-        'title' => '13º Salário: Como é Calculado, Quando é Pago e Quanto Desconta de Imposto de Renda',
+        'title' => '13º Salário: Cálculo, Datas e Imposto de Renda',
         'category' => ['Educação', 'Finanças'],
         'date' => '2026-08-23',
         'read_time' => '5 min',
@@ -5210,12 +5210,12 @@ $posts = [
 
 <p>Quer simular quanto do seu 13º sobra depois dos descontos? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'como calcular 13º salário, quando é pago o décimo terceiro, imposto de renda 13º salário, 13º salário parcelas',
+        'tags' => 'Direitos trabalhistas, Imposto de renda, Impostos',
     ],
 
     [
         'slug' => 'nas-nucleo-atendimento-superendividado-procon',
-        'title' => 'Núcleo de Atendimento ao Superendividado (NAS): Como Funciona o Apoio Gratuito do Procon',
+        'title' => 'NAS do Procon: Apoio Gratuito ao Superendividado',
         'category' => ['Score de Crédito', 'Renegociação'],
         'date' => '2026-08-23',
         'read_time' => '5 min',
@@ -5266,12 +5266,12 @@ $posts = [
 
 <p>Quer organizar suas dívidas antes de procurar ajuda especializada? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'nas núcleo atendimento superendividado, procon superendividamento, ajuda gratuita para dívidas, lei do superendividamento',
+        'tags' => 'Dívidas, Nome negativado',
     ],
 
     [
         'slug' => 'busca-empresas-credito-cresce-pmes-brasileiras',
-        'title' => 'Busca das Empresas por Crédito Cresce 9,2%: O Que Isso Revela Sobre as PMEs Brasileiras',
+        'title' => 'Busca de Empresas por Crédito Cresce 9,2%',
         'category' => ['Notícias', 'Educação'],
         'date' => '2026-08-24',
         'read_time' => '5 min',
@@ -5335,12 +5335,12 @@ $posts = [
 
 <p>Quer planejar o capital de giro do seu negócio com mais segurança? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'busca por crédito empresas 2026, pme capital de giro, demanda crédito serasa experian, crédito para pequenas empresas',
+        'tags' => 'Pequenas empresas, Empréstimos, Economia brasileira',
     ],
 
     [
         'slug' => 'credito-caro-pmes-80-bilhoes-dividas-serasa',
-        'title' => 'Crédito Caro Empurra PMEs Para R$ 80,6 Bilhões em Dívidas, Mostra Serasa',
+        'title' => 'Dívidas de PMEs: R$ 80,6 Bilhões, Mostra Serasa',
         'category' => ['Notícias', 'Renegociação'],
         'date' => '2026-08-24',
         'read_time' => '5 min',
@@ -5392,12 +5392,12 @@ $posts = [
 
 <p>Quer organizar as dívidas do seu negócio antes que elas cresçam? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'dívidas pmes brasil 2026, crédito caro pequenas empresas, panorama pme serasa experian, inadimplência pme sócios',
+        'tags' => 'Pequenas empresas, Dívidas, Juros, Empréstimos',
     ],
 
     [
         'slug' => 'consignado-inss-limites-taxas-quanto-pegar-emprestado',
-        'title' => 'Consignado do INSS: Limites, Taxas e Quanto Você Pode Pegar Emprestado',
+        'title' => 'Consignado do INSS: Limites, Taxas e Quanto Pegar',
         'category' => ['Educação', 'Score de Crédito'],
         'date' => '2026-08-24',
         'read_time' => '5 min',
@@ -5451,7 +5451,7 @@ $posts = [
 
 <p>Quer simular o custo total de um consignado antes de contratar? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'consignado inss 2026, margem consignável inss, teto de juros consignado, quanto posso pegar emprestado inss',
+        'tags' => 'Consignado, INSS, Empréstimos, Juros',
     ],
 
     [
@@ -5512,7 +5512,7 @@ $posts = [
 
 <p>Quer organizar as finanças do seu negócio em qualquer fase de crescimento? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'diferença mei microempresa epp, quando migrar de mei para me, limite faturamento mei me epp, epp o que é',
+        'tags' => 'MEI, Pequenas empresas, Impostos',
     ],
 
     [
@@ -5565,12 +5565,12 @@ $posts = [
 
 <p>Quer organizar as dívidas do seu MEI antes que o problema cresça? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'dívida de mei, como negociar dívida mei, mei excluído simples nacional, perder cnpj por dívida',
+        'tags' => 'MEI, Dívidas, Pequenas empresas, Nome negativado',
     ],
 
     [
         'slug' => 'boletim-focus-pib-2026-cai-195-o-que-muda',
-        'title' => 'Boletim Focus: Projeção do PIB Cai Para 1,95% em 2026 — O Que Isso Muda no Seu Bolso',
+        'title' => 'Boletim Focus: PIB de 2026 Cai para 1,95%',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-08-26',
         'read_time' => '5 min',
@@ -5627,12 +5627,12 @@ $posts = [
 
 <p>Quer simular como a Selic e a inflação afetam seus investimentos e dívidas? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'boletim focus pib 2026, projeção pib brasil 2026, selic ipca dólar 2026, o que é boletim focus',
+        'tags' => 'Economia brasileira, Selic, Inflação',
     ],
 
     [
         'slug' => 'jackson-hole-2026-novo-fed-o-que-esperar-dolar',
-        'title' => 'Jackson Hole 2026: Novo Presidente do Fed e o Que Esperar Para o Dólar e Seus Investimentos',
+        'title' => 'Jackson Hole 2026: o Que Esperar do Novo Presidente do Fed',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-08-26',
         'read_time' => '5 min',
@@ -5682,7 +5682,7 @@ $posts = [
 
 <p>Quer entender como o câmbio afeta seus investimentos? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'jackson hole 2026, novo presidente fed kevin warsh, dólar juros americanos, o que é jackson hole',
+        'tags' => 'Dólar, Investimentos, Economia brasileira',
     ],
 
     [
@@ -5740,12 +5740,12 @@ $posts = [
 
 <p>Quer simular diferentes cenários de investimento antes de decidir? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'renda fixa x renda variável, diferença renda fixa renda variável, como escolher investimento, onde investir dinheiro',
+        'tags' => 'Investimentos, Renda fixa, Bolsa de valores',
     ],
 
     [
         'slug' => 'portabilidade-credito-como-trocar-banco-sem-perder-dinheiro',
-        'title' => 'Portabilidade de Crédito: Como Trocar de Banco Sem Perder Dinheiro',
+        'title' => 'Portabilidade de Crédito: Como Trocar de Banco',
         'category' => ['Educação', 'Finanças'],
         'date' => '2026-08-26',
         'read_time' => '5 min',
@@ -5804,12 +5804,12 @@ $posts = [
 
 <p>Quer comparar o custo real de diferentes propostas de crédito? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'portabilidade de crédito, como trocar de banco empréstimo, portabilidade consignado, direito portabilidade banco central',
+        'tags' => 'Empréstimos, Juros',
     ],
 
     [
         'slug' => 'divida-ativa-uniao-como-negociar-desconto',
-        'title' => 'Dívida Ativa da União: O Que É e Como Negociar com Desconto de Até 100%',
+        'title' => 'Dívida Ativa da União: Negociar com Até 100% de Desconto',
         'category' => ['Renegociação', 'Educação'],
         'date' => '2026-08-26',
         'read_time' => '5 min',
@@ -5864,12 +5864,12 @@ $posts = [
 
 <p>Quer organizar suas dívidas antes de negociar com a União? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'dívida ativa da união, transação tributária pgfn, como negociar dívida com a união, edital pgfn 2026',
+        'tags' => 'Dívidas, Impostos',
     ],
 
     [
         'slug' => 'desemprego-cai-53-menor-serie-historica-ibge',
-        'title' => 'Desemprego Cai para 5,3% em Julho, o Menor da História: o Que Isso Significa Pro Seu Bolso',
+        'title' => 'Desemprego Cai a 5,3% em Julho, Menor da Série do IBGE',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-08-31',
         'read_time' => '6 min',
@@ -5908,12 +5908,12 @@ $posts = [
 
 <p>Quer organizar suas finanças para aproveitar um bom momento de mercado de trabalho ou se preparar para uma eventual recolocação? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'taxa de desemprego brasil 2026, ibge pnad contínua, mercado de trabalho, carteira assinada',
+        'tags' => 'Economia brasileira, Direitos trabalhistas',
     ],
 
     [
         'slug' => 'divida-bruta-governo-825-pib-o-que-significa',
-        'title' => 'Dívida Bruta do Governo Bate 82,5% do PIB: o Que Isso Tem a Ver com o Seu Bolso',
+        'title' => 'Dívida Bruta Chega a 82,5% do PIB: Efeito no Seu Bolso',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-08-31',
         'read_time' => '6 min',
@@ -5952,7 +5952,7 @@ $posts = [
 
 <p>Quer planejar suas finanças considerando o cenário de juros? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'dívida bruta do governo geral, dbgg 2026, dívida pública brasileira, juros e dívida pública',
+        'tags' => 'Economia brasileira, Juros, Dólar',
     ],
 
     [
@@ -6016,12 +6016,12 @@ $posts = [
 
 <p>Quer simular como a queda dos juros no seu crédito pode acelerar sua recuperação financeira? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'como recuperar score de crédito, score serasa, cadastro positivo, aumentar score de crédito',
+        'tags' => 'Nome negativado, Empréstimos',
     ],
 
     [
         'slug' => 'financiamento-imobiliario-como-funciona-passo-a-passo',
-        'title' => 'Financiamento Imobiliário: Como Funciona e o Passo a Passo Para Conseguir o Seu',
+        'title' => 'Financiamento Imobiliário: Como Funciona Passo a Passo',
         'category' => ['Finanças', 'Educação'],
         'date' => '2026-08-31',
         'read_time' => '8 min',
@@ -6066,12 +6066,12 @@ $posts = [
 
 <p>Quer simular quanto você pagaria de parcela em um financiamento imobiliário? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'como funciona financiamento imobiliário, sfh sistema financeiro habitação, financiamento imobiliário passo a passo, cet financiamento',
+        'tags' => 'Financiamento, Imóveis, Juros',
     ],
 
     [
         'slug' => 'juros-rotativo-cartao-credito-como-sair',
-        'title' => 'Juros do Rotativo do Cartão de Crédito: Por Que Passam de 400% ao Ano e Como Sair Dessa Dívida',
+        'title' => 'Rotativo do Cartão: Juros Acima de 400% e Como Sair',
         'category' => ['Cartão de Crédito', 'Renegociação'],
         'date' => '2026-08-31',
         'read_time' => '7 min',
@@ -6115,12 +6115,12 @@ $posts = [
 
 <p>Quer simular quanto tempo levaria para sair de uma dívida no cartão de crédito? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'juros do cartão de crédito rotativo, como sair do rotativo, dívida no cartão de crédito, juro rotativo 2026',
+        'tags' => 'Juros, Dívidas, Nome negativado',
     ],
 
     [
         'slug' => 'ipca-15-deflacao-agosto-2026-o-que-significa',
-        'title' => 'IPCA-15 Tem Deflação de 0,40% em Agosto, a Menor Desde 2022: o Que Isso Significa Pro Seu Bolso',
+        'title' => 'IPCA-15 de Agosto: Deflação de 0,40% e Seu Bolso',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-09-01',
         'read_time' => '6 min',
@@ -6166,12 +6166,12 @@ $posts = [
 
 <p>Quer simular o efeito da inflação e dos juros nos seus investimentos? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'ipca-15 agosto 2026, deflação o que significa, inflação brasil 2026, ipca-15 explicado',
+        'tags' => 'Inflação, Selic, Economia brasileira',
     ],
 
     [
         'slug' => 'orcamento-2027-salario-minimo-1741-superavit-primario',
-        'title' => 'Salário Mínimo de 2027: da Proposta de R$ 1.741 ao Valor de R$ 1.743',
+        'title' => 'Salário Mínimo 2027: da Proposta de R$ 1.741 a R$ 1.743',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-09-01',
         'read_time' => '6 min',
@@ -6208,7 +6208,7 @@ $posts = [
 
 <p>Quer simular como mudanças no salário mínimo ou nos juros afetam seu orçamento pessoal? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'salário mínimo 2027, orçamento 2027 governo, ploa 2027, superávit primário 2027',
+        'tags' => 'Economia brasileira, Benefícios',
     ],
 
     [
@@ -6261,12 +6261,12 @@ $posts = [
 
 <p>Quer simular quanto seu dinheiro pode render investindo todo mês? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'como investir no tesouro direto, tesouro selic ipca+ prefixado, tesouro direto passo a passo, tesouro direto imposto de renda',
+        'tags' => 'Investimentos, Renda fixa, Impostos',
     ],
 
     [
         'slug' => 'aposentadoria-inss-regras-tempo-contribuicao-2026',
-        'title' => 'Aposentadoria pelo INSS: Regras e Tempo de Contribuição Necessário em 2026',
+        'title' => 'Aposentadoria INSS 2026: Regras e Tempo de Contribuição',
         'category' => ['Educação', 'Finanças'],
         'date' => '2026-09-01',
         'read_time' => '8 min',
@@ -6313,7 +6313,7 @@ $posts = [
 
 <p>Quer simular quanto você precisa guardar todo mês para complementar sua aposentadoria? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'regras de aposentadoria inss 2026, tempo de contribuição aposentadoria, regra de pontos aposentadoria, aposentadoria por idade inss',
+        'tags' => 'Aposentadoria, INSS',
     ],
 
     [
@@ -6367,12 +6367,12 @@ $posts = [
 
 <p>Quer simular o custo real de um empréstimo antes de assinar o contrato? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'empréstimo para negativado, crédito para negativado, empréstimo com nome sujo, golpe empréstimo negativado',
+        'tags' => 'Empréstimos, Nome negativado, Golpes',
     ],
 
     [
         'slug' => 'inss-consignado-sem-biometria-alerta-fraude',
-        'title' => 'INSS Libera Consignado Sem Biometria: Por Que Isso Acende Alerta de Fraude',
+        'title' => 'Consignado INSS Sem Biometria Acende Alerta de Fraude',
         'category' => ['Notícias', 'Renegociação'],
         'date' => '2026-09-01',
         'read_time' => '6 min',
@@ -6421,12 +6421,12 @@ $posts = [
 
 <p>Quer entender melhor quanto um empréstimo consignado custa de verdade? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'inss consignado sem biometria, fraude consignado inss, desconto indevido inss, meu inss segurança',
+        'tags' => 'Consignado, INSS, Golpes',
     ],
 
     [
         'slug' => 'fgc-paga-635-milhoes-fundo-garantidor-creditos',
-        'title' => 'FGC Paga R$ 635 Milhões a Investidores de Financeira Liquidada: O Que É o Fundo Garantidor de Créditos',
+        'title' => 'FGC: o Que É e o Pagamento de R$ 635 Milhões',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-09-01',
         'read_time' => '6 min',
@@ -6466,7 +6466,7 @@ $posts = [
 
 <p>Quer simular quanto seu dinheiro pode rentabilizar em investimentos protegidos pelo FGC? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'o que é fgc, fundo garantidor de créditos, fgc limite 250 mil, fgc cobertura investimentos',
+        'tags' => 'Investimentos, Renda fixa',
     ],
 
     [
@@ -6514,12 +6514,12 @@ $posts = [
 
 <p>Quer simular quanto sobra no fim do mês em cada cenário de renda? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'mei autônomo ou clt, diferença mei autônomo clt, qual vale mais a pena mei ou clt, aposentadoria mei autônomo',
+        'tags' => 'MEI, Aposentadoria, Impostos, Direitos trabalhistas',
     ],
 
     [
         'slug' => 'como-comprar-acoes-bolsa-passo-a-passo',
-        'title' => 'Como Comprar Ações na Bolsa de Valores: Passo a Passo para Iniciantes',
+        'title' => 'Como Comprar Ações na Bolsa: Passo a Passo',
         'category' => ['Finanças', 'Educação'],
         'date' => '2026-09-01',
         'read_time' => '8 min',
@@ -6561,7 +6561,7 @@ $posts = [
 
 <p>Quer simular quanto seu dinheiro pode acumular investindo todo mês? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'como comprar ações, como investir na bolsa de valores, b3 lote fracionário, imposto de renda ações',
+        'tags' => 'Bolsa de valores, Investimentos, Impostos',
     ],
 
     [
@@ -6614,12 +6614,12 @@ $posts = [
 
 <p>Quer simular quanto tempo levaria para sair de uma dívida no cheque especial? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'cheque especial como funciona, juros cheque especial, como sair do cheque especial, teto juros cheque especial',
+        'tags' => 'Juros, Dívidas',
     ],
 
     [
         'slug' => 'endividamento-familias-nivel-recorde-banco-central',
-        'title' => 'Endividamento das Famílias Segue em Nível Recorde, Alerta o Banco Central',
+        'title' => 'Endividamento das Famílias Segue Recorde, Alerta o BC',
         'category' => ['Notícias', 'Renegociação'],
         'date' => '2026-09-03',
         'read_time' => '6 min',
@@ -6658,12 +6658,12 @@ $posts = [
 
 <p>Quer entender o tamanho real das suas dívidas antes de decidir o próximo passo? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'endividamento das famílias 2026, comef banco central, dívida das famílias recorde, crédito caro brasil',
+        'tags' => 'Dívidas, Economia brasileira, Juros',
     ],
 
     [
         'slug' => 'golpe-pix-med-prazo-80-dias',
-        'title' => 'Pix e MED: Quem Recebeu um Pix Legítimo Agora Tem 80 Dias Para Contestar a Devolução',
+        'title' => 'Pix e MED: 80 Dias para Contestar a Devolução',
         'category' => ['Notícias', 'Renegociação'],
         'date' => '2026-09-03',
         'read_time' => '6 min',
@@ -6698,7 +6698,7 @@ $posts = [
     <li><a href="https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/versoes_futuras/Guia_MED-versao4-4.pdf" target="_blank" rel="noopener">Banco Central: Guia do MED</a></li>
 </ul>
 ',
-        'tags' => 'med pix prazo devolução, golpe pix devolver dinheiro, mecanismo especial de devolução, pix antifraude 2026',
+        'tags' => 'Pix, Golpes',
     ],
 
     [
@@ -6752,7 +6752,7 @@ $posts = [
 
 <p>Quer simular o custo total de um financiamento antes de participar de um leilão? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'leilão de imóveis de banco, como funciona leilão imóvel banco, vale a pena comprar imóvel leilão, edital leilão imóvel',
+        'tags' => 'Imóveis, Investimentos',
     ],
 
     [
@@ -6808,7 +6808,7 @@ $posts = [
 
 <p>Quer simular como um bom histórico de pagamentos pode melhorar suas condições de crédito? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'o que é cadastro positivo, como funciona cadastro positivo, cadastro positivo score, sair do cadastro positivo',
+        'tags' => 'Nome negativado, Empréstimos',
     ],
 
     [
@@ -6857,12 +6857,12 @@ $posts = [
 
 <p>Quer simular a melhor forma de organizar suas dívidas antes de negociar? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'diferença entre spc e serasa, spc e serasa são a mesma coisa, nome sujo spc ou serasa, como consultar spc e serasa',
+        'tags' => 'Nome negativado',
     ],
 
     [
         'slug' => 'ipi-zero-2027-carros-eletrodomesticos',
-        'title' => 'IPI Zero em 2027: O Que Muda, Quais São as Exceções e o Efeito nos Preços',
+        'title' => 'IPI Zero em 2027: o Que Muda, Exceções e Preços',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-09-03',
         'read_time' => '6 min',
@@ -6902,12 +6902,12 @@ $posts = [
 
 <p>Quer simular o custo total de um financiamento antes de decidir comprar agora ou esperar? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'ipi zero 2027, reforma tributária carros mais baratos, ibs cbs eletrodomésticos, vale a pena esperar 2027 comprar carro',
+        'tags' => 'Impostos, Inflação, Carros',
     ],
 
     [
         'slug' => 'move-brasil-financiamento-taxista-motorista-app',
-        'title' => 'Move Brasil: Financiamento Para Taxista e Motorista de App Sobe Para R$ 200 Mil',
+        'title' => 'Move Brasil: Crédito para Taxista e App Vai a R$ 200 Mil',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-09-03',
         'read_time' => '6 min',
@@ -6947,12 +6947,12 @@ $posts = [
 
 <p>Quer simular as parcelas de um financiamento de veículo antes de contratar? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'move brasil financiamento carro, financiamento taxista motorista de app, move brasil taxa de juros, crédito carro novo motorista aplicativo',
+        'tags' => 'Financiamento, Carros, Motoristas de app, Empréstimos',
     ],
 
     [
         'slug' => 'pis-pasep-abono-salarial-quem-tem-direito',
-        'title' => 'PIS/PASEP: Abono Salarial — Quem Tem Direito e Como Consultar',
+        'title' => 'PIS/PASEP: Quem Tem Direito ao Abono e Como Consultar',
         'category' => ['Educação', 'Finanças'],
         'date' => '2026-09-03',
         'read_time' => '7 min',
@@ -7000,7 +7000,7 @@ $posts = [
 
 <p>Quer simular o melhor destino para esse valor extra? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'abono salarial pis pasep 2026, quem tem direito ao abono salarial, calendário abono salarial 2026, quanto recebe abono salarial',
+        'tags' => 'Benefícios, Direitos trabalhistas',
     ],
 
     [
@@ -7058,12 +7058,12 @@ $posts = [
 
 <p>Quer organizar seu orçamento enquanto recebe o seguro-desemprego? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'seguro desemprego quem tem direito, como solicitar seguro desemprego, quantas parcelas seguro desemprego, seguro desemprego demissão sem justa causa',
+        'tags' => 'Benefícios, Direitos trabalhistas',
     ],
 
     [
         'slug' => 'nao-pagar-fatura-cartao-credito-o-que-acontece',
-        'title' => 'O Que Acontece Se Você Não Pagar a Fatura do Cartão de Crédito',
+        'title' => 'Não Pagou a Fatura do Cartão de Crédito? O Que Acontece',
         'category' => ['Cartão de Crédito', 'Renegociação'],
         'date' => '2026-09-03',
         'read_time' => '7 min',
@@ -7109,12 +7109,12 @@ $posts = [
 
 <p>Quer simular quanto tempo levaria para sair de uma dívida no cartão de crédito? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'o que acontece se não pagar a fatura do cartão, dívida de cartão de crédito, negativado por cartão de crédito, negociar dívida de cartão',
+        'tags' => 'Dívidas, Juros, Nome negativado',
     ],
 
     [
         'slug' => 'carros-usados-desaceleram-vale-a-pena-comprar',
-        'title' => 'Carros Usados Desaceleram em Agosto: Vale a Pena Comprar Agora?',
+        'title' => 'Carros Usados: Vale a Pena Comprar Agora?',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-09-04',
         'read_time' => '6 min',
@@ -7153,12 +7153,12 @@ $posts = [
 
 <p>Quer simular o custo total de um financiamento antes de comprar? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'carros usados 2026, ibv auto índice, vale a pena comprar carro usado, carro elétrico desvalorização',
+        'tags' => 'Carros',
     ],
 
     [
         'slug' => 'orcamento-2027-obra-ficcao-ex-banco-mundial',
-        'title' => 'Orçamento de 2027 é "Obra de Ficção", Diz Ex-Banco Mundial: o Que Isso Significa Pro Seu Bolso',
+        'title' => 'Orçamento de 2027 é "Obra de Ficção", Diz Ex-Banco Mundial',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-09-04',
         'read_time' => '7 min',
@@ -7200,12 +7200,12 @@ $posts = [
 
 <p>Quer organizar suas finanças para atravessar um cenário econômico mais incerto? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'estagflação brasil 2027, orçamento 2027 crítica, dívida bruta 96% pib, brasileiros endividados 2026',
+        'tags' => 'Economia brasileira, Inflação, Benefícios',
     ],
 
     [
         'slug' => 'o-que-e-marcacao-a-mercado',
-        'title' => 'O Que É Marcação a Mercado: Por Que Seu Investimento Pode Mostrar Perda Sem Você Vender',
+        'title' => 'Marcação a Mercado: Por Que Seu Investimento Mostra Perda',
         'category' => ['Finanças', 'Educação'],
         'date' => '2026-09-04',
         'read_time' => '7 min',
@@ -7243,7 +7243,7 @@ $posts = [
 
 <p>Quer simular quanto seu dinheiro pode render até o vencimento de um título? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'o que é marcação a mercado, tesouro ipca+ no vermelho app, por que investimento caiu sem vender, marcação a mercado renda fixa',
+        'tags' => 'Investimentos, Renda fixa',
     ],
 
     [
@@ -7286,7 +7286,7 @@ $posts = [
 
 <p>Quer simular o custo de uma compra parcelada no cartão antes de decidir? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'diferença cartão crédito débito, quando usar cartão de débito, cartão de crédito como funciona, vale mais a pena débito ou crédito',
+        'tags' => 'Controle de gastos',
     ],
 
     [
@@ -7339,12 +7339,12 @@ $posts = [
 
 <p>Quer simular quanto tempo levaria para pagar um acordo parcelado? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'acordo de dívida vale a pena, como negociar dívida serasa, desconto dívida negativado, acordo serasa avaliar',
+        'tags' => 'Dívidas, Nome negativado',
     ],
 
     [
         'slug' => 'ipca-agosto-2026-deflacao-o-que-muda',
-        'title' => 'IPCA de Agosto Tem Deflação de 0,32%: O Que Isso Muda no Seu Bolso',
+        'title' => 'IPCA de Agosto: Deflação de 0,32% e o Efeito no Seu Bolso',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-09-12',
         'read_time' => '5 min',
@@ -7398,12 +7398,12 @@ $posts = [
 
 <p>Quer simular como a inflação afeta seus investimentos ao longo do tempo? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'IPCA agosto 2026, deflação IPCA, inflação acumulada 12 meses, o que é IPCA',
+        'tags' => 'Inflação, Economia brasileira',
     ],
 
     [
         'slug' => 'copom-setembro-2026-decisao-selic-o-que-esperar',
-        'title' => 'Copom de Setembro e a Selic: o Que Se Esperava Antes da Reunião',
+        'title' => 'Copom de Setembro e Selic: o Que se Esperava Antes',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-09-12',
         'read_time' => '5 min',
@@ -7451,7 +7451,7 @@ $posts = [
 
 <p>Quer simular quanto seu dinheiro pode render com a Selic atual? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'Copom setembro 2026, reunião do Copom, Selic 13,75%, decisão taxa de juros',
+        'tags' => 'Selic, Juros, Economia brasileira',
     ],
 
     [
@@ -7505,12 +7505,12 @@ $posts = [
 
 <p>Quer organizar melhor suas transferências e seu orçamento mensal? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'diferença entre pix ted e doc, pix ou ted, limite pix ted doc, quando usar ted',
+        'tags' => 'Pix',
     ],
 
     [
         'slug' => 'auxilio-doenca-inss-quem-tem-direito-como-pedir',
-        'title' => 'Auxílio-Doença do INSS: Quem Tem Direito e Como Pedir o Benefício',
+        'title' => 'Auxílio-Doença do INSS: Quem Tem Direito e Como Pedir',
         'category' => ['Educação', 'Finanças'],
         'date' => '2026-09-12',
         'read_time' => '6 min',
@@ -7574,12 +7574,12 @@ $posts = [
 
 <p>Quer organizar suas finanças enquanto aguarda a liberação de um benefício? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'auxílio-doença INSS, benefício por incapacidade, como pedir auxílio doença, carência INSS',
+        'tags' => 'INSS, Benefícios, Direitos trabalhistas',
     ],
 
     [
         'slug' => 'nome-protestado-cartorio-como-tirar',
-        'title' => 'Nome Protestado em Cartório: Como Tirar e Regularizar Passo a Passo',
+        'title' => 'Nome Protestado em Cartório: Como Tirar Passo a Passo',
         'category' => ['Renegociação', 'Score de Crédito'],
         'date' => '2026-09-12',
         'read_time' => '6 min',
@@ -7630,12 +7630,12 @@ $posts = [
 
 <p>Pronto para organizar suas dívidas de vez? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a> e comece o planejamento hoje mesmo.</p>
 ',
-        'tags' => 'nome protestado o que fazer, protesto em cartório, consulta CENPROT, certidão de protesto',
+        'tags' => 'Nome negativado, Dívidas',
     ],
 
     [
         'slug' => 'greve-caixa-economica-federal-o-que-muda',
-        'title' => 'Greve na Caixa Econômica Federal: O Que Muda no Empréstimo, FGTS e Bolsa Família',
+        'title' => 'Greve na Caixa: O Que Muda no FGTS e Bolsa Família',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-09-12',
         'read_time' => '6 min',
@@ -7696,12 +7696,12 @@ $posts = [
 
 <p>Precisa organizar suas contas enquanto acompanha a situação da greve? Use nossas <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'greve caixa econômica federal, greve bancários 2026, atendimento caixa durante greve, fgts durante greve',
+        'tags' => 'FGTS, Benefícios, Empréstimos',
     ],
 
     [
         'slug' => 'decisao-fed-setembro-2026-dolar-brasil',
-        'title' => 'Decisão do Fed em Setembro: O Que Esperar e Como Isso Afeta o Dólar no Brasil',
+        'title' => 'Decisão do Fed em Setembro: o Que Esperar para o Dólar',
         'category' => ['Notícias', 'Finanças'],
         'date' => '2026-09-12',
         'read_time' => '6 min',
@@ -7745,7 +7745,7 @@ $posts = [
 
 <p>Quer proteger sua carteira da volatilidade do câmbio? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a> para planejar seus próximos passos.</p>
 ',
-        'tags' => 'decisão do fed setembro 2026, juros dos eua, dólar hoje, reunião do fomc',
+        'tags' => 'Dólar, Economia brasileira, Investimentos',
     ],
 
     [
@@ -7809,12 +7809,12 @@ $posts = [
 
 <p>Quer simular quanto seu dinheiro pode render até a aposentadoria? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'pgbl ou vgbl, previdência privada qual escolher, declaração pgbl vgbl imposto de renda, dedução pgbl 12%',
+        'tags' => 'Aposentadoria, Investimentos, Imposto de renda',
     ],
 
     [
         'slug' => 'quanto-preciso-ganhar-para-financiar-imovel',
-        'title' => 'Quanto Preciso Ganhar Para Financiar um Imóvel: Como Calcular a Renda Necessária',
+        'title' => 'Quanto Preciso Ganhar para Financiar um Imóvel',
         'category' => ['Educação', 'Finanças'],
         'date' => '2026-09-12',
         'read_time' => '7 min',
@@ -7872,12 +7872,12 @@ $posts = [
 
 <p>Quer simular quanto ficaria a parcela do seu financiamento? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'quanto preciso ganhar para financiar imóvel, renda necessária financiamento imobiliário, simulação financiamento imobiliário, regra dos 30% financiamento',
+        'tags' => 'Financiamento, Imóveis',
     ],
 
     [
         'slug' => 'penhora-salario-conta-divida-o-que-pode-acontecer',
-        'title' => 'Penhora de Salário e Conta Por Dívida: O Que Pode e o Que Não Pode Acontecer',
+        'title' => 'Penhora de Salário e Conta por Dívida: o Que Pode',
         'category' => ['Renegociação', 'Score de Crédito'],
         'date' => '2026-09-12',
         'read_time' => '6 min',
@@ -7928,13 +7928,13 @@ $posts = [
 
 <p>Quer negociar suas dívidas antes que elas virem um processo judicial? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a> e organize seu plano de pagamento agora mesmo.</p>
 ',
-        'tags' => 'penhora de salário por dívida, posso ter salário penhorado, impenhorabilidade do salário, penhora de conta bancária',
+        'tags' => 'Dívidas, Nome negativado',
     ],
 
 
     [
         'slug' => 'aluguel-aumento-2026-como-se-proteger',
-        'title' => 'Aluguel Sobe 9,16% em 12 Meses e Supera o Dobro da Inflação: Como se Proteger',
+        'title' => 'Aluguel Sobe 9,16% em 12 Meses: Como se Proteger',
         'category' => ['Notícias', 'Orçamento'],
         'date' => '2026-09-15',
         'read_time' => '7 min',
@@ -7997,12 +7997,12 @@ $posts = [
 
 <p>Quer saber se a parcela de um financiamento caberia melhor no seu bolso do que o aluguel atual? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a> e compare os números antes de decidir.</p>
 ',
-        'tags' => 'aumento do aluguel 2026, índice FipeZAP aluguel, reajuste de aluguel IGP-M, como negociar aumento do aluguel',
+        'tags' => 'Imóveis, Inflação, Controle de gastos',
     ],
 
     [
         'slug' => 'gasto-com-apostas-bets-orcamento-familiar',
-        'title' => 'Gasto com Apostas Online Chega a R$ 2,2 Bilhões por Ano: O Impacto das Bets no Orçamento',
+        'title' => 'Gasto com Bets Chega a R$ 2,2 Bilhões por Ano no Brasil',
         'category' => ['Notícias', 'Orçamento'],
         'date' => '2026-09-15',
         'read_time' => '7 min',
@@ -8073,12 +8073,12 @@ $posts = [
 
 <p>Descobriu quanto as apostas custam por mês e quer ver esse dinheiro trabalhando a seu favor? Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a>.</p>
 ',
-        'tags' => 'gasto com apostas online, bets e endividamento, quanto o brasileiro gasta em apostas, como parar de apostar dívida',
+        'tags' => 'Controle de gastos, Dívidas, Finanças em família',
     ],
 
     [
         'slug' => 'quem-ganha-ate-5-mil-paga-imposto-de-renda',
-        'title' => 'Quem Ganha Até R$ 5.000 Paga Imposto de Renda? Como Funciona a Regra de 2026',
+        'title' => 'Quem Ganha Até R$ 5.000 Paga Imposto de Renda? Regra 2026',
         'category' => ['Educação', 'Finanças'],
         'date' => '2026-09-14',
         'read_time' => '8 min',
@@ -8158,12 +8158,12 @@ $posts = [
 
 <p>Quer conferir seus descontos na folha e o que sobra de fato no fim do mês? Use nossas <a href="/arquivos-gratuitos.php">planilhas gratuitas de orçamento e de priorização de dívidas</a>.</p>
 ',
-        'tags' => 'quem ganha até 5 mil paga imposto de renda, tabela imposto de renda 2026, redutor imposto de renda, isenção imposto de renda R$ 5.000',
+        'tags' => 'Imposto de renda, Impostos',
     ],
 
     [
         'slug' => 'tabela-sac-ou-price-qual-escolher',
-        'title' => 'Tabela SAC ou Price: Qual a Diferença e Qual Escolher no Financiamento',
+        'title' => 'Tabela SAC ou Price: Qual Escolher no Financiamento',
         'category' => ['Educação', 'Finanças'],
         'date' => '2026-09-13',
         'read_time' => '8 min',
@@ -8247,12 +8247,12 @@ $posts = [
 
 <p>Nosso <a href="/simuladores-financeiros.php">simulador de financiamento</a> calcula apenas a Tabela Price. Para comparar com a SAC, peça ao banco a simulação nos dois sistemas.</p>
 ',
-        'tags' => 'tabela SAC ou Price, diferença entre SAC e Price, sistema de amortização constante, qual a melhor tabela de financiamento',
+        'tags' => 'Financiamento, Imóveis, Juros',
     ],
 
     [
         'slug' => 'feirao-limpa-nome-como-negociar-divida',
-        'title' => 'Feirão Limpa Nome: Como Negociar Dívida com Até 99% de Desconto Passo a Passo',
+        'title' => 'Feirão Limpa Nome: Negociar Dívida com Até 99% de Desconto',
         'category' => ['Renegociação', 'Score de Crédito'],
         'date' => '2026-09-15',
         'read_time' => '8 min',
@@ -8310,7 +8310,7 @@ $posts = [
 
 <p>Antes de aceitar qualquer proposta, descubra quanto realmente cabe no seu orçamento. Use nossos <a href="/simuladores-financeiros.php">simuladores financeiros gratuitos</a> e monte seu plano de pagamento com números reais.</p>
 ',
-        'tags' => 'feirão limpa nome, como negociar dívida com desconto, limpar nome Serasa, Serasa Limpa Nome passo a passo',
+        'tags' => 'Nome negativado, Dívidas',
     ],
 ];
 

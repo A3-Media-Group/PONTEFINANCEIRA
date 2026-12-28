@@ -23,7 +23,7 @@ if (!$post) {
     exit;
 }
 
-$page_title = $post['title'] . ' | ' . SITE_NAME;
+$page_title = mb_strlen($post['title']) > 41 ? $post['title'] : $post['title'] . ' | ' . SITE_NAME;
 $page_description = $post['excerpt'];
 $page_url = SITE_URL . '/artigo/' . $post['slug'];
 $page_image = SITE_URL . asset_v($post['image']);
