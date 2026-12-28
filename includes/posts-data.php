@@ -308,7 +308,7 @@ $posts = [
 <h3>2. Priorize por Urgência e Custo</h3>
 <p>Dívidas com juros mais altos, como cartão de crédito e cheque especial, tendem a crescer mais rápido e merecem prioridade. Nosso guia sobre o <a href="/artigo/metodo-bola-de-neve">Método Bola de Neve para quitar dívidas</a> explica uma forma prática de organizar essa ordem de pagamento.</p>
 <h3>3. Negocie Diretamente ou Via Programas Oficiais</h3>
-<p>Programas como o <a href="/artigo/desenrola-brasil-2026">Desenrola Brasil</a> e mutirões de negociação oferecidos por bancos e varejistas costumam trazer descontos relevantes para quem paga à vista ou em poucas parcelas. Antes de aceitar a primeira proposta, veja também nossas dicas sobre <a href="/artigo/negociar-dividas-bancos">como negociar dívidas com bancos sem aceitar a primeira oferta</a>.</p>
+<p>Programas como o <a href="/artigo/desenrola-brasil">Desenrola Brasil</a> e mutirões de negociação oferecidos por bancos e varejistas costumam trazer descontos relevantes para quem paga à vista ou em poucas parcelas. Antes de aceitar a primeira proposta, veja também nossas dicas sobre <a href="/artigo/negociar-dividas-bancos">como negociar dívidas com bancos sem aceitar a primeira oferta</a>.</p>
 <h3>4. Reconstrua o Score Depois de Pagar</h3>
 <p>Quitar a dívida é o primeiro passo, mas o score de crédito leva tempo para se recuperar. Veja nosso conteúdo sobre <a href="/artigo/recuperar-score-credito">como recuperar seu score de crédito</a> para entender o papel do Cadastro Positivo nesse processo.</p>
 

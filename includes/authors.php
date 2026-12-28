@@ -17,9 +17,9 @@ $GLOBALS['authors'] = [
         'slug' => 'equipe-ponte-financeira',
         'name' => 'Equipe Ponte Financeira',
         'role' => 'Redação e curadoria de conteúdo',
-        'bio' => 'A equipe editorial da Ponte Financeira pesquisa e revisa cada artigo com base em fontes oficiais — Banco Central, CVM, B3, Serasa — para traduzir temas financeiros complexos em orientação prática, sem jargão e sem promessas milagrosas.',
+        'bio' => 'Redação da Ponte Financeira, mantida pela A3 Media Group. O conteúdo é informativo e não substitui orientação profissional.',
         'photo' => null, // /assets/img/autor-*.jpg quando definido
-        'credentials' => 'Conteúdo revisado com base em fontes oficiais (BCB, CVM, B3, Serasa) — ver seção "Fontes" de cada artigo.',
+        'credentials' => 'Antes de decidir, confira as regras nos órgãos oficiais (Banco Central, CVM, Caixa).',
     ],
 ];
 

@@ -70,6 +70,7 @@
     }
     .fgts-header h2{
       margin:0;
+      color:#fff;
       font-size: clamp(20px, 4vw, 26px);
       font-weight: 700;
       line-height:1.25;
