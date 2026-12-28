@@ -220,6 +220,30 @@ function category_pills($categories, $max = 2)
 }
 
 /**
+ * Paginação compacta: primeira, última, atual e vizinhas, com reticências
+ * (com 26 páginas a lista completa ocupava cinco linhas no celular).
+ * $url recebe o número da página e devolve o endereço.
+ */
+function pagination_html($page, $total, $url, $label = 'Paginação')
+{
+    if ($total < 2) return '';
+    $link = function ($n, $text, $aria) use ($url) {
+        return '<a href="' . htmlspecialchars($url($n)) . '" aria-label="' . $aria . '">' . $text . '</a>';
+    };
+    $html = '<nav class="pagination" aria-label="' . htmlspecialchars($label) . '">';
+    if ($page > 1) $html .= $link($page - 1, '&laquo;', 'Página anterior');
+    $prev = 0;
+    for ($i = 1; $i <= $total; $i++) {
+        if ($i !== 1 && $i !== $total && abs($i - $page) > 1) continue;
+        if ($i - $prev > 1) $html .= '<span class="gap">&hellip;</span>';
+        $html .= $i === $page ? '<span class="current" aria-current="page">' . $i . '</span>' : $link($i, $i, 'Página ' . $i);
+        $prev = $i;
+    }
+    if ($page < $total) $html .= $link($page + 1, '&raquo;', 'Próxima página');
+    return $html . '</nav>';
+}
+
+/**
  * Card de artigo (thumb + pills + título + resumo + meta), usado em toda
  * listagem (home, /financas-pessoais.php, categoria, tag, autor, relacionados).
  *

@@ -109,7 +109,7 @@ $has_disclaimer = strpos($post['content'], 'class="callout"') !== false;
         </div>
     </header>
 
-    <div class="container" style="padding-top:32px">
+    <div class="container article-cover">
         <?php echo picture_tag($post['image'], $post['title'], 1200, 630, 'article-hero-img', true); ?>
         <?php echo image_credit_html($post['slug']); ?>
     </div>

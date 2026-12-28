@@ -50,7 +50,7 @@ include __DIR__ . '/includes/header.php';
     <div class="container">
         <?php echo breadcrumb_html($breadcrumb_items, true); ?>
         <span class="eyebrow">Tag</span>
-        <h1><?php echo htmlspecialchars($tag_name); ?></h1>
+        <h1 class="tag-title"><?php echo htmlspecialchars($tag_name); ?></h1>
         <p><?php echo htmlspecialchars($page_description); ?></p>
     </div>
 </section>

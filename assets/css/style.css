@@ -455,3 +455,29 @@ input { min-width: 0; }
     .newsletter-copy { flex: none; }
     .topic-strip a, .post-card .post-cat a { min-height: 40px; display: inline-flex; align-items: center; }
 }
+
+/* ---------- Conferência visual 28/12 ---------- */
+.pagination .gap { border: 0; background: none; min-width: 20px; }
+.page-header .eyebrow { display: flex; margin-bottom: 10px; }
+.article-cta .box { border-radius: 16px; }
+.article-cta h3 { line-height: 1.25; margin-bottom: 8px; }
+/* Capa do artigo na proporção original (antes era cortada no computador) */
+.article-cover { max-width: 760px; padding-top: 32px; }
+.article-hero-img { max-height: none; height: auto; aspect-ratio: 1200 / 630; border-radius: var(--radius); }
+/* Tabelas ocupam a coluna inteira; no celular continuam roláveis */
+@media (min-width: 641px) { .article-body table { display: table; } }
+
+/* Calculadoras e simuladores nas cores e fontes da marca.
+   O prefixo "body" vence o <style> interno de cada widget. */
+body #sf-root { --sf-navy: var(--ink); --sf-navy-2: var(--ink-2); --sf-blue: var(--ink-2); --sf-green: var(--accent); --sf-green-dark: var(--accent-dark); --sf-bg: transparent; --sf-border: var(--line); --sf-text: var(--text); --sf-text-soft: var(--text-muted); font-family: var(--font-body); padding: 0; }
+body #fgts-calc-root { --azul-900: var(--ink); --azul-800: var(--ink); --azul-700: var(--ink-2); --azul-600: var(--accent); --verde-700: var(--accent-dark); --verde-600: var(--accent); --cinza-900: var(--text); --cinza-600: var(--text-muted); --cinza-100: var(--paper-2); --fonte: var(--font-body); }
+body #calc-he-app { --he-azul-escuro: var(--ink); --he-azul-claro: var(--ink-2); --he-cinza-fundo: var(--paper-2); --he-cinza-borda: var(--line); --he-cinza-texto: var(--text-muted); font-family: var(--font-body); }
+body #calc-rescisao-app { --cr-azul-escuro: var(--ink); --cr-azul-medio: var(--ink-2); --cr-azul-claro: var(--ink-2); --cr-cinza-fundo: var(--paper-2); --cr-cinza-borda: var(--line); --cr-cinza-texto: var(--text-muted); font-family: var(--font-body); }
+/* O título já está no topo da página: sem repetir dentro do widget */
+body #sf-root .sf-header, body #fgts-calc-root .fgts-header, body #calc-he-app .he-header, body #calc-rescisao-app .cr-header { display: none; }
+.tag-title::first-letter { text-transform: uppercase; }
+@media (max-width: 480px) {
+    .pagination { gap: 4px; }
+    .pagination a, .pagination span { min-width: 32px; height: 40px; border-radius: 8px; }
+    .pagination .gap { min-width: 14px; }
+}

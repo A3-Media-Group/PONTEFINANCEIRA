@@ -62,16 +62,7 @@ include __DIR__ . '/includes/header.php';
             <?php foreach ($page_posts as $post): echo post_card_html($post); endforeach; ?>
         </div>
 
-        <?php if ($total_pages > 1): ?>
-        <nav class="pagination" aria-label="Paginação">
-            <?php if ($page_num > 1): ?><a href="/categoria/<?php echo $slug; ?><?php echo $page_num - 1 > 1 ? '?pagina=' . ($page_num - 1) : ''; ?>">&laquo;</a><?php endif; ?>
-            <?php for ($i = 1; $i <= $total_pages; $i++): ?>
-                <?php if ($i === $page_num): ?><span class="current"><?php echo $i; ?></span>
-                <?php else: ?><a href="/categoria/<?php echo $slug; ?><?php echo $i > 1 ? '?pagina=' . $i : ''; ?>"><?php echo $i; ?></a><?php endif; ?>
-            <?php endfor; ?>
-            <?php if ($page_num < $total_pages): ?><a href="/categoria/<?php echo $slug; ?>?pagina=<?php echo $page_num + 1; ?>">&raquo;</a><?php endif; ?>
-        </nav>
-        <?php endif; ?>
+        <?php echo pagination_html($page_num, $total_pages, function ($n) use ($slug) { return '/categoria/' . $slug . ($n > 1 ? '?pagina=' . $n : ''); }); ?>
     </div>
 </section>
 

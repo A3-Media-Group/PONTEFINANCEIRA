@@ -85,19 +85,7 @@ function pagina_url($n, $busca = '')
             <?php foreach ($page_posts as $post): echo post_card_html($post); endforeach; ?>
         </div>
 
-        <?php if ($total_pages > 1): ?>
-        <nav class="pagination" aria-label="Paginação de artigos">
-            <?php if ($page_num > 1): ?><a href="<?php echo pagina_url($page_num - 1, $busca); ?>">&laquo;</a><?php endif; ?>
-            <?php for ($i = 1; $i <= $total_pages; $i++): ?>
-                <?php if ($i === $page_num): ?>
-                    <span class="current"><?php echo $i; ?></span>
-                <?php else: ?>
-                    <a href="<?php echo pagina_url($i, $busca); ?>"><?php echo $i; ?></a>
-                <?php endif; ?>
-            <?php endfor; ?>
-            <?php if ($page_num < $total_pages): ?><a href="<?php echo pagina_url($page_num + 1, $busca); ?>">&raquo;</a><?php endif; ?>
-        </nav>
-        <?php endif; ?>
+        <?php echo pagination_html($page_num, $total_pages, function ($n) use ($busca) { return pagina_url($n, $busca); }, 'Paginação de artigos'); ?>
     </div>
 </section>
 

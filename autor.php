@@ -25,9 +25,17 @@ $author_posts = array_values(array_filter($posts, function ($p) use ($slug) {
 }));
 usort($author_posts, function ($a, $b) { return strtotime($b['date']) <=> strtotime($a['date']); });
 
-$page_title = $author['name'] . ' | Autor | ' . SITE_NAME;
+$per_page = 12;
+$total_pages = max(1, (int)ceil(count($author_posts) / $per_page));
+$page_num = isset($_GET['pagina']) ? max(1, min($total_pages, (int)$_GET['pagina'])) : 1;
+$page_posts = array_slice($author_posts, ($page_num - 1) * $per_page, $per_page);
+$author_page_path = function ($n) use ($slug) { return '/autor/' . $slug . ($n > 1 ? '?pagina=' . $n : ''); };
+
+$page_title = $author['name'] . ($page_num > 1 ? ' – Página ' . $page_num : '') . ' | Autor | ' . SITE_NAME;
 $page_description = $author['bio'];
-$page_url = SITE_URL . '/autor/' . $slug;
+$page_url = SITE_URL . $author_page_path($page_num);
+if ($page_num > 1) $page_prev = SITE_URL . $author_page_path($page_num - 1);
+if ($page_num < $total_pages) $page_next = SITE_URL . $author_page_path($page_num + 1);
 
 $breadcrumb_items = [
     ['Início', SITE_URL . '/'],
@@ -81,8 +89,9 @@ include __DIR__ . '/includes/header.php';
     <div class="container">
         <div class="section-head"><span class="eyebrow">Artigos</span><h2>Publicados por <?php echo htmlspecialchars($author['name']); ?></h2></div>
         <div class="post-grid">
-            <?php foreach ($author_posts as $post): echo post_card_html($post); endforeach; ?>
+            <?php foreach ($page_posts as $post): echo post_card_html($post); endforeach; ?>
         </div>
+        <?php echo pagination_html($page_num, $total_pages, $author_page_path); ?>
     </div>
 </section>
 
