@@ -481,3 +481,5 @@ body #sf-root .sf-header, body #fgts-calc-root .fgts-header, body #calc-he-app .
     .pagination a, .pagination span { min-width: 32px; height: 40px; border-radius: 8px; }
     .pagination .gap { min-width: 14px; }
 }
+
+.byline-avatar,.author-avatar,[class*="avatar"]{flex-shrink:0;aspect-ratio:1}
